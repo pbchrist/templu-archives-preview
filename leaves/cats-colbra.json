@@ -1,0 +1,23 @@
+{
+  "id": "cats-colbra",
+  "title": "General C’olbra",
+  "form": "record",
+  "place": "The King’s soldiers",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

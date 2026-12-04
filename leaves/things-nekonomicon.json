@@ -1,0 +1,37 @@
+{
+  "id": "things-nekonomicon",
+  "title": "The Nekonomicon",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The Guild of Voreath’s grimoire and living record: the lineage of every spell, pawsition and derivation, added to by Magicians for more than three thousand years."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "Series reference"
+      }
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

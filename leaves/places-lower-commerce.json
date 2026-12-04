@@ -29,6 +29,10 @@
     {
       "id": "dp-1",
       "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
     }
   ]
 }

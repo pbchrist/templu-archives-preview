@@ -1,0 +1,38 @@
+{
+  "id": "things-vulgate",
+  "title": "The Unified Vulgate",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The Guild’s scripture and rulebook, and the source of everything an Initiate is quizzed on. Sory’n can recite it by chapter and verse."
+        },
+        {
+          "kind": "fact",
+          "text": "Its Instructions for Assessment are blunt: the test is not how an Initiate performs, but where they break."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Professor Axmar",
+        "pages": "FV p. 14, 28"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

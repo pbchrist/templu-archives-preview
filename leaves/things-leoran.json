@@ -1,0 +1,42 @@
+{
+  "id": "things-leoran",
+  "title": "Leoran",
+  "form": "record",
+  "place": "The realm",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The Creator, the Endless One. Cats pray to him and swear by him. His blessing first gave them higher thought and magic, a gift they call the Ascension."
+        },
+        {
+          "kind": "fact",
+          "text": "His heaven is Aurathel, the After Place, and its opposite is Cathenna."
+        },
+        {
+          "kind": "fact",
+          "text": "C.A.T. tells the reader the whole Mewniverse once existed in Leoran’s mind."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "C.A.T., Sory'n",
+        "pages": "FV p. 1, 10, 40"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    }
+  ]
+}

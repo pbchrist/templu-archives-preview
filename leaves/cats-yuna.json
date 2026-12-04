@@ -1,0 +1,23 @@
+{
+  "id": "cats-yuna",
+  "title": "Y’una",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

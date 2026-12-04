@@ -1,0 +1,23 @@
+{
+  "id": "cats-ataxx",
+  "title": "Ataxx",
+  "form": "record",
+  "place": "The court and the Council",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

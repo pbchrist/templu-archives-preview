@@ -1,0 +1,19 @@
+{
+  "id": "cats-chartre",
+  "title": "Lord Chartr’e Duskyfur",
+  "form": "record",
+  "place": "Society cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

@@ -697,3 +697,4 @@ button[aria-pressed="true"] {
 .codex-record li::before { content: "✕"; position: absolute; left: 0; color: #e7b65c; font-size: .8em; top: .3rem; }
 .codex-record button { font: inherit; cursor: pointer; padding: .35rem .8rem; border-radius: 999px; border: 1px solid #e7b65c; background: transparent; color: inherit; }
 .codex-record button:focus-visible { outline: 3px solid #e7b65c; outline-offset: 2px; }
+.codex-shut { font-style: italic; opacity: .75; }

@@ -1,0 +1,41 @@
+{
+  "id": "cats-denidrata-sol",
+  "title": "Denidrata Sol",
+  "form": "record",
+  "place": "The First Era",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "An Archmage of the First Era, three thousand years gone."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "Series reference"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

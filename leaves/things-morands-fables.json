@@ -1,0 +1,42 @@
+{
+  "id": "things-morands-fables",
+  "title": "M’orand’s Fables",
+  "form": "record",
+  "place": "The realm",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Sory’n’s favourite book since kittenhood, which her father used to read to her aloud."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "Sory'n, Orachys",
+        "pages": "FV p. 20"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

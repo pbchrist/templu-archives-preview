@@ -1,0 +1,34 @@
+{
+  "id": "things-diamond-bloom",
+  "title": "The three suns and the Diamond Bloom",
+  "form": "record",
+  "place": "The realm",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Nyandor has three suns. Sauriat rises first, orange and benevolent; Megolon and Nartai follow from opposite corners of the sky. At Noontide all three stand at their peaks and every cat on Centerline Street trails a diamond-shaped shadow."
+        },
+        {
+          "kind": "fact",
+          "text": "The city has made a trade of it. Bakers sell Diamond Loaves, perfumers bottle its essence, tea houses brew blends the colour of Noontide light, and kites and garlands repeat its symmetry."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "every cat of Faelspire",
+        "pages": "FV p. 28, 30"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

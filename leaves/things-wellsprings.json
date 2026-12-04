@@ -1,0 +1,37 @@
+{
+  "id": "things-wellsprings",
+  "title": "Wellsprings",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Places where the living ground of the Nyand bleeds magic, and where it runs strongest."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "Series reference"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

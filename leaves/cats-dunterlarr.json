@@ -1,0 +1,23 @@
+{
+  "id": "cats-dunterlarr",
+  "title": "Roshel Rett D’Unterlarr",
+  "form": "record",
+  "place": "Society cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

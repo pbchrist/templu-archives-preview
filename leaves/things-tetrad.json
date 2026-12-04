@@ -1,0 +1,30 @@
+{
+  "id": "things-tetrad",
+  "title": "The Tetrad",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The four elemental disciplines, and the four parts of the Assessment: one for each lingam on the Proving Ground. Aeromancy and Pyromancy are two of them."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Orachys",
+        "pages": "FV p. 22"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

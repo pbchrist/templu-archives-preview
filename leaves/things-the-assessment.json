@@ -1,0 +1,38 @@
+{
+  "id": "things-the-assessment",
+  "title": "The Assessment",
+  "form": "record",
+  "place": "Rites and laws",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The four-part trial on the Proving Ground that decides whether an Initiate joins the Guild of Voreath. The Initiate performs the Tetrad before the lingams, a professor and three hooded Witnesses from the High Council."
+        },
+        {
+          "kind": "fact",
+          "text": "Both tellings begin from the same Assessment, and in both Sory’n fails it. C.A.T. calls that failure one of the constants."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, the three Witnesses, Professor Axmar, C.A.T.",
+        "pages": "FV p. 32, 38"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

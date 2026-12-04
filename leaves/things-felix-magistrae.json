@@ -1,0 +1,34 @@
+{
+  "id": "things-felix-magistrae",
+  "title": "The Felix Magistrae",
+  "form": "record",
+  "place": "Orders and clowders",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Cats born with the spark: by Guild reckoning, the only ones left since the Great Severing."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Guild of Voreath, the Initiates on the Proving Ground",
+        "pages": "FV p. 14"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

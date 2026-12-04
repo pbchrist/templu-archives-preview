@@ -1,0 +1,23 @@
+{
+  "id": "cats-velutio",
+  "title": "Velutio",
+  "form": "record",
+  "place": "Society cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

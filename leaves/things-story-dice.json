@@ -1,0 +1,34 @@
+{
+  "id": "things-story-dice",
+  "title": "C.A.T.’s dice",
+  "form": "record",
+  "place": "The realm",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Four dice of dark, unfamiliar wood, which C.A.T. throws in his cave before each telling: a laurel wreath, a double-edged blade, a cat’s head with its shadow, a cracked tower."
+        },
+        {
+          "kind": "fact",
+          "text": "Before The Divergent Path, the dice tremble on the stone without being touched. To C.A.T. it feels less like chance than gravity."
+        }
+      ],
+      "tags": {
+        "stream": "The Divergent Path",
+        "earned": "Open to every reader",
+        "knownBy": "C.A.T.",
+        "pages": "DP p. 4, 6"
+      }
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

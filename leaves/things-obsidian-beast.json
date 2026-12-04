@@ -1,0 +1,19 @@
+{
+  "id": "things-obsidian-beast",
+  "title": "The Obsidian Beast",
+  "form": "record",
+  "place": "What the tellings make",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": []
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

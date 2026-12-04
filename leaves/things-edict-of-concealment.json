@@ -1,0 +1,30 @@
+{
+  "id": "things-edict-of-concealment",
+  "title": "The Edict of Concealment",
+  "form": "record",
+  "place": "Rites and laws",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "C.A.T. tells the reader that after the Great Severing, the High Council of Faelspire kept what remained of magic under tight claw with this edict, so it stayed with the powerful."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "C.A.T.",
+        "pages": "FV p. 10"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    }
+  ]
+}

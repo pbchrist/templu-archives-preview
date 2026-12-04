@@ -1,0 +1,30 @@
+{
+  "id": "things-sanctity-oath",
+  "title": "The Sanctity Oath",
+  "form": "record",
+  "place": "Rites and laws",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The oath every Initiate swears. It binds them for life, whether or not they ever join the Guild. P’taxx broke it, and that is why he was declaimed."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, P'taxx, Professor Axmar",
+        "pages": "FV p. 30"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    }
+  ]
+}

@@ -30,6 +30,10 @@
         "knownBy": "the Initiates on the Proving Ground",
         "pages": "The Faelspire atlas · FV p. 28, 30"
       }
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
     }
   ]
 }

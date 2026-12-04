@@ -1,0 +1,33 @@
+{
+  "id": "things-ferals",
+  "title": "The Ferals",
+  "form": "record",
+  "place": "Orders and clowders",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The forest’s wild warriors, led by Fear-Eater. Pelts, bone trinkets, and claws before magic."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

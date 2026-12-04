@@ -20,6 +20,10 @@
         },
         {
           "kind": "fact",
+          "text": "He has many names, Erchidnae and Teshsu’val among them, and calls them all unimportant. He has travelled further than any cat: the Contemplations, the Zyhrrion Road, all seven of Diggeridata’s Tesserae."
+        },
+        {
+          "kind": "fact",
           "text": "He tells the reader that the Mewniverse once lived in Leoran’s mind, was undone into the Voyd, and now survives only inside this tale, and inside whoever is reading it."
         },
         {
@@ -31,11 +35,15 @@
         "stream": "Both tellings",
         "earned": "Open to every reader",
         "knownBy": "C.A.T.",
-        "pages": "Dramatis Fursonae · FV p. 40 · DP p. 6"
+        "pages": "Dramatis Fursonae · FV p. 8, 40 · DP p. 6"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
       "sealed": true
     },
     {

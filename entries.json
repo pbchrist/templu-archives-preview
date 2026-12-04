@@ -6,6 +6,7 @@
     "text": [
       "The narrator of both tellings. He watches from a liminal cave, pipe in paw, and renders scenes in smoke for the two-legger who is reading. He believes in free will, which is why he so seldom uses his power to change what happens.",
       "He calls Sory’n’s failure at the Proving Ground one of the constants: a point in the tale that never shifts.",
+      "He has many names, Erchidnae and Teshsu’val among them, and calls them all unimportant. He has travelled further than any cat: the Contemplations, the Zyhrrion Road, all seven of Diggeridata’s Tesserae.",
       "He tells the reader that the Mewniverse once lived in Leoran’s mind, was undone into the Voyd, and now survives only inside this tale, and inside whoever is reading it.",
       "In The Divergent Path he admits he has watched this tale many times, and that every path so far has spiraled toward the same end: the Voyd and a Second Great Severing."
     ],
@@ -13,7 +14,7 @@
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "knownBy": "C.A.T.",
-      "pages": "Dramatis Fursonae · FV p. 40 · DP p. 6"
+      "pages": "Dramatis Fursonae · FV p. 8, 40 · DP p. 6"
     },
     "group": "The tale",
     "leaf": {
@@ -24,12 +25,26 @@
           "earned": "The Furbidden Voyd, bead 1"
         },
         {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
           "heading": "The Divergent Path · the third bead",
           "earned": "The Divergent Path, bead 3"
         }
       ]
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "leoran",
+        "title": "Leoran"
+      },
+      {
+        "kind": "ledger",
+        "id": "story-dice",
+        "title": "C.A.T.’s dice"
+      },
       {
         "kind": "leaf",
         "id": "the-constant",
@@ -39,6 +54,78 @@
         "kind": "leaf",
         "id": "the-return",
         "title": "The return"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "denidrata-sol",
+    "title": "Denidrata Sol",
+    "text": [
+      "An Archmage of the First Era, three thousand years gone."
+    ],
+    "tags": {
+      "stream": "Both tellings",
+      "earned": "Open to every reader",
+      "pages": "Series reference"
+    },
+    "group": "The First Era",
+    "leaf": {
+      "id": "cats-denidrata-sol",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "great-severing",
+        "title": "The Great Severing"
+      },
+      {
+        "kind": "ledger",
+        "id": "warped-ashai",
+        "title": "The Warped Ashai"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "registus",
+        "title": "King Registus"
+      },
+      {
+        "kind": "leaf",
+        "id": "sol-diary",
+        "title": "Denidrata Sol's diary"
+      },
+      {
+        "kind": "leaf",
+        "id": "voyd",
+        "title": "The Voyd"
       }
     ]
   },
@@ -155,13 +242,63 @@
       },
       {
         "kind": "ledger",
+        "id": "tritt",
+        "title": "T’ritt Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "kalay",
+        "title": "Kala’y Ri"
+      },
+      {
+        "kind": "ledger",
+        "id": "shae",
+        "title": "S’hae Tigorr"
+      },
+      {
+        "kind": "ledger",
+        "id": "dunterlarr",
+        "title": "Roshel Rett D’Unterlarr"
+      },
+      {
+        "kind": "ledger",
+        "id": "mountebanks",
+        "title": "Alf and Art Mountebank"
+      },
+      {
+        "kind": "ledger",
+        "id": "reeti",
+        "title": "Reet’i"
+      },
+      {
+        "kind": "ledger",
         "id": "axmar",
         "title": "Professor Axmar"
       },
       {
         "kind": "ledger",
+        "id": "null-state",
+        "title": "The Null State and Stillness"
+      },
+      {
+        "kind": "ledger",
+        "id": "familiars",
+        "title": "Familiars"
+      },
+      {
+        "kind": "ledger",
         "id": "baubles",
-        "title": "Voreathic baubles"
+        "title": "Infusibles"
+      },
+      {
+        "kind": "ledger",
+        "id": "morands-fables",
+        "title": "M’orand’s Fables"
+      },
+      {
+        "kind": "ledger",
+        "id": "chorus-of-truths",
+        "title": "The Chorus of Truths"
       },
       {
         "kind": "leaf",
@@ -219,6 +356,11 @@
     "links": [
       {
         "kind": "ledger",
+        "id": "denidrata-sol",
+        "title": "Denidrata Sol"
+      },
+      {
+        "kind": "ledger",
         "id": "soryn",
         "title": "Sory’n of Tol"
       },
@@ -274,6 +416,16 @@
       },
       {
         "kind": "ledger",
+        "id": "utara",
+        "title": "U’tara Bushymane"
+      },
+      {
+        "kind": "ledger",
+        "id": "council",
+        "title": "The Guild Council"
+      },
+      {
+        "kind": "ledger",
         "id": "firetooth",
         "title": "L’friari Firetooth"
       },
@@ -281,6 +433,26 @@
         "kind": "ledger",
         "id": "blueye",
         "title": "Trag’os Blueye"
+      },
+      {
+        "kind": "ledger",
+        "id": "odarthu",
+        "title": "Ebon O’darthu Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "state-security-act",
+        "title": "The State Security Act"
+      },
+      {
+        "kind": "ledger",
+        "id": "morands-fables",
+        "title": "M’orand’s Fables"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
       },
       {
         "kind": "leaf",
@@ -323,6 +495,14 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
@@ -376,6 +556,31 @@
         "kind": "ledger",
         "id": "kolso",
         "title": "Kolso"
+      },
+      {
+        "kind": "ledger",
+        "id": "oanti",
+        "title": "Oanti Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "maelisse",
+        "title": "Maelisse Tines"
+      },
+      {
+        "kind": "ledger",
+        "id": "kalay",
+        "title": "Kala’y Ri"
+      },
+      {
+        "kind": "ledger",
+        "id": "shae",
+        "title": "S’hae Tigorr"
+      },
+      {
+        "kind": "ledger",
+        "id": "dunterlarr",
+        "title": "Roshel Rett D’Unterlarr"
       }
     ]
   },
@@ -404,6 +609,14 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
@@ -459,6 +672,14 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
@@ -519,10 +740,19 @@
         {
           "heading": "The Divergent Path · the second bead",
           "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "denidrata-sol",
+        "title": "Denidrata Sol"
+      },
       {
         "kind": "ledger",
         "id": "soryn",
@@ -554,6 +784,11 @@
         "title": "“Arcane” Arthur Tuftwallow"
       },
       {
+        "kind": "ledger",
+        "id": "sanctity-oath",
+        "title": "The Sanctity Oath"
+      },
+      {
         "kind": "leaf",
         "id": "voyd",
         "title": "The Voyd"
@@ -583,6 +818,14 @@
           "earned": "The Furbidden Voyd, bead 1"
         },
         {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
           "heading": "The Divergent Path · the third bead",
           "earned": "The Divergent Path, bead 3"
         }
@@ -608,6 +851,46 @@
         "kind": "ledger",
         "id": "northclaw",
         "title": "Northclaw"
+      },
+      {
+        "kind": "ledger",
+        "id": "rose-whitebelly",
+        "title": "Rose Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "rorick",
+        "title": "Rorick Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "reeti",
+        "title": "Reet’i"
+      },
+      {
+        "kind": "ledger",
+        "id": "mountebanks",
+        "title": "Alf and Art Mountebank"
+      },
+      {
+        "kind": "ledger",
+        "id": "grix",
+        "title": "Grix"
+      },
+      {
+        "kind": "ledger",
+        "id": "syrass",
+        "title": "Senior Instructor Syrass"
+      },
+      {
+        "kind": "ledger",
+        "id": "felix-magistrae",
+        "title": "The Felix Magistrae"
+      },
+      {
+        "kind": "ledger",
+        "id": "chorus-of-truths",
+        "title": "The Chorus of Truths"
       },
       {
         "kind": "leaf",
@@ -640,6 +923,14 @@
       "id": "cats-chartruel",
       "sealed": [
         {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
           "heading": "The Divergent Path · the third bead",
           "earned": "The Divergent Path, bead 3"
         }
@@ -665,6 +956,21 @@
         "kind": "ledger",
         "id": "royal-city-of-faelspire",
         "title": "The Royal City of Faelspire"
+      },
+      {
+        "kind": "ledger",
+        "id": "chartre",
+        "title": "Lord Chartr’e Duskyfur"
+      },
+      {
+        "kind": "ledger",
+        "id": "syrass",
+        "title": "Senior Instructor Syrass"
+      },
+      {
+        "kind": "ledger",
+        "id": "chorus-of-truths",
+        "title": "The Chorus of Truths"
       }
     ]
   },
@@ -689,6 +995,14 @@
         {
           "heading": "The Furbidden Voyd · the first bead",
           "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
         },
         {
           "heading": "The Divergent Path · the third bead",
@@ -716,6 +1030,21 @@
         "kind": "ledger",
         "id": "mokto",
         "title": "M’okto Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "reeti",
+        "title": "Reet’i"
+      },
+      {
+        "kind": "ledger",
+        "id": "kaelen",
+        "title": "K’aelen"
+      },
+      {
+        "kind": "ledger",
+        "id": "chorus-of-truths",
+        "title": "The Chorus of Truths"
       }
     ]
   },
@@ -780,6 +1109,31 @@
         "title": "Aard Voreath Templu"
       },
       {
+        "kind": "ledger",
+        "id": "utara",
+        "title": "U’tara Bushymane"
+      },
+      {
+        "kind": "ledger",
+        "id": "council",
+        "title": "The Guild Council"
+      },
+      {
+        "kind": "ledger",
+        "id": "kaelen",
+        "title": "K’aelen"
+      },
+      {
+        "kind": "ledger",
+        "id": "guardians",
+        "title": "The Templu Guardians"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      },
+      {
         "kind": "leaf",
         "id": "neekonomicon",
         "title": "The Nekonomicon"
@@ -813,6 +1167,10 @@
         {
           "heading": "The Divergent Path · the second bead",
           "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
@@ -846,6 +1204,36 @@
         "kind": "ledger",
         "id": "alaric",
         "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "ataxx",
+        "title": "Ataxx"
+      },
+      {
+        "kind": "ledger",
+        "id": "rath",
+        "title": "King R’ath Sabersmile"
+      },
+      {
+        "kind": "ledger",
+        "id": "jito",
+        "title": "Jito D’ren"
+      },
+      {
+        "kind": "ledger",
+        "id": "state-security-act",
+        "title": "The State Security Act"
+      },
+      {
+        "kind": "ledger",
+        "id": "threesun-ball",
+        "title": "The ThreeSun Ball"
+      },
+      {
+        "kind": "ledger",
+        "id": "kiton",
+        "title": "The Royal Kiton"
       }
     ]
   },
@@ -872,6 +1260,10 @@
         {
           "heading": "The Furbidden Voyd · the third bead",
           "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
         },
         {
           "heading": "The Divergent Path · the second bead",
@@ -918,6 +1310,21 @@
         "kind": "ledger",
         "id": "royal-palace",
         "title": "The Royal Palace"
+      },
+      {
+        "kind": "ledger",
+        "id": "colbra",
+        "title": "General C’olbra"
+      },
+      {
+        "kind": "ledger",
+        "id": "sithris",
+        "title": "Sith’ris"
+      },
+      {
+        "kind": "ledger",
+        "id": "kiton",
+        "title": "The Royal Kiton"
       }
     ]
   },
@@ -946,6 +1353,10 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
         }
       ]
     },
@@ -1026,13 +1437,14 @@
     "id": "ulro",
     "title": "Ulro the Wheelwright",
     "text": [
-      "A wheelwright from Lower Commerce, father of two kittens. Sory’n meets him adrift in the dark, and he knows her name from the Hornblower."
+      "A wheelwright from Lower Commerce, father of two kittens. Sory’n meets him adrift in the dark, and he knows her name from the Hornblower.",
+      "In the dark he calls for his kittens, A’dora and Trysa, and does not know where they are."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
       "earned": "Open to every reader",
       "knownBy": "Sory'n",
-      "pages": "FV p. 4"
+      "pages": "FV p. 4, 6"
     },
     "group": "City cats",
     "leaf": {
@@ -1063,6 +1475,728 @@
         "kind": "leaf",
         "id": "the-return",
         "title": "The return"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "tritt",
+    "title": "T’ritt Tailsfore",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-tritt",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "oanti",
+        "title": "Oanti Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "progess",
+        "title": "Lord Progess Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "razny",
+        "title": "Razny"
+      },
+      {
+        "kind": "ledger",
+        "id": "threesun-ball",
+        "title": "The ThreeSun Ball"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "oanti",
+    "title": "Oanti Tailsfore",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-oanti",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "tritt",
+        "title": "T’ritt Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "phalyn",
+        "title": "P’halyn Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "progess",
+        "title": "Lord Progess Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "maelisse",
+        "title": "Maelisse Tines"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "progess",
+    "title": "Lord Progess Tailsfore",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-progess",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "tritt",
+        "title": "T’ritt Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "oanti",
+        "title": "Oanti Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "chartre",
+        "title": "Lord Chartr’e Duskyfur"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "chartre",
+    "title": "Lord Chartr’e Duskyfur",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-chartre",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "chartruel",
+        "title": "Chartru’el Duskyfur"
+      },
+      {
+        "kind": "ledger",
+        "id": "progess",
+        "title": "Lord Progess Tailsfore"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "maelisse",
+    "title": "Maelisse Tines",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-maelisse",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "phalyn",
+        "title": "P’halyn Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "oanti",
+        "title": "Oanti Tailsfore"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "kalay",
+    "title": "Kala’y Ri",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-kalay",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "phalyn",
+        "title": "P’halyn Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "shae",
+        "title": "S’hae Tigorr"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "shae",
+    "title": "S’hae Tigorr",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-shae",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "kalay",
+        "title": "Kala’y Ri"
+      },
+      {
+        "kind": "ledger",
+        "id": "phalyn",
+        "title": "P’halyn Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "dunterlarr",
+    "title": "Roshel Rett D’Unterlarr",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-dunterlarr",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "phalyn",
+        "title": "P’halyn Tol"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "mountebanks",
+    "title": "Alf and Art Mountebank",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-mountebanks",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "leba",
+        "title": "Leba Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "threesun-ball",
+        "title": "The ThreeSun Ball"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "reeti",
+    "title": "Reet’i",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-reeti",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "leba",
+        "title": "Leba Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "doye",
+        "title": "Doye Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "rose-whitebelly",
+    "title": "Rose Whitebelly",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-rose-whitebelly",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "leba",
+        "title": "Leba Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "rorick",
+        "title": "Rorick Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "northclaw",
+        "title": "Northclaw"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "rorick",
+    "title": "Rorick Whitebelly",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-rorick",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "leba",
+        "title": "Leba Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "rose-whitebelly",
+        "title": "Rose Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "grix",
+        "title": "Grix"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "grix",
+    "title": "Grix",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-grix",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "rorick",
+        "title": "Rorick Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "leba",
+        "title": "Leba Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "hatchery-row",
+        "title": "Hatchery Row"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "velutio",
+    "title": "Velutio",
+    "text": [],
+    "tags": null,
+    "group": "Society cats",
+    "leaf": {
+      "id": "cats-velutio",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "familiars",
+        "title": "Familiars"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "ataxx",
+    "title": "Ataxx",
+    "text": [],
+    "tags": null,
+    "group": "The court and the Council",
+    "leaf": {
+      "id": "cats-ataxx",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail"
+      },
+      {
+        "kind": "ledger",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower"
+      },
+      {
+        "kind": "ledger",
+        "id": "yellowtail",
+        "title": "Ossi’van Yellowtail"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "utara",
+    "title": "U’tara Bushymane",
+    "text": [],
+    "tags": null,
+    "group": "The court and the Council",
+    "leaf": {
+      "id": "cats-utara",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-event",
+        "title": "The Event"
+      },
+      {
+        "kind": "ledger",
+        "id": "council",
+        "title": "The Guild Council"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "council",
+    "title": "The Guild Council",
+    "text": [],
+    "tags": null,
+    "group": "The court and the Council",
+    "leaf": {
+      "id": "cats-council",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "utara",
+        "title": "U’tara Bushymane"
+      },
+      {
+        "kind": "ledger",
+        "id": "firetooth",
+        "title": "L’friari Firetooth"
+      },
+      {
+        "kind": "ledger",
+        "id": "blueye",
+        "title": "Trag’os Blueye"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "kaelen",
+    "title": "K’aelen",
+    "text": [],
+    "tags": null,
+    "group": "The court and the Council",
+    "leaf": {
+      "id": "cats-kaelen",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "doye",
+        "title": "Doye Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "nekonomicon",
+        "title": "The Nekonomicon"
+      },
+      {
+        "kind": "ledger",
+        "id": "aard-voreath-templu",
+        "title": "Aard Voreath Templu"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "syrass",
+    "title": "Senior Instructor Syrass",
+    "text": [],
+    "tags": null,
+    "group": "The court and the Council",
+    "leaf": {
+      "id": "cats-syrass",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "voreath",
+        "title": "Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "leba",
+        "title": "Leba Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "chartruel",
+        "title": "Chartru’el Duskyfur"
       }
     ]
   },
@@ -1115,6 +2249,11 @@
         "kind": "ledger",
         "id": "acatdemy",
         "title": "The Acatdemy"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
       }
     ]
   },
@@ -1136,6 +2275,10 @@
       "id": "cats-firetooth",
       "sealed": [
         {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
           "heading": "The Divergent Path · the second bead",
           "earned": "The Divergent Path, bead 2"
         },
@@ -1153,6 +2296,11 @@
       },
       {
         "kind": "ledger",
+        "id": "council",
+        "title": "The Guild Council"
+      },
+      {
+        "kind": "ledger",
         "id": "proving-ground",
         "title": "The Proving Ground"
       },
@@ -1165,6 +2313,11 @@
         "kind": "ledger",
         "id": "orachys",
         "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
       }
     ]
   },
@@ -1189,6 +2342,11 @@
     "links": [
       {
         "kind": "ledger",
+        "id": "council",
+        "title": "The Guild Council"
+      },
+      {
+        "kind": "ledger",
         "id": "firetooth",
         "title": "L’friari Firetooth"
       },
@@ -1201,6 +2359,280 @@
         "kind": "ledger",
         "id": "orachys",
         "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "colbra",
+    "title": "General C’olbra",
+    "text": [],
+    "tags": null,
+    "group": "The King’s soldiers",
+    "leaf": {
+      "id": "cats-colbra",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "alaric",
+        "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "kiton",
+        "title": "The Royal Kiton"
+      },
+      {
+        "kind": "ledger",
+        "id": "obsidian-beast",
+        "title": "The Obsidian Beast"
+      },
+      {
+        "kind": "ledger",
+        "id": "silthyae",
+        "title": "Corporal Silthyae"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "sithris",
+    "title": "Sith’ris",
+    "text": [],
+    "tags": null,
+    "group": "The King’s soldiers",
+    "leaf": {
+      "id": "cats-sithris",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "alaric",
+        "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "kiton",
+        "title": "The Royal Kiton"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "silthyae",
+    "title": "Corporal Silthyae",
+    "text": [],
+    "tags": null,
+    "group": "The King’s soldiers",
+    "leaf": {
+      "id": "cats-silthyae",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "colbra",
+        "title": "General C’olbra"
+      },
+      {
+        "kind": "ledger",
+        "id": "corpus",
+        "title": "The Corpus"
+      },
+      {
+        "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "lazuli",
+    "title": "The Great Lazuli",
+    "text": [],
+    "tags": null,
+    "group": "The Lower City",
+    "leaf": {
+      "id": "cats-lazuli",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "hypecat",
+        "title": "The Hypecat"
+      },
+      {
+        "kind": "ledger",
+        "id": "hatcat",
+        "title": "The Hat Cat"
+      },
+      {
+        "kind": "ledger",
+        "id": "felixia-street",
+        "title": "Felixia Street"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "hypecat",
+    "title": "The Hypecat",
+    "text": [],
+    "tags": null,
+    "group": "The Lower City",
+    "leaf": {
+      "id": "cats-hypecat",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "lazuli",
+        "title": "The Great Lazuli"
+      },
+      {
+        "kind": "ledger",
+        "id": "hatcat",
+        "title": "The Hat Cat"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "hatcat",
+    "title": "The Hat Cat",
+    "text": [],
+    "tags": null,
+    "group": "The Lower City",
+    "leaf": {
+      "id": "cats-hatcat",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "lazuli",
+        "title": "The Great Lazuli"
+      },
+      {
+        "kind": "ledger",
+        "id": "hypecat",
+        "title": "The Hypecat"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "razny",
+    "title": "Razny",
+    "text": [],
+    "tags": null,
+    "group": "The Lower City",
+    "leaf": {
+      "id": "cats-razny",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "tritt",
+        "title": "T’ritt Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "felixiata",
+        "title": "Felixiata"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "retch",
+    "title": "Retch",
+    "text": [],
+    "tags": null,
+    "group": "The Lower City",
+    "leaf": {
+      "id": "cats-retch",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "baubles",
+        "title": "Infusibles"
+      },
+      {
+        "kind": "ledger",
+        "id": "felixiata",
+        "title": "Felixiata"
+      },
+      {
+        "kind": "ledger",
+        "id": "kiton",
+        "title": "The Royal Kiton"
       }
     ]
   },
@@ -1349,6 +2781,11 @@
         "kind": "ledger",
         "id": "yellowtail",
         "title": "Ossi’van Yellowtail"
+      },
+      {
+        "kind": "ledger",
+        "id": "script",
+        "title": "First Era script"
       }
     ]
   },
@@ -1379,6 +2816,11 @@
       ]
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "ataxx",
+        "title": "Ataxx"
+      },
       {
         "kind": "ledger",
         "id": "cattinson",
@@ -1426,6 +2868,10 @@
           "earned": "The Furbidden Voyd, bead 3"
         },
         {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
           "heading": "The Divergent Path · the second bead",
           "earned": "The Divergent Path, bead 2"
         },
@@ -1450,6 +2896,11 @@
         "kind": "ledger",
         "id": "alaric",
         "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "silthyae",
+        "title": "Corporal Silthyae"
       },
       {
         "kind": "ledger",
@@ -1482,6 +2933,21 @@
         "title": "Fery’n"
       },
       {
+        "kind": "ledger",
+        "id": "edict-of-concealment",
+        "title": "The Edict of Concealment"
+      },
+      {
+        "kind": "ledger",
+        "id": "en-tas",
+        "title": "En’tas"
+      },
+      {
+        "kind": "ledger",
+        "id": "strays",
+        "title": "The Strays"
+      },
+      {
         "kind": "leaf",
         "id": "the-constant",
         "title": "The failed Assessment"
@@ -1511,6 +2977,10 @@
         {
           "heading": "The Furbidden Voyd · the third bead",
           "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
         },
         {
           "heading": "The Divergent Path · the second bead",
@@ -1547,6 +3017,16 @@
         "kind": "ledger",
         "id": "vdath",
         "title": "V’dath"
+      },
+      {
+        "kind": "ledger",
+        "id": "orem",
+        "title": "O’rem"
+      },
+      {
+        "kind": "ledger",
+        "id": "strays",
+        "title": "The Strays"
       }
     ]
   },
@@ -1569,6 +3049,10 @@
         {
           "heading": "The Furbidden Voyd · the second bead",
           "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
         },
         {
           "heading": "The Divergent Path · the third bead",
@@ -1624,6 +3108,10 @@
           "earned": "The Furbidden Voyd, bead 2"
         },
         {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
           "heading": "The Divergent Path · the third bead",
           "earned": "The Divergent Path, bead 3"
         }
@@ -1654,6 +3142,16 @@
         "kind": "ledger",
         "id": "nonose",
         "title": "No-Nose"
+      },
+      {
+        "kind": "ledger",
+        "id": "dyman",
+        "title": "D’yman"
+      },
+      {
+        "kind": "ledger",
+        "id": "obsidian-beast",
+        "title": "The Obsidian Beast"
       }
     ]
   },
@@ -1694,6 +3192,11 @@
         "kind": "ledger",
         "id": "forest-primeval",
         "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "ferals",
+        "title": "The Ferals"
       }
     ]
   },
@@ -1787,6 +3290,11 @@
         "kind": "ledger",
         "id": "forest-primeval",
         "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "wellsprings",
+        "title": "Wellsprings"
       }
     ]
   },
@@ -1822,6 +3330,11 @@
         "kind": "ledger",
         "id": "forest-primeval",
         "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "yuna",
+        "title": "Y’una"
       }
     ]
   },
@@ -1942,6 +3455,10 @@
         {
           "heading": "The Furbidden Voyd · the third bead",
           "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
         }
       ]
     },
@@ -1960,6 +3477,11 @@
         "kind": "ledger",
         "id": "forest-primeval",
         "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "dyman",
+        "title": "D’yman"
       }
     ]
   },
@@ -2078,6 +3600,263 @@
     ]
   },
   {
+    "cat": "Cats",
+    "id": "dyman",
+    "title": "D’yman",
+    "text": [],
+    "tags": null,
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-dyman",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "yond",
+        "title": "Y’ond"
+      },
+      {
+        "kind": "ledger",
+        "id": "tresor",
+        "title": "T’resor"
+      },
+      {
+        "kind": "ledger",
+        "id": "strays",
+        "title": "The Strays"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "orem",
+    "title": "O’rem",
+    "text": [],
+    "tags": null,
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-orem",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "iatris",
+        "title": "Iatris"
+      },
+      {
+        "kind": "ledger",
+        "id": "strays",
+        "title": "The Strays"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "yuna",
+    "title": "Y’una",
+    "text": [],
+    "tags": null,
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-yuna",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "hema",
+        "title": "Hema"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "morand",
+    "title": "M’orand",
+    "text": [
+      "Author of M’orand’s Fables."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "Sory'n",
+      "pages": "FV p. 20"
+    },
+    "group": "In old books",
+    "leaf": {
+      "id": "cats-morand",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "morands-fables",
+        "title": "M’orand’s Fables"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "registus",
+    "title": "King Registus",
+    "text": [],
+    "tags": null,
+    "group": "In old books",
+    "leaf": {
+      "id": "cats-registus",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "denidrata-sol",
+        "title": "Denidrata Sol"
+      },
+      {
+        "kind": "ledger",
+        "id": "great-severing",
+        "title": "The Great Severing"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "rath",
+    "title": "King R’ath Sabersmile",
+    "text": [],
+    "tags": null,
+    "group": "In old books",
+    "leaf": {
+      "id": "cats-rath",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "royal-palace",
+        "title": "The Royal Palace"
+      },
+      {
+        "kind": "ledger",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "odarthu",
+    "title": "Ebon O’darthu Tol",
+    "text": [
+      "Sory’n’s grandfather, the Archmage Ebon Heights is named for. He was the first to see that the title opened doors to power, and Tol Manor is his ambition built in stone."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "Sory'n",
+      "pages": "FV p. 20"
+    },
+    "group": "In old books",
+    "leaf": {
+      "id": "cats-odarthu",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "tol-manor",
+        "title": "Tol Manor"
+      },
+      {
+        "kind": "ledger",
+        "id": "ebon-heights",
+        "title": "Ebon Heights"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "jito",
+    "title": "Jito D’ren",
+    "text": [],
+    "tags": null,
+    "group": "In old books",
+    "leaf": {
+      "id": "cats-jito",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail"
+      }
+    ]
+  },
+  {
     "cat": "Places",
     "id": "royal-city-of-faelspire",
     "title": "The Royal City of Faelspire",
@@ -2098,6 +3877,14 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
@@ -2158,6 +3945,10 @@
       "id": "places-aard-voreath-templu",
       "sealed": [
         {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
           "heading": "The Divergent Path · the third bead",
           "earned": "The Divergent Path, bead 3"
         }
@@ -2173,6 +3964,11 @@
         "kind": "ledger",
         "id": "mokto",
         "title": "M’okto Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "kaelen",
+        "title": "K’aelen"
       },
       {
         "kind": "ledger",
@@ -2196,23 +3992,28 @@
       },
       {
         "kind": "ledger",
-        "id": "pact",
-        "title": "The Pact of the Nine tapestry"
-      },
-      {
-        "kind": "ledger",
-        "id": "guardians",
-        "title": "Templu Guardian figurines"
-      },
-      {
-        "kind": "ledger",
         "id": "nekonomicon",
         "title": "The Nekonomicon"
       },
       {
         "kind": "ledger",
-        "id": "voreath",
-        "title": "Voreath"
+        "id": "pact",
+        "title": "The Pact of the Nine"
+      },
+      {
+        "kind": "ledger",
+        "id": "guardians",
+        "title": "The Templu Guardians"
+      },
+      {
+        "kind": "ledger",
+        "id": "magicell",
+        "title": "The Magicell and Wellspring Incatporated"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
       },
       {
         "kind": "leaf",
@@ -2263,6 +4064,11 @@
         "kind": "ledger",
         "id": "axmar",
         "title": "Professor Axmar"
+      },
+      {
+        "kind": "ledger",
+        "id": "voreath",
+        "title": "Voreath"
       }
     ]
   },
@@ -2357,8 +4163,23 @@
       },
       {
         "kind": "ledger",
+        "id": "construct",
+        "title": "The Construct"
+      },
+      {
+        "kind": "ledger",
+        "id": "tetrad",
+        "title": "The Tetrad"
+      },
+      {
+        "kind": "ledger",
         "id": "script",
         "title": "First Era script"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
       },
       {
         "kind": "leaf",
@@ -2385,7 +4206,12 @@
     },
     "leaf": {
       "id": "places-mount-sylvest",
-      "sealed": []
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
     },
     "links": [
       {
@@ -2428,6 +4254,10 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
@@ -2441,6 +4271,11 @@
         "kind": "ledger",
         "id": "alaric",
         "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "rath",
+        "title": "King R’ath Sabersmile"
       },
       {
         "kind": "ledger",
@@ -2461,6 +4296,11 @@
         "kind": "ledger",
         "id": "centerline-street",
         "title": "Centerline Street"
+      },
+      {
+        "kind": "ledger",
+        "id": "threesun-ball",
+        "title": "The ThreeSun Ball"
       }
     ]
   },
@@ -2487,10 +4327,19 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "silthyae",
+        "title": "Corporal Silthyae"
+      },
       {
         "kind": "ledger",
         "id": "royal-palace",
@@ -2513,7 +4362,12 @@
     },
     "leaf": {
       "id": "places-gistli-square",
-      "sealed": []
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -2549,6 +4403,10 @@
         {
           "heading": "The Furbidden Voyd · the third bead",
           "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
         },
         {
           "heading": "The Divergent Path · the third bead",
@@ -2594,6 +4452,11 @@
       },
       {
         "kind": "ledger",
+        "id": "odarthu",
+        "title": "Ebon O’darthu Tol"
+      },
+      {
+        "kind": "ledger",
         "id": "ebon-heights",
         "title": "Ebon Heights"
       }
@@ -2619,6 +4482,11 @@
       "sealed": []
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "odarthu",
+        "title": "Ebon O’darthu Tol"
+      },
       {
         "kind": "ledger",
         "id": "royal-city-of-faelspire",
@@ -2668,6 +4536,11 @@
         "kind": "ledger",
         "id": "leba",
         "title": "Leba Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "rose-whitebelly",
+        "title": "Rose Whitebelly"
       }
     ]
   },
@@ -2768,7 +4641,7 @@
       {
         "kind": "ledger",
         "id": "diamond-bloom",
-        "title": "The Diamond Bloom"
+        "title": "The three suns and the Diamond Bloom"
       }
     ]
   },
@@ -2788,6 +4661,10 @@
     "leaf": {
       "id": "places-upper-commerce",
       "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
         {
           "heading": "The Divergent Path · the second bead",
           "earned": "The Divergent Path, bead 2"
@@ -2835,6 +4712,10 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
         }
       ]
     },
@@ -2868,6 +4749,11 @@
         "kind": "ledger",
         "id": "tradewinds",
         "title": "Tradewinds"
+      },
+      {
+        "kind": "ledger",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower"
       }
     ]
   },
@@ -2900,6 +4786,16 @@
     "links": [
       {
         "kind": "ledger",
+        "id": "razny",
+        "title": "Razny"
+      },
+      {
+        "kind": "ledger",
+        "id": "retch",
+        "title": "Retch"
+      },
+      {
+        "kind": "ledger",
         "id": "royal-city-of-faelspire",
         "title": "The Royal City of Faelspire"
       },
@@ -2912,6 +4808,11 @@
         "kind": "ledger",
         "id": "low-street",
         "title": "Low Street"
+      },
+      {
+        "kind": "ledger",
+        "id": "baubles",
+        "title": "Infusibles"
       }
     ]
   },
@@ -2937,6 +4838,11 @@
         "kind": "ledger",
         "id": "greytails",
         "title": "King Catophilus and Queen M’areta Greytail"
+      },
+      {
+        "kind": "ledger",
+        "id": "grix",
+        "title": "Grix"
       }
     ]
   },
@@ -3077,9 +4983,19 @@
     },
     "leaf": {
       "id": "places-felixia-street",
-      "sealed": []
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "lazuli",
+        "title": "The Great Lazuli"
+      },
       {
         "kind": "ledger",
         "id": "felixiata",
@@ -3120,7 +5036,7 @@
       {
         "kind": "ledger",
         "id": "diamond-bloom",
-        "title": "The Diamond Bloom"
+        "title": "The three suns and the Diamond Bloom"
       }
     ]
   },
@@ -3355,6 +5271,11 @@
         "kind": "ledger",
         "id": "high-street",
         "title": "High Street"
+      },
+      {
+        "kind": "ledger",
+        "id": "diamond-bloom",
+        "title": "The three suns and the Diamond Bloom"
       }
     ]
   },
@@ -3381,6 +5302,14 @@
         {
           "heading": "The Furbidden Voyd · the third bead",
           "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
         }
       ]
     },
@@ -3545,6 +5474,10 @@
         {
           "heading": "The Divergent Path · the first bead",
           "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
         }
       ]
     },
@@ -3643,6 +5576,11 @@
         "kind": "ledger",
         "id": "eastern-forest",
         "title": "The Eastern Forest"
+      },
+      {
+        "kind": "ledger",
+        "id": "strays",
+        "title": "The Strays"
       }
     ]
   },
@@ -3671,8 +5609,28 @@
     "links": [
       {
         "kind": "ledger",
+        "id": "denidrata-sol",
+        "title": "Denidrata Sol"
+      },
+      {
+        "kind": "ledger",
         "id": "forest-primeval",
         "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "wellsprings",
+        "title": "Wellsprings"
+      },
+      {
+        "kind": "ledger",
+        "id": "voyd-adherents",
+        "title": "The Voyd Adherents"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-event",
+        "title": "The Event"
       },
       {
         "kind": "leaf",
@@ -3753,146 +5711,67 @@
   },
   {
     "cat": "Things",
-    "id": "baubles",
-    "title": "Voreathic baubles",
+    "id": "voreath",
+    "title": "Voreath",
     "text": [
-      "Infusible amethyst baubles. Sory’n kept a quartet on her dresser, one for each element she once aspired to master."
-    ],
-    "tags": {
-      "stream": "The Divergent Path",
-      "earned": "Open to every reader",
-      "knownBy": "Sory'n",
-      "pages": "DP p. 28"
-    },
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "soryn",
-        "title": "Sory’n of Tol"
-      }
-    ]
-  },
-  {
-    "cat": "Things",
-    "id": "pact",
-    "title": "The Pact of the Nine tapestry",
-    "text": [
-      "The Pact of the Nine tapestry hangs in the Templu."
-    ],
-    "tags": {
-      "stream": "The Divergent Path",
-      "earned": "Open to every reader",
-      "knownBy": "Guild Magicians",
-      "pages": "DP p. 88"
-    },
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "aard-voreath-templu",
-        "title": "Aard Voreath Templu"
-      },
-      {
-        "kind": "leaf",
-        "id": "refectory",
-        "title": "The Templu refectory"
-      }
-    ]
-  },
-  {
-    "cat": "Things",
-    "id": "guardians",
-    "title": "Templu Guardian figurines",
-    "text": [
-      "Paw-sized soapstone renderings of a Templu Guardian, sold by trinket vendors. The one-eyed figurine is a Guild-approved talisman, mass-produced, blessed by a clerk who never conjured a spark in his life."
-    ],
-    "tags": {
-      "stream": "Both tellings",
-      "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "FV p. 204 · DP p. 12"
-    },
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "aard-voreath-templu",
-        "title": "Aard Voreath Templu"
-      }
-    ]
-  },
-  {
-    "cat": "Things",
-    "id": "script",
-    "title": "First Era script",
-    "text": [
-      "Script of the First Era: horizontal and vertical dashes like claw-marks, carved into the risers of the Golden Stairway and in circular clusters on the lingams of the Proving Ground."
+      "The ordinary magic of Nyandor, and the only kind the Guild teaches. Voreath borrows from nature: a caster sets an intention, takes the sacred pawsitions, reaches the Null State, and draws on the flow of the Mewniverse. Bent toward self-gain, the Vulgate teaches, the channel narrows and the spell weakens.",
+      "By Guild doctrine only the Felix Magistrae carry the spark. Everyone else was cut off from magic after the Great Severing, and the gift cannot be picked up by any cat who wants it."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
       "earned": "Open to every reader",
-      "knownBy": "the Initiates on the Proving Ground",
-      "pages": "FV p. 30"
+      "knownBy": "the Guild of Voreath, the Initiates on the Proving Ground, Professor Axmar",
+      "pages": "FV p. 12, 14"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-voreath",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
         "kind": "ledger",
-        "id": "proving-ground",
-        "title": "The Proving Ground"
+        "id": "syrass",
+        "title": "Senior Instructor Syrass"
       },
       {
         "kind": "ledger",
-        "id": "mount-sylvest",
-        "title": "Mount Sylvest"
-      }
-    ]
-  },
-  {
-    "cat": "Things",
-    "id": "nekonomicon",
-    "title": "The Nekonomicon",
-    "text": [
-      "The Nekonomicon is the Guild’s grimoire.",
-      "New Magicians paw-print it at their induction."
-    ],
-    "tags": {
-      "stream": "Both tellings",
-      "earned": "Open to every reader",
-      "knownBy": "Guild Magicians, Leba",
-      "pages": "FV p. 78 · DP p. 92"
-    },
-    "sealed": true,
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "aard-voreath-templu",
-        "title": "Aard Voreath Templu"
+        "id": "null-state",
+        "title": "The Null State and Stillness"
       },
       {
-        "kind": "leaf",
-        "id": "neekonomicon",
-        "title": "The Nekonomicon"
-      }
-    ]
-  },
-  {
-    "cat": "Things",
-    "id": "voreath",
-    "title": "Voreath",
-    "text": [
-      "Voreath is conventional magic, which borrows from nature.",
-      "Pawsitions are the sacred paw forms used in casting. The Null State is the threshold where mind and magic merge.",
-      "The Nyand is the living ground through which wellsprings bleed."
-    ],
-    "tags": {
-      "stream": "Both tellings",
-      "earned": "Open to every reader",
-      "knownBy": "Guild Magicians, the Initiates on the Proving Ground",
-      "pages": "FV p. 33 · DP p. 5"
-    },
-    "links": [
+        "kind": "ledger",
+        "id": "nyand",
+        "title": "The Nyand"
+      },
       {
         "kind": "ledger",
-        "id": "aard-voreath-templu",
-        "title": "Aard Voreath Templu"
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "felix-magistrae",
+        "title": "The Felix Magistrae"
+      },
+      {
+        "kind": "ledger",
+        "id": "acatdemy",
+        "title": "The Acatdemy"
+      },
+      {
+        "kind": "ledger",
+        "id": "pact",
+        "title": "The Pact of the Nine"
       },
       {
         "kind": "leaf",
@@ -3908,18 +5787,785 @@
   },
   {
     "cat": "Things",
-    "id": "leoran",
-    "title": "Leoran",
+    "id": "null-state",
+    "title": "The Null State and Stillness",
     "text": [
-      "The Mewniverse lived in Leoran’s mind."
+      "The meditative threshold where mind and magic merge. Every spell an Initiate learns begins here, and the Acatdemy spends years drilling it.",
+      "It cannot be forced. Rage, fear or a father’s face in the mind’s eye will break it, and then the magic will not come."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, Sory'n",
+      "pages": "FV p. 1, 26"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-null-state",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "voreath",
+        "title": "Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "construct",
+        "title": "The Construct"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "construct",
+    "title": "The Construct",
+    "text": [
+      "The inner theatre of a casting. An Initiate inside the Construct sees through remote projection, soaring above Mount Sylvest or through the clouds, while the body on the Proving Ground moves through its pawsitions.",
+      "What breaks the caster’s concentration breaks the Construct. At the Assessment, Sory’n’s father’s voice tears through it and she falls out of the sky."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, Sory'n, the three Witnesses",
+      "pages": "FV p. 38"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-construct",
+      "sealed": []
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "null-state",
+        "title": "The Null State and Stillness"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
+      },
+      {
+        "kind": "ledger",
+        "id": "proving-ground",
+        "title": "The Proving Ground"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "tetrad",
+    "title": "The Tetrad",
+    "text": [
+      "The four elemental disciplines, and the four parts of the Assessment: one for each lingam on the Proving Ground. Aeromancy and Pyromancy are two of them."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, Orachys",
+      "pages": "FV p. 22"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-tetrad",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
+      },
+      {
+        "kind": "ledger",
+        "id": "proving-ground",
+        "title": "The Proving Ground"
+      },
+      {
+        "kind": "ledger",
+        "id": "baubles",
+        "title": "Infusibles"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "familiars",
+    "title": "Familiars",
+    "text": [
+      "A familiar is a creature called into being by a caster’s feeling, not by will. Sory’n’s is Ember, a fire panther, and when the gratitude that made her is gone, she will not come."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "Sory'n",
+      "pages": "FV p. 6"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-familiars",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "velutio",
+        "title": "Velutio"
+      },
+      {
+        "kind": "ledger",
+        "id": "morands-fables",
+        "title": "M’orand’s Fables"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "obsidian-beast",
+        "title": "The Obsidian Beast"
+      },
+      {
+        "kind": "leaf",
+        "id": "ember",
+        "title": "Ember"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "wellsprings",
+    "title": "Wellsprings",
+    "text": [
+      "Places where the living ground of the Nyand bleeds magic, and where it runs strongest."
+    ],
+    "tags": {
+      "stream": "Both tellings",
+      "earned": "Open to every reader",
+      "pages": "Series reference"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-wellsprings",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "nyand",
+        "title": "The Nyand"
+      },
+      {
+        "kind": "ledger",
+        "id": "warped-ashai",
+        "title": "The Warped Ashai"
+      },
+      {
+        "kind": "ledger",
+        "id": "magicell",
+        "title": "The Magicell and Wellspring Incatporated"
+      },
+      {
+        "kind": "ledger",
+        "id": "titi",
+        "title": "Titi"
+      },
+      {
+        "kind": "leaf",
+        "id": "the-nyand",
+        "title": "The Nyand"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "nyand",
+    "title": "The Nyand",
+    "text": [
+      "The living ground of Nyandor, and the source of its magic. New Magicians swear their vow by it."
+    ],
+    "tags": {
+      "stream": "Both tellings",
+      "earned": "Open to every reader",
+      "pages": "Series reference"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-nyand",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "voreath",
+        "title": "Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "wellsprings",
+        "title": "Wellsprings"
+      },
+      {
+        "kind": "leaf",
+        "id": "the-nyand",
+        "title": "The Nyand"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "baubles",
+    "title": "Infusibles",
+    "text": [
+      "Amethyst baubles that hold a charge of Voreath. Initiates practise on them: a dodecahedron spins, rises and brightens when a spell takes. Sory’n keeps a row on her dresser, one for each element she means to master.",
+      "When she cannot reach the Null State, it lies dead in her paws."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "Sory'n",
+      "pages": "FV p. 20, 26"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-baubles",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "retch",
+        "title": "Retch"
+      },
+      {
+        "kind": "ledger",
+        "id": "tetrad",
+        "title": "The Tetrad"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "felixiata",
+        "title": "Felixiata"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "script",
+    "title": "First Era script",
+    "text": [
+      "The writing of the First Era: short horizontal and vertical strokes that look like claw-marks. It rings the four lingams of the Proving Ground in circular clusters and is carved into every riser of the Golden Stairway. Few living cats can read it.",
+      "The lingams’ script answers the caster. When Sory’n falters at the Assessment, the fire lingam’s script flickers like a bad connection."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, Leba, Doye, Chartru'el, Orachys",
+      "pages": "FV p. 32, 38"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-script",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "proving-ground",
+        "title": "The Proving Ground"
+      },
+      {
+        "kind": "ledger",
+        "id": "mount-sylvest",
+        "title": "Mount Sylvest"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
+      },
+      {
+        "kind": "ledger",
+        "id": "tuftwallow",
+        "title": "“Arcane” Arthur Tuftwallow"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "nekonomicon",
+    "title": "The Nekonomicon",
+    "text": [
+      "The Guild of Voreath’s grimoire and living record: the lineage of every spell, pawsition and derivation, added to by Magicians for more than three thousand years."
+    ],
+    "tags": {
+      "stream": "Both tellings",
+      "earned": "Open to every reader",
+      "pages": "Series reference"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-nekonomicon",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "kaelen",
+        "title": "K’aelen"
+      },
+      {
+        "kind": "ledger",
+        "id": "aard-voreath-templu",
+        "title": "Aard Voreath Templu"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "vulgate",
+        "title": "The Unified Vulgate"
+      },
+      {
+        "kind": "leaf",
+        "id": "neekonomicon",
+        "title": "The Nekonomicon"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "vulgate",
+    "title": "The Unified Vulgate",
+    "text": [
+      "The Guild’s scripture and rulebook, and the source of everything an Initiate is quizzed on. Sory’n can recite it by chapter and verse.",
+      "Its Instructions for Assessment are blunt: the test is not how an Initiate performs, but where they break."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, Professor Axmar",
+      "pages": "FV p. 14, 28"
+    },
+    "group": "The art",
+    "leaf": {
+      "id": "things-vulgate",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "nekonomicon",
+        "title": "The Nekonomicon"
+      },
+      {
+        "kind": "ledger",
+        "id": "great-severing",
+        "title": "The Great Severing"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "the-assessment",
+    "title": "The Assessment",
+    "text": [
+      "The four-part trial on the Proving Ground that decides whether an Initiate joins the Guild of Voreath. The Initiate performs the Tetrad before the lingams, a professor and three hooded Witnesses from the High Council.",
+      "Both tellings begin from the same Assessment, and in both Sory’n fails it. C.A.T. calls that failure one of the constants."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, the three Witnesses, Professor Axmar, C.A.T.",
+      "pages": "FV p. 32, 38"
+    },
+    "group": "Rites and laws",
+    "leaf": {
+      "id": "things-the-assessment",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "construct",
+        "title": "The Construct"
+      },
+      {
+        "kind": "ledger",
+        "id": "tetrad",
+        "title": "The Tetrad"
+      },
+      {
+        "kind": "ledger",
+        "id": "script",
+        "title": "First Era script"
+      },
+      {
+        "kind": "ledger",
+        "id": "vulgate",
+        "title": "The Unified Vulgate"
+      },
+      {
+        "kind": "ledger",
+        "id": "proving-ground",
+        "title": "The Proving Ground"
+      },
+      {
+        "kind": "ledger",
+        "id": "axmar",
+        "title": "Professor Axmar"
+      },
+      {
+        "kind": "ledger",
+        "id": "firetooth",
+        "title": "L’friari Firetooth"
+      },
+      {
+        "kind": "ledger",
+        "id": "blueye",
+        "title": "Trag’os Blueye"
+      },
+      {
+        "kind": "ledger",
+        "id": "sanctity-oath",
+        "title": "The Sanctity Oath"
+      },
+      {
+        "kind": "leaf",
+        "id": "the-constant",
+        "title": "The failed Assessment"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "sanctity-oath",
+    "title": "The Sanctity Oath",
+    "text": [
+      "The oath every Initiate swears. It binds them for life, whether or not they ever join the Guild. P’taxx broke it, and that is why he was declaimed."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, P'taxx, Professor Axmar",
+      "pages": "FV p. 30"
+    },
+    "group": "Rites and laws",
+    "leaf": {
+      "id": "things-sanctity-oath",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-assessment",
+        "title": "The Assessment"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "edict-of-concealment",
+    "title": "The Edict of Concealment",
+    "text": [
+      "C.A.T. tells the reader that after the Great Severing, the High Council of Faelspire kept what remained of magic under tight claw with this edict, so it stayed with the powerful."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
       "earned": "Open to every reader",
       "knownBy": "C.A.T.",
-      "pages": "FV p. 40"
+      "pages": "FV p. 10"
+    },
+    "group": "Rites and laws",
+    "leaf": {
+      "id": "things-edict-of-concealment",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "great-severing",
+        "title": "The Great Severing"
+      },
+      {
+        "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
+      },
+      {
+        "kind": "ledger",
+        "id": "strays",
+        "title": "The Strays"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "state-security-act",
+    "title": "The State Security Act",
+    "text": [],
+    "tags": null,
+    "group": "Rites and laws",
+    "leaf": {
+      "id": "things-state-security-act",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-event",
+        "title": "The Event"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "threesun-ball",
+    "title": "The ThreeSun Ball",
+    "text": [
+      "The year’s most exclusive event, held in the Palace’s glass-domed Grand Rotunda: courtiers, foreign dignitaries and the season’s new Guild Magicians in their purple sashes."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "Leba, Doye, Chartru'el, Sory'n",
+      "pages": "FV p. 20"
+    },
+    "group": "Rites and laws",
+    "leaf": {
+      "id": "things-threesun-ball",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "tritt",
+        "title": "T’ritt Tailsfore"
+      },
+      {
+        "kind": "ledger",
+        "id": "mountebanks",
+        "title": "Alf and Art Mountebank"
+      },
+      {
+        "kind": "ledger",
+        "id": "royal-palace",
+        "title": "The Royal Palace"
+      },
+      {
+        "kind": "ledger",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail"
+      },
+      {
+        "kind": "ledger",
+        "id": "diamond-bloom",
+        "title": "The three suns and the Diamond Bloom"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "leoran",
+    "title": "Leoran",
+    "text": [
+      "The Creator, the Endless One. Cats pray to him and swear by him. His blessing first gave them higher thought and magic, a gift they call the Ascension.",
+      "His heaven is Aurathel, the After Place, and its opposite is Cathenna.",
+      "C.A.T. tells the reader the whole Mewniverse once existed in Leoran’s mind."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "C.A.T., Sory'n",
+      "pages": "FV p. 1, 10, 40"
+    },
+    "group": "The realm",
+    "leaf": {
+      "id": "things-leoran",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "great-severing",
+        "title": "The Great Severing"
+      },
+      {
+        "kind": "ledger",
+        "id": "cat",
+        "title": "C.A.T., Creator of All Tales"
+      },
       {
         "kind": "leaf",
         "id": "voyd",
@@ -3929,18 +6575,157 @@
   },
   {
     "cat": "Things",
+    "id": "great-severing",
+    "title": "The Great Severing",
+    "text": [
+      "The catastrophe that ended the First Era, about three thousand years ago. Most of what was known was lost.",
+      "The Guild teaches that a selfish mass of common conjurations caused it, and that Leoran took the gift back from all but the Felix Magistrae. Every Initiate learns it."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "C.A.T., Professor Axmar, the Initiates on the Proving Ground, the Guild of Voreath",
+      "pages": "FV p. 10, 14"
+    },
+    "group": "The realm",
+    "leaf": {
+      "id": "things-great-severing",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "denidrata-sol",
+        "title": "Denidrata Sol"
+      },
+      {
+        "kind": "ledger",
+        "id": "registus",
+        "title": "King Registus"
+      },
+      {
+        "kind": "ledger",
+        "id": "vulgate",
+        "title": "The Unified Vulgate"
+      },
+      {
+        "kind": "ledger",
+        "id": "edict-of-concealment",
+        "title": "The Edict of Concealment"
+      },
+      {
+        "kind": "ledger",
+        "id": "leoran",
+        "title": "Leoran"
+      },
+      {
+        "kind": "leaf",
+        "id": "voyd",
+        "title": "The Voyd"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "diamond-bloom",
+    "title": "The three suns and the Diamond Bloom",
+    "text": [
+      "Nyandor has three suns. Sauriat rises first, orange and benevolent; Megolon and Nartai follow from opposite corners of the sky. At Noontide all three stand at their peaks and every cat on Centerline Street trails a diamond-shaped shadow.",
+      "The city has made a trade of it. Bakers sell Diamond Loaves, perfumers bottle its essence, tea houses brew blends the colour of Noontide light, and kites and garlands repeat its symmetry."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "every cat of Faelspire",
+      "pages": "FV p. 28, 30"
+    },
+    "group": "The realm",
+    "leaf": {
+      "id": "things-diamond-bloom",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "centerline-street",
+        "title": "Centerline Street"
+      },
+      {
+        "kind": "ledger",
+        "id": "threesun-ball",
+        "title": "The ThreeSun Ball"
+      },
+      {
+        "kind": "ledger",
+        "id": "commerce-district",
+        "title": "The Commerce District"
+      },
+      {
+        "kind": "ledger",
+        "id": "tail-tip-lane",
+        "title": "Tail Tip Lane"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
     "id": "hornblower",
     "title": "The Faelspiran Hornblower",
     "text": [
-      "The Faelspiran Hornblower is the city’s paper. Its readers lounge on velvet pillows with the day’s headline."
+      "The city’s paper, at 41 Ink Street in Lower Commerce, and the house that prints both books. Its imprint line changes between the tellings: in The Furbidden Voyd it belongs to Hornblower Publishing.",
+      "In The Divergent Path the same imprint is a subsidiary of the Royal House of Greytail."
     ],
     "tags": {
-      "stream": "The Divergent Path",
+      "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "DP p. 104"
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "The realm",
+    "leaf": {
+      "id": "things-hornblower",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "ataxx",
+        "title": "Ataxx"
+      },
       {
         "kind": "ledger",
         "id": "cattinson",
@@ -3960,32 +6745,747 @@
         "kind": "ledger",
         "id": "yellowtail",
         "title": "Ossi’van Yellowtail"
+      },
+      {
+        "kind": "ledger",
+        "id": "lower-commerce",
+        "title": "Lower Commerce"
+      },
+      {
+        "kind": "ledger",
+        "id": "the-event",
+        "title": "The Event"
+      },
+      {
+        "kind": "ledger",
+        "id": "magicell",
+        "title": "The Magicell and Wellspring Incatporated"
       }
     ]
   },
   {
     "cat": "Things",
-    "id": "diamond-bloom",
-    "title": "The Diamond Bloom",
-    "text": [
-      "At Noontide the three suns, Sauriat, Megolon and Nartai, turn the streets of Faelspire into a sparkling canvas: the Diamond Bloom."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "FV p. 28"
+    "id": "pact",
+    "title": "The Pact of the Nine",
+    "text": [],
+    "tags": null,
+    "group": "The realm",
+    "leaf": {
+      "id": "things-pact",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
         "kind": "ledger",
-        "id": "centerline-street",
-        "title": "Centerline Street"
+        "id": "aard-voreath-templu",
+        "title": "Aard Voreath Templu"
       },
       {
         "kind": "ledger",
-        "id": "commerce-district",
-        "title": "The Commerce District"
+        "id": "voreath",
+        "title": "Voreath"
+      },
+      {
+        "kind": "leaf",
+        "id": "refectory",
+        "title": "The Templu refectory"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "guardians",
+    "title": "The Templu Guardians",
+    "text": [],
+    "tags": null,
+    "group": "The realm",
+    "leaf": {
+      "id": "things-guardians",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "aard-voreath-templu",
+        "title": "Aard Voreath Templu"
+      },
+      {
+        "kind": "ledger",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "morands-fables",
+    "title": "M’orand’s Fables",
+    "text": [
+      "Sory’n’s favourite book since kittenhood, which her father used to read to her aloud."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "Sory'n, Orachys",
+      "pages": "FV p. 20"
+    },
+    "group": "The realm",
+    "leaf": {
+      "id": "things-morands-fables",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "morand",
+        "title": "M’orand"
+      },
+      {
+        "kind": "ledger",
+        "id": "familiars",
+        "title": "Familiars"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "leaf",
+        "id": "ember",
+        "title": "Ember"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "story-dice",
+    "title": "C.A.T.’s dice",
+    "text": [
+      "Four dice of dark, unfamiliar wood, which C.A.T. throws in his cave before each telling: a laurel wreath, a double-edged blade, a cat’s head with its shadow, a cracked tower.",
+      "Before The Divergent Path, the dice tremble on the stone without being touched. To C.A.T. it feels less like chance than gravity."
+    ],
+    "tags": {
+      "stream": "The Divergent Path",
+      "earned": "Open to every reader",
+      "knownBy": "C.A.T.",
+      "pages": "DP p. 4, 6"
+    },
+    "group": "The realm",
+    "leaf": {
+      "id": "things-story-dice",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "cat",
+        "title": "C.A.T., Creator of All Tales"
+      },
+      {
+        "kind": "leaf",
+        "id": "the-constant",
+        "title": "The failed Assessment"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "en-tas",
+    "title": "En’tas",
+    "text": [],
+    "tags": null,
+    "group": "The realm",
+    "leaf": {
+      "id": "things-en-tas",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
+      },
+      {
+        "kind": "ledger",
+        "id": "magicell",
+        "title": "The Magicell and Wellspring Incatporated"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "magicell",
+    "title": "The Magicell and Wellspring Incatporated",
+    "text": [],
+    "tags": null,
+    "group": "The realm",
+    "leaf": {
+      "id": "things-magicell",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "wellsprings",
+        "title": "Wellsprings"
+      },
+      {
+        "kind": "ledger",
+        "id": "en-tas",
+        "title": "En’tas"
+      },
+      {
+        "kind": "ledger",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower"
+      },
+      {
+        "kind": "ledger",
+        "id": "aard-voreath-templu",
+        "title": "Aard Voreath Templu"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "guild",
+    "title": "The Magical Guild of Voreath",
+    "text": [
+      "The order of licensed Magicians, seated in the Templu and led by Esteemed Archmage Orachys of Tol. It controls who may practise magic, what may be taught, and what may be remembered.",
+      "Its High Council has kept magic among the powerful since the Great Severing."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "every cat of Faelspire, C.A.T.",
+      "pages": "FV p. 1, 10"
+    },
+    "group": "Orders and clowders",
+    "leaf": {
+      "id": "things-guild",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "utara",
+        "title": "U’tara Bushymane"
+      },
+      {
+        "kind": "ledger",
+        "id": "council",
+        "title": "The Guild Council"
+      },
+      {
+        "kind": "ledger",
+        "id": "voreath",
+        "title": "Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "nekonomicon",
+        "title": "The Nekonomicon"
+      },
+      {
+        "kind": "ledger",
+        "id": "sanctity-oath",
+        "title": "The Sanctity Oath"
+      },
+      {
+        "kind": "ledger",
+        "id": "edict-of-concealment",
+        "title": "The Edict of Concealment"
+      },
+      {
+        "kind": "ledger",
+        "id": "aard-voreath-templu",
+        "title": "Aard Voreath Templu"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "vulgate",
+        "title": "The Unified Vulgate"
+      },
+      {
+        "kind": "ledger",
+        "id": "felix-magistrae",
+        "title": "The Felix Magistrae"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "felix-magistrae",
+    "title": "The Felix Magistrae",
+    "text": [
+      "Cats born with the spark: by Guild reckoning, the only ones left since the Great Severing."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Guild of Voreath, the Initiates on the Proving Ground",
+      "pages": "FV p. 14"
+    },
+    "group": "Orders and clowders",
+    "leaf": {
+      "id": "things-felix-magistrae",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "voreath",
+        "title": "Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath"
+      },
+      {
+        "kind": "ledger",
+        "id": "leba",
+        "title": "Leba Whitebelly"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "kiton",
+    "title": "The Royal Kiton",
+    "text": [
+      "The King’s secret police, led by Alaric R’ast."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "Orders and clowders",
+    "leaf": {
+      "id": "things-kiton",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "colbra",
+        "title": "General C’olbra"
+      },
+      {
+        "kind": "ledger",
+        "id": "sithris",
+        "title": "Sith’ris"
+      },
+      {
+        "kind": "ledger",
+        "id": "retch",
+        "title": "Retch"
+      },
+      {
+        "kind": "ledger",
+        "id": "alaric",
+        "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail"
+      },
+      {
+        "kind": "ledger",
+        "id": "strays",
+        "title": "The Strays"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "strays",
+    "title": "The Strays",
+    "text": [
+      "The Guild’s word for the forest clowder led by Mother Ertree.",
+      "In The Divergent Path, P’taxx lives under an assumed name in the Lower City and quietly helps them."
+    ],
+    "tags": {
+      "stream": "Both tellings",
+      "earned": "Open to every reader",
+      "knownBy": "P'taxx",
+      "pages": "Dramatis Fursonae · DP p. 1"
+    },
+    "group": "Orders and clowders",
+    "leaf": {
+      "id": "things-strays",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "dyman",
+        "title": "D’yman"
+      },
+      {
+        "kind": "ledger",
+        "id": "orem",
+        "title": "O’rem"
+      },
+      {
+        "kind": "ledger",
+        "id": "edict-of-concealment",
+        "title": "The Edict of Concealment"
+      },
+      {
+        "kind": "ledger",
+        "id": "kiton",
+        "title": "The Royal Kiton"
+      },
+      {
+        "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
+      },
+      {
+        "kind": "ledger",
+        "id": "iatris",
+        "title": "Iatris"
+      },
+      {
+        "kind": "ledger",
+        "id": "ferals",
+        "title": "The Ferals"
+      },
+      {
+        "kind": "ledger",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "ferals",
+    "title": "The Ferals",
+    "text": [
+      "The forest’s wild warriors, led by Fear-Eater. Pelts, bone trinkets, and claws before magic."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "Orders and clowders",
+    "leaf": {
+      "id": "things-ferals",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "strays",
+        "title": "The Strays"
+      },
+      {
+        "kind": "ledger",
+        "id": "feareater",
+        "title": "Fear-Eater"
+      },
+      {
+        "kind": "ledger",
+        "id": "obsidian-beast",
+        "title": "The Obsidian Beast"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "voyd-adherents",
+    "title": "The Voyd Adherents",
+    "text": [],
+    "tags": null,
+    "group": "Orders and clowders",
+    "leaf": {
+      "id": "things-voyd-adherents",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "the-event",
+        "title": "The Event"
+      },
+      {
+        "kind": "ledger",
+        "id": "warped-ashai",
+        "title": "The Warped Ashai"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "obsidian-beast",
+    "title": "The Obsidian Beast",
+    "text": [],
+    "tags": null,
+    "group": "What the tellings make",
+    "leaf": {
+      "id": "things-obsidian-beast",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "colbra",
+        "title": "General C’olbra"
+      },
+      {
+        "kind": "ledger",
+        "id": "ferals",
+        "title": "The Ferals"
+      },
+      {
+        "kind": "ledger",
+        "id": "yond",
+        "title": "Y’ond"
+      },
+      {
+        "kind": "ledger",
+        "id": "familiars",
+        "title": "Familiars"
+      },
+      {
+        "kind": "leaf",
+        "id": "ember",
+        "title": "Ember"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "the-event",
+    "title": "The Event",
+    "text": [],
+    "tags": null,
+    "group": "What the tellings make",
+    "leaf": {
+      "id": "things-the-event",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "utara",
+        "title": "U’tara Bushymane"
+      },
+      {
+        "kind": "ledger",
+        "id": "state-security-act",
+        "title": "The State Security Act"
+      },
+      {
+        "kind": "ledger",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower"
+      },
+      {
+        "kind": "ledger",
+        "id": "voyd-adherents",
+        "title": "The Voyd Adherents"
+      },
+      {
+        "kind": "ledger",
+        "id": "warped-ashai",
+        "title": "The Warped Ashai"
+      },
+      {
+        "kind": "leaf",
+        "id": "voyd",
+        "title": "The Voyd"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "chorus-of-truths",
+    "title": "The Chorus of Truths",
+    "text": [],
+    "tags": null,
+    "group": "What the tellings make",
+    "leaf": {
+      "id": "things-chorus-of-truths",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "leba",
+        "title": "Leba Whitebelly"
+      },
+      {
+        "kind": "ledger",
+        "id": "doye",
+        "title": "Doye Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "chartruel",
+        "title": "Chartru’el Duskyfur"
+      },
+      {
+        "kind": "leaf",
+        "id": "chorus",
+        "title": "The Chorus of Truths"
       }
     ]
   }

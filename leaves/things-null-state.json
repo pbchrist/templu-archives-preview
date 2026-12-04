@@ -1,0 +1,34 @@
+{
+  "id": "things-null-state",
+  "title": "The Null State and Stillness",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The meditative threshold where mind and magic merge. Every spell an Initiate learns begins here, and the Acatdemy spends years drilling it."
+        },
+        {
+          "kind": "fact",
+          "text": "It cannot be forced. Rage, fear or a father’s face in the mind’s eye will break it, and then the magic will not come."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Sory'n",
+        "pages": "FV p. 1, 26"
+      }
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

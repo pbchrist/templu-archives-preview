@@ -1,0 +1,45 @@
+{
+  "id": "things-hornblower",
+  "title": "The Faelspiran Hornblower",
+  "form": "record",
+  "place": "The realm",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The city’s paper, at 41 Ink Street in Lower Commerce, and the house that prints both books. Its imprint line changes between the tellings: in The Furbidden Voyd it belongs to Hornblower Publishing."
+        },
+        {
+          "kind": "fact",
+          "text": "In The Divergent Path the same imprint is a subsidiary of the Royal House of Greytail."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

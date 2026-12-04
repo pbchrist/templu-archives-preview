@@ -1,0 +1,19 @@
+{
+  "id": "cats-rath",
+  "title": "King R’ath Sabersmile",
+  "form": "record",
+  "place": "In old books",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    }
+  ]
+}

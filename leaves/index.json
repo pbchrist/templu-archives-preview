@@ -364,6 +364,10 @@
           },
           {
             "kind": "fact",
+            "text": "He has many names, Erchidnae and Teshsu’val among them, and calls them all unimportant. He has travelled further than any cat: the Contemplations, the Zyhrrion Road, all seven of Diggeridata’s Tesserae."
+          },
+          {
+            "kind": "fact",
             "text": "He tells the reader that the Mewniverse once lived in Leoran’s mind, was undone into the Voyd, and now survives only inside this tale, and inside whoever is reading it."
           },
           {
@@ -375,11 +379,56 @@
           "stream": "Both tellings",
           "earned": "Open to every reader",
           "knownBy": "C.A.T.",
-          "pages": "Dramatis Fursonae · FV p. 40 · DP p. 6"
+          "pages": "Dramatis Fursonae · FV p. 8, 40 · DP p. 6"
         }
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-denidrata-sol",
+    "title": "Denidrata Sol",
+    "form": "record",
+    "place": "The First Era",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "An Archmage of the First Era, three thousand years gone."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Series reference"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
         "sealed": true
       },
       {
@@ -539,6 +588,14 @@
       {
         "id": "dp-1",
         "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -577,6 +634,14 @@
       {
         "id": "dp-1",
         "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -613,6 +678,14 @@
       },
       {
         "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
         "sealed": true
       }
     ]
@@ -656,6 +729,10 @@
       {
         "id": "dp-2",
         "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -689,6 +766,14 @@
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
         "sealed": true
       },
       {
@@ -726,6 +811,14 @@
         }
       },
       {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
         "id": "dp-3",
         "sealed": true
       }
@@ -761,6 +854,14 @@
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
         "sealed": true
       },
       {
@@ -844,6 +945,10 @@
       {
         "id": "dp-2",
         "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -876,6 +981,10 @@
       },
       {
         "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
         "sealed": true
       },
       {
@@ -922,6 +1031,10 @@
       },
       {
         "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
         "sealed": true
       }
     ]
@@ -974,13 +1087,17 @@
           {
             "kind": "fact",
             "text": "A wheelwright from Lower Commerce, father of two kittens. Sory’n meets him adrift in the dark, and he knows her name from the Hornblower."
+          },
+          {
+            "kind": "fact",
+            "text": "In the dark he calls for his kittens, A’dora and Trysa, and does not know where they are."
           }
         ],
         "tags": {
           "stream": "The Furbidden Voyd",
           "earned": "Open to every reader",
           "knownBy": "Sory'n",
-          "pages": "FV p. 4"
+          "pages": "FV p. 4, 6"
         }
       },
       {
@@ -989,6 +1106,423 @@
       },
       {
         "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-tritt",
+    "title": "T’ritt Tailsfore",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-oanti",
+    "title": "Oanti Tailsfore",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-progess",
+    "title": "Lord Progess Tailsfore",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-chartre",
+    "title": "Lord Chartr’e Duskyfur",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-maelisse",
+    "title": "Maelisse Tines",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-kalay",
+    "title": "Kala’y Ri",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-shae",
+    "title": "S’hae Tigorr",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-dunterlarr",
+    "title": "Roshel Rett D’Unterlarr",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-mountebanks",
+    "title": "Alf and Art Mountebank",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-reeti",
+    "title": "Reet’i",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-rose-whitebelly",
+    "title": "Rose Whitebelly",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-rorick",
+    "title": "Rorick Whitebelly",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-grix",
+    "title": "Grix",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-velutio",
+    "title": "Velutio",
+    "form": "record",
+    "place": "Society cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-ataxx",
+    "title": "Ataxx",
+    "form": "record",
+    "place": "The court and the Council",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-utara",
+    "title": "U’tara Bushymane",
+    "form": "record",
+    "place": "The court and the Council",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-council",
+    "title": "The Guild Council",
+    "form": "record",
+    "place": "The court and the Council",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-kaelen",
+    "title": "K’aelen",
+    "form": "record",
+    "place": "The court and the Council",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-syrass",
+    "title": "Senior Instructor Syrass",
+    "form": "record",
+    "place": "The court and the Council",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-1",
         "sealed": true
       }
     ]
@@ -1052,6 +1586,10 @@
         }
       },
       {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
         "id": "dp-2",
         "sealed": true
       },
@@ -1084,6 +1622,170 @@
           "knownBy": "the Initiates on the Proving Ground, Sory'n",
           "pages": "FV p. 32"
         }
+      }
+    ]
+  },
+  {
+    "id": "cats-colbra",
+    "title": "General C’olbra",
+    "form": "record",
+    "place": "The King’s soldiers",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-sithris",
+    "title": "Sith’ris",
+    "form": "record",
+    "place": "The King’s soldiers",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-silthyae",
+    "title": "Corporal Silthyae",
+    "form": "record",
+    "place": "The King’s soldiers",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-lazuli",
+    "title": "The Great Lazuli",
+    "form": "record",
+    "place": "The Lower City",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-hypecat",
+    "title": "The Hypecat",
+    "form": "record",
+    "place": "The Lower City",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-hatcat",
+    "title": "The Hat Cat",
+    "form": "record",
+    "place": "The Lower City",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-razny",
+    "title": "Razny",
+    "form": "record",
+    "place": "The Lower City",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-retch",
+    "title": "Retch",
+    "form": "record",
+    "place": "The Lower City",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
       }
     ]
   },
@@ -1247,6 +1949,10 @@
         "sealed": true
       },
       {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
         "id": "dp-2",
         "sealed": true
       },
@@ -1288,6 +1994,10 @@
         "sealed": true
       },
       {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
         "id": "dp-2",
         "sealed": true
       },
@@ -1325,6 +2035,10 @@
         "sealed": true
       },
       {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
         "id": "dp-3",
         "sealed": true
       }
@@ -1359,6 +2073,10 @@
       },
       {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
         "sealed": true
       },
       {
@@ -1583,6 +2301,10 @@
       {
         "id": "fv-3",
         "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
       }
     ]
   },
@@ -1678,6 +2400,196 @@
     ]
   },
   {
+    "id": "cats-dyman",
+    "title": "D’yman",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-orem",
+    "title": "O’rem",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-yuna",
+    "title": "Y’una",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-morand",
+    "title": "M’orand",
+    "form": "record",
+    "place": "In old books",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Author of M’orand’s Fables."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n",
+          "pages": "FV p. 20"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-registus",
+    "title": "King Registus",
+    "form": "record",
+    "place": "In old books",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-rath",
+    "title": "King R’ath Sabersmile",
+    "form": "record",
+    "place": "In old books",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-odarthu",
+    "title": "Ebon O’darthu Tol",
+    "form": "record",
+    "place": "In old books",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Sory’n’s grandfather, the Archmage Ebon Heights is named for. He was the first to see that the title opened doors to power, and Tol Manor is his ambition built in stone."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n",
+          "pages": "FV p. 20"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-jito",
+    "title": "Jito D’ren",
+    "form": "record",
+    "place": "In old books",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": []
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
     "id": "places-royal-city-of-faelspire",
     "title": "The Royal City of Faelspire",
     "form": "record",
@@ -1708,6 +2620,14 @@
       },
       {
         "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
         "sealed": true
       }
     ]
@@ -1740,6 +2660,10 @@
           "knownBy": "Sory'n",
           "pages": "The Faelspire atlas · FV p. 40"
         }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
       },
       {
         "id": "dp-3",
@@ -1879,6 +2803,10 @@
           "knownBy": "the Initiates on the Proving Ground",
           "pages": "The Faelspire atlas · FV p. 28, 30"
         }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -1912,6 +2840,10 @@
       },
       {
         "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
         "sealed": true
       }
     ]
@@ -1947,6 +2879,10 @@
       {
         "id": "dp-1",
         "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -1973,6 +2909,10 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
       }
     ]
   },
@@ -2007,6 +2947,10 @@
       },
       {
         "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
         "sealed": true
       },
       {
@@ -2166,6 +3110,10 @@
         }
       },
       {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
         "id": "dp-2",
         "sealed": true
       }
@@ -2201,6 +3149,10 @@
       },
       {
         "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
         "sealed": true
       }
     ]
@@ -2383,6 +3335,10 @@
           "knownBy": "Doye, Leba",
           "pages": "The Faelspire atlas · FV p. 18"
         }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
       }
     ]
   },
@@ -2660,6 +3616,14 @@
       {
         "id": "fv-3",
         "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
       }
     ]
   },
@@ -2776,6 +3740,10 @@
       {
         "id": "dp-1",
         "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
       }
     ]
   },
@@ -2862,6 +3830,1131 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      }
+    ]
+  },
+  {
+    "id": "things-voreath",
+    "title": "Voreath",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The ordinary magic of Nyandor, and the only kind the Guild teaches. Voreath borrows from nature: a caster sets an intention, takes the sacred pawsitions, reaches the Null State, and draws on the flow of the Mewniverse. Bent toward self-gain, the Vulgate teaches, the channel narrows and the spell weakens."
+          },
+          {
+            "kind": "fact",
+            "text": "By Guild doctrine only the Felix Magistrae carry the spark. Everyone else was cut off from magic after the Great Severing, and the gift cannot be picked up by any cat who wants it."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Guild of Voreath, the Initiates on the Proving Ground, Professor Axmar",
+          "pages": "FV p. 12, 14"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-null-state",
+    "title": "The Null State and Stillness",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The meditative threshold where mind and magic merge. Every spell an Initiate learns begins here, and the Acatdemy spends years drilling it."
+          },
+          {
+            "kind": "fact",
+            "text": "It cannot be forced. Rage, fear or a father’s face in the mind’s eye will break it, and then the magic will not come."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, Sory'n",
+          "pages": "FV p. 1, 26"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-construct",
+    "title": "The Construct",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The inner theatre of a casting. An Initiate inside the Construct sees through remote projection, soaring above Mount Sylvest or through the clouds, while the body on the Proving Ground moves through its pawsitions."
+          },
+          {
+            "kind": "fact",
+            "text": "What breaks the caster’s concentration breaks the Construct. At the Assessment, Sory’n’s father’s voice tears through it and she falls out of the sky."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, Sory'n, the three Witnesses",
+          "pages": "FV p. 38"
+        }
+      }
+    ]
+  },
+  {
+    "id": "things-tetrad",
+    "title": "The Tetrad",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The four elemental disciplines, and the four parts of the Assessment: one for each lingam on the Proving Ground. Aeromancy and Pyromancy are two of them."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, Orachys",
+          "pages": "FV p. 22"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-familiars",
+    "title": "Familiars",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A familiar is a creature called into being by a caster’s feeling, not by will. Sory’n’s is Ember, a fire panther, and when the gratitude that made her is gone, she will not come."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n",
+          "pages": "FV p. 6"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-wellsprings",
+    "title": "Wellsprings",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Places where the living ground of the Nyand bleeds magic, and where it runs strongest."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Series reference"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-nyand",
+    "title": "The Nyand",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The living ground of Nyandor, and the source of its magic. New Magicians swear their vow by it."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Series reference"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-baubles",
+    "title": "Infusibles",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Amethyst baubles that hold a charge of Voreath. Initiates practise on them: a dodecahedron spins, rises and brightens when a spell takes. Sory’n keeps a row on her dresser, one for each element she means to master."
+          },
+          {
+            "kind": "fact",
+            "text": "When she cannot reach the Null State, it lies dead in her paws."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n",
+          "pages": "FV p. 20, 26"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-script",
+    "title": "First Era script",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The writing of the First Era: short horizontal and vertical strokes that look like claw-marks. It rings the four lingams of the Proving Ground in circular clusters and is carved into every riser of the Golden Stairway. Few living cats can read it."
+          },
+          {
+            "kind": "fact",
+            "text": "The lingams’ script answers the caster. When Sory’n falters at the Assessment, the fire lingam’s script flickers like a bad connection."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, Leba, Doye, Chartru'el, Orachys",
+          "pages": "FV p. 32, 38"
+        }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-nekonomicon",
+    "title": "The Nekonomicon",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The Guild of Voreath’s grimoire and living record: the lineage of every spell, pawsition and derivation, added to by Magicians for more than three thousand years."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Series reference"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-vulgate",
+    "title": "The Unified Vulgate",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The Guild’s scripture and rulebook, and the source of everything an Initiate is quizzed on. Sory’n can recite it by chapter and verse."
+          },
+          {
+            "kind": "fact",
+            "text": "Its Instructions for Assessment are blunt: the test is not how an Initiate performs, but where they break."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, Professor Axmar",
+          "pages": "FV p. 14, 28"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-the-assessment",
+    "title": "The Assessment",
+    "form": "record",
+    "place": "Rites and laws",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The four-part trial on the Proving Ground that decides whether an Initiate joins the Guild of Voreath. The Initiate performs the Tetrad before the lingams, a professor and three hooded Witnesses from the High Council."
+          },
+          {
+            "kind": "fact",
+            "text": "Both tellings begin from the same Assessment, and in both Sory’n fails it. C.A.T. calls that failure one of the constants."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, the three Witnesses, Professor Axmar, C.A.T.",
+          "pages": "FV p. 32, 38"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-sanctity-oath",
+    "title": "The Sanctity Oath",
+    "form": "record",
+    "place": "Rites and laws",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The oath every Initiate swears. It binds them for life, whether or not they ever join the Guild. P’taxx broke it, and that is why he was declaimed."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, P'taxx, Professor Axmar",
+          "pages": "FV p. 30"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-edict-of-concealment",
+    "title": "The Edict of Concealment",
+    "form": "record",
+    "place": "Rites and laws",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "C.A.T. tells the reader that after the Great Severing, the High Council of Faelspire kept what remained of magic under tight claw with this edict, so it stayed with the powerful."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "C.A.T.",
+          "pages": "FV p. 10"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-state-security-act",
+    "title": "The State Security Act",
+    "form": "record",
+    "place": "Rites and laws",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-threesun-ball",
+    "title": "The ThreeSun Ball",
+    "form": "record",
+    "place": "Rites and laws",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The year’s most exclusive event, held in the Palace’s glass-domed Grand Rotunda: courtiers, foreign dignitaries and the season’s new Guild Magicians in their purple sashes."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "Leba, Doye, Chartru'el, Sory'n",
+          "pages": "FV p. 20"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-leoran",
+    "title": "Leoran",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The Creator, the Endless One. Cats pray to him and swear by him. His blessing first gave them higher thought and magic, a gift they call the Ascension."
+          },
+          {
+            "kind": "fact",
+            "text": "His heaven is Aurathel, the After Place, and its opposite is Cathenna."
+          },
+          {
+            "kind": "fact",
+            "text": "C.A.T. tells the reader the whole Mewniverse once existed in Leoran’s mind."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "C.A.T., Sory'n",
+          "pages": "FV p. 1, 10, 40"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-great-severing",
+    "title": "The Great Severing",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The catastrophe that ended the First Era, about three thousand years ago. Most of what was known was lost."
+          },
+          {
+            "kind": "fact",
+            "text": "The Guild teaches that a selfish mass of common conjurations caused it, and that Leoran took the gift back from all but the Felix Magistrae. Every Initiate learns it."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "C.A.T., Professor Axmar, the Initiates on the Proving Ground, the Guild of Voreath",
+          "pages": "FV p. 10, 14"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-diamond-bloom",
+    "title": "The three suns and the Diamond Bloom",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Nyandor has three suns. Sauriat rises first, orange and benevolent; Megolon and Nartai follow from opposite corners of the sky. At Noontide all three stand at their peaks and every cat on Centerline Street trails a diamond-shaped shadow."
+          },
+          {
+            "kind": "fact",
+            "text": "The city has made a trade of it. Bakers sell Diamond Loaves, perfumers bottle its essence, tea houses brew blends the colour of Noontide light, and kites and garlands repeat its symmetry."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire",
+          "pages": "FV p. 28, 30"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-hornblower",
+    "title": "The Faelspiran Hornblower",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The city’s paper, at 41 Ink Street in Lower Commerce, and the house that prints both books. Its imprint line changes between the tellings: in The Furbidden Voyd it belongs to Hornblower Publishing."
+          },
+          {
+            "kind": "fact",
+            "text": "In The Divergent Path the same imprint is a subsidiary of the Royal House of Greytail."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-pact",
+    "title": "The Pact of the Nine",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-guardians",
+    "title": "The Templu Guardians",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-morands-fables",
+    "title": "M’orand’s Fables",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Sory’n’s favourite book since kittenhood, which her father used to read to her aloud."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n, Orachys",
+          "pages": "FV p. 20"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-story-dice",
+    "title": "C.A.T.’s dice",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Four dice of dark, unfamiliar wood, which C.A.T. throws in his cave before each telling: a laurel wreath, a double-edged blade, a cat’s head with its shadow, a cracked tower."
+          },
+          {
+            "kind": "fact",
+            "text": "Before The Divergent Path, the dice tremble on the stone without being touched. To C.A.T. it feels less like chance than gravity."
+          }
+        ],
+        "tags": {
+          "stream": "The Divergent Path",
+          "earned": "Open to every reader",
+          "knownBy": "C.A.T.",
+          "pages": "DP p. 4, 6"
+        }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-en-tas",
+    "title": "En’tas",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-magicell",
+    "title": "The Magicell and Wellspring Incatporated",
+    "form": "record",
+    "place": "The realm",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-guild",
+    "title": "The Magical Guild of Voreath",
+    "form": "record",
+    "place": "Orders and clowders",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The order of licensed Magicians, seated in the Templu and led by Esteemed Archmage Orachys of Tol. It controls who may practise magic, what may be taught, and what may be remembered."
+          },
+          {
+            "kind": "fact",
+            "text": "Its High Council has kept magic among the powerful since the Great Severing."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire, C.A.T.",
+          "pages": "FV p. 1, 10"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-felix-magistrae",
+    "title": "The Felix Magistrae",
+    "form": "record",
+    "place": "Orders and clowders",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Cats born with the spark: by Guild reckoning, the only ones left since the Great Severing."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Guild of Voreath, the Initiates on the Proving Ground",
+          "pages": "FV p. 14"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-kiton",
+    "title": "The Royal Kiton",
+    "form": "record",
+    "place": "Orders and clowders",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The King’s secret police, led by Alaric R’ast."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-strays",
+    "title": "The Strays",
+    "form": "record",
+    "place": "Orders and clowders",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The Guild’s word for the forest clowder led by Mother Ertree."
+          },
+          {
+            "kind": "fact",
+            "text": "In The Divergent Path, P’taxx lives under an assumed name in the Lower City and quietly helps them."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "P'taxx",
+          "pages": "Dramatis Fursonae · DP p. 1"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-ferals",
+    "title": "The Ferals",
+    "form": "record",
+    "place": "Orders and clowders",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The forest’s wild warriors, led by Fear-Eater. Pelts, bone trinkets, and claws before magic."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-voyd-adherents",
+    "title": "The Voyd Adherents",
+    "form": "record",
+    "place": "Orders and clowders",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-obsidian-beast",
+    "title": "The Obsidian Beast",
+    "form": "record",
+    "place": "What the tellings make",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-the-event",
+    "title": "The Event",
+    "form": "record",
+    "place": "What the tellings make",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-chorus-of-truths",
+    "title": "The Chorus of Truths",
+    "form": "record",
+    "place": "What the tellings make",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   }

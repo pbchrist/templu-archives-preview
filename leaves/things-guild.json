@@ -1,0 +1,42 @@
+{
+  "id": "things-guild",
+  "title": "The Magical Guild of Voreath",
+  "form": "record",
+  "place": "Orders and clowders",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The order of licensed Magicians, seated in the Templu and led by Esteemed Archmage Orachys of Tol. It controls who may practise magic, what may be taught, and what may be remembered."
+        },
+        {
+          "kind": "fact",
+          "text": "Its High Council has kept magic among the powerful since the Great Severing."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "every cat of Faelspire, C.A.T.",
+        "pages": "FV p. 1, 10"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    }
+  ]
+}

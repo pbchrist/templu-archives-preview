@@ -1,0 +1,34 @@
+{
+  "id": "things-script",
+  "title": "First Era script",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The writing of the First Era: short horizontal and vertical strokes that look like claw-marks. It rings the four lingams of the Proving Ground in circular clusters and is carved into every riser of the Golden Stairway. Few living cats can read it."
+        },
+        {
+          "kind": "fact",
+          "text": "The lingams’ script answers the caster. When Sory’n falters at the Assessment, the fire lingam’s script flickers like a bad connection."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Leba, Doye, Chartru'el, Orachys",
+        "pages": "FV p. 32, 38"
+      }
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "things-construct",
+  "title": "The Construct",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The inner theatre of a casting. An Initiate inside the Construct sees through remote projection, soaring above Mount Sylvest or through the clouds, while the body on the Proving Ground moves through its pawsitions."
+        },
+        {
+          "kind": "fact",
+          "text": "What breaks the caster’s concentration breaks the Construct. At the Assessment, Sory’n’s father’s voice tears through it and she falls out of the sky."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Sory'n, the three Witnesses",
+        "pages": "FV p. 38"
+      }
+    }
+  ]
+}

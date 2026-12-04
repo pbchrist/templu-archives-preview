@@ -1,0 +1,19 @@
+{
+  "id": "cats-lazuli",
+  "title": "The Great Lazuli",
+  "form": "record",
+  "place": "The Lower City",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    }
+  ]
+}

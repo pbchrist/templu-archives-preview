@@ -1,0 +1,42 @@
+{
+  "id": "things-great-severing",
+  "title": "The Great Severing",
+  "form": "record",
+  "place": "The realm",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The catastrophe that ended the First Era, about three thousand years ago. Most of what was known was lost."
+        },
+        {
+          "kind": "fact",
+          "text": "The Guild teaches that a selfish mass of common conjurations caused it, and that Leoran took the gift back from all but the Felix Magistrae. Every Initiate learns it."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "C.A.T., Professor Axmar, the Initiates on the Proving Ground, the Guild of Voreath",
+        "pages": "FV p. 10, 14"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    }
+  ]
+}

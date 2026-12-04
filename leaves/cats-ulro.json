@@ -13,13 +13,17 @@
         {
           "kind": "fact",
           "text": "A wheelwright from Lower Commerce, father of two kittens. Sory’n meets him adrift in the dark, and he knows her name from the Hornblower."
+        },
+        {
+          "kind": "fact",
+          "text": "In the dark he calls for his kittens, A’dora and Trysa, and does not know where they are."
         }
       ],
       "tags": {
         "stream": "The Furbidden Voyd",
         "earned": "Open to every reader",
         "knownBy": "Sory'n",
-        "pages": "FV p. 4"
+        "pages": "FV p. 4, 6"
       }
     },
     {

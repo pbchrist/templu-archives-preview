@@ -1,0 +1,34 @@
+{
+  "id": "things-baubles",
+  "title": "Infusibles",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Amethyst baubles that hold a charge of Voreath. Initiates practise on them: a dodecahedron spins, rises and brightens when a spell takes. Sory’n keeps a row on her dresser, one for each element she means to master."
+        },
+        {
+          "kind": "fact",
+          "text": "When she cannot reach the Null State, it lies dead in her paws."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "Sory'n",
+        "pages": "FV p. 20, 26"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "things-strays",
+  "title": "The Strays",
+  "form": "record",
+  "place": "Orders and clowders",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The Guild’s word for the forest clowder led by Mother Ertree."
+        },
+        {
+          "kind": "fact",
+          "text": "In The Divergent Path, P’taxx lives under an assumed name in the Lower City and quietly helps them."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "P'taxx",
+        "pages": "Dramatis Fursonae · DP p. 1"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "things-voreath",
+  "title": "Voreath",
+  "form": "record",
+  "place": "The art",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The ordinary magic of Nyandor, and the only kind the Guild teaches. Voreath borrows from nature: a caster sets an intention, takes the sacred pawsitions, reaches the Null State, and draws on the flow of the Mewniverse. Bent toward self-gain, the Vulgate teaches, the channel narrows and the spell weakens."
+        },
+        {
+          "kind": "fact",
+          "text": "By Guild doctrine only the Felix Magistrae carry the spark. Everyone else was cut off from magic after the Great Severing, and the gift cannot be picked up by any cat who wants it."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Guild of Voreath, the Initiates on the Proving Ground, Professor Axmar",
+        "pages": "FV p. 12, 14"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

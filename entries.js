@@ -39,7 +39,7 @@ function show(id) {
   const e = entries.find((x) => x.id === id);
   const art = root.querySelector(".codex-entry");
   art.hidden = false;
-  art.innerHTML = `<p class="kicker">${esc(e.cat)}</p><h3>${esc(e.title)}</h3>${tags(e.tags)}${e.text.map((t) => `<p>${esc(t)}</p>`).join("")}${e.sealed ? seal() : ""}${recordHtml(e.leaf)}${linksHtml(e.links)}`;
+  art.innerHTML = `<p class="kicker">${esc(e.cat)}</p><h3>${esc(e.title)}</h3>${tags(e.tags)}${e.text.length ? e.text.map((t) => `<p>${esc(t)}</p>`).join("") : `<p class="codex-shut">The stacks hold this record under seal.</p>`}${e.sealed ? seal() : ""}${recordHtml(e.leaf)}${linksHtml(e.links)}`;
   art.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 root.addEventListener("click", (ev) => {

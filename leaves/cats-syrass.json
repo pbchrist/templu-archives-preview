@@ -1,0 +1,19 @@
+{
+  "id": "cats-syrass",
+  "title": "Senior Instructor Syrass",
+  "form": "record",
+  "place": "The court and the Council",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

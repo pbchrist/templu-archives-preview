@@ -1,0 +1,34 @@
+{
+  "id": "things-threesun-ball",
+  "title": "The ThreeSun Ball",
+  "form": "record",
+  "place": "Rites and laws",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The year’s most exclusive event, held in the Palace’s glass-domed Grand Rotunda: courtiers, foreign dignitaries and the season’s new Guild Magicians in their purple sashes."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "Leba, Doye, Chartru'el, Sory'n",
+        "pages": "FV p. 20"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

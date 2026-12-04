@@ -1,0 +1,19 @@
+{
+  "id": "things-guardians",
+  "title": "The Templu Guardians",
+  "form": "record",
+  "place": "The realm",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": []
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

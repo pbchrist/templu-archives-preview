@@ -1,0 +1,19 @@
+{
+  "id": "cats-sithris",
+  "title": "Sith’ris",
+  "form": "record",
+  "place": "The King’s soldiers",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": []
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    }
+  ]
+}
