@@ -2,8 +2,12 @@ const STORE = "templu-archives-marks-v1";
 
 /** Resolve static assets relative to this module (GitHub Pages project subpath). */
 const ROOT = new URL("./", import.meta.url);
+/** The page version (?v=… on the script tag) rides along on data files, so a fix is never stuck behind a cached copy. */
+const VERSION = new URL(import.meta.url).searchParams.get("v") || "";
 function asset(path) {
-  return new URL(String(path).replace(/^\//, ""), ROOT).href;
+  const url = new URL(String(path).replace(/^\//, ""), ROOT);
+  if (VERSION && url.pathname.endsWith(".json")) url.searchParams.set("v", VERSION);
+  return url.href;
 }
 
 
@@ -224,7 +228,7 @@ function renderLeaf(leaf) {
       <div class="shut">
         <p class="kicker">Templu Archives</p>
         <h2>${esc(leaf.title)}</h2>
-        <p>${esc(leaf.utterance || state.say.unwalked)}</p>
+        <p>${esc(leaf.utterance || state.say.unwalked || state.say.timestream || "")}</p>
         ${CLOSE}
       </div>`;
     article.scrollIntoView({ block: "nearest", behavior: "smooth" });
@@ -327,7 +331,7 @@ async function offer() {
       return;
     }
     const { data, away } = await post(asset("api/marks/read"), { version: 1, glyphs: state.slate });
-    utter.textContent = away ? state.say.away : data.utterance || state.say.unheard;
+    utter.textContent = (away ? state.say.away : data.utterance) || state.say.unheard || "";
     if (data.state) remember(1, [...state.slate], data.state);
     return;
   }
@@ -340,13 +344,13 @@ async function offer() {
     codeVersion: 1,
     code: state.slate,
   });
-  utter.textContent = away ? state.say.away : data.utterance || state.say.unheard;
+  utter.textContent = (away ? state.say.away : data.utterance) || state.say.unheard || "";
   if (data.glyphs && data.state) remember(data.version, data.glyphs, data.state);
 }
 
 async function cutNew() {
   const { data, away } = await post(asset("api/marks"), {});
-  $("marks-utter").textContent = away ? state.say.away : data.utterance || state.say.unheard;
+  $("marks-utter").textContent = (away ? state.say.away : data.utterance) || state.say.unheard || "";
   if (data.glyphs) {
     remember(data.version, data.glyphs, data.state);
     state.slate = [];

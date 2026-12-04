@@ -32,4 +32,4 @@ document.addEventListener("codex:show", (ev) => {
   render();
   show(e.id);
 });
-fetch(new URL("entries.json", base)).then((r) => r.json()).then((d) => { entries = d; render(); });
+fetch(new URL(`entries.json${new URL(import.meta.url).search}`, base)).then((r) => r.json()).then((d) => { entries = d; render(); });
