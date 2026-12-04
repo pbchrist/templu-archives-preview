@@ -1,0 +1,29 @@
+{
+  "id": "things-ponderings",
+  "title": "Ponderings of the Purr",
+  "form": "record",
+  "place": "What the tellings make",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "What it is",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A weighty book of philosophy by Velutio, shelved in Sory’n’s room beside Paws and Effect and The Intention Lattice."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "pages": "FV p. 20"
+      }
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

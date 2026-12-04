@@ -13,13 +13,17 @@
         {
           "kind": "fact",
           "text": "The four elemental disciplines, and the four parts of the Assessment: one for each lingam on the Proving Ground. Aeromancy and Pyromancy are two of them."
+        },
+        {
+          "kind": "fact",
+          "text": "The Initiates learn at the last moment that they must hold all four intentions at once."
         }
       ],
       "tags": {
         "stream": "The Furbidden Voyd",
         "earned": "Open to every reader",
-        "knownBy": "the Initiates on the Proving Ground, Orachys",
-        "pages": "FV p. 22"
+        "knownBy": "the Initiates on the Proving Ground, Orachys, Sory'n, Leba",
+        "pages": "FV p. 22, 32"
       }
     },
     {

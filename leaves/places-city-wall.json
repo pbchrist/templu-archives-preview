@@ -21,6 +21,14 @@
         "earned": "Open to every reader",
         "pages": "The Faelspire atlas"
       }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
     }
   ]
 }

@@ -17,17 +17,25 @@
         {
           "kind": "fact",
           "text": "He serves the family their salmon in proper order: Orachys, P’halyn, Sory’n, then the twins."
+        },
+        {
+          "kind": "fact",
+          "text": "In The Furbidden Voyd he is the Tols’ longtime housecat: a honey coat dulled to tawny, pads cracked from a lifetime of service. He still catches the family’s salmon himself, his skill outlasting his eyesight."
         }
       ],
       "tags": {
         "stream": "The Furbidden Voyd",
         "earned": "Open to every reader",
-        "knownBy": "P'halyn",
+        "knownBy": "P'halyn, Sory'n",
         "pages": "Dramatis Fursonae · FV p. 22"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
       "sealed": true
     },
     {

@@ -12,6 +12,10 @@
       "blocks": []
     },
     {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
       "id": "dp-3",
       "sealed": true
     }

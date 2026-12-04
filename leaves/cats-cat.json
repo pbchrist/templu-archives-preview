@@ -29,17 +29,49 @@
         {
           "kind": "fact",
           "text": "In The Divergent Path he admits he has watched this tale many times, and that every path so far has spiraled toward the same end: the Voyd and a Second Great Severing."
+        },
+        {
+          "kind": "fact",
+          "text": "He tells the reader a tale is not a pleasant string of words but a vessel: a living, transdimensional portal. An exceptional one reaches beyond all the worlds and twitches Leoran’s ears."
+        },
+        {
+          "kind": "fact",
+          "text": "He appears with a struck match in a strangely dexterous paw, lights a carved meerschaum pipe, and builds his cave out of smoke: stool, table, a goblet of wine. He wears frayed grey robes and a stained traveller’s hat pierced for his ragged ears."
+        },
+        {
+          "kind": "fact",
+          "text": "He hopes the tale he is about to tell pleases Leoran enough to restore the Mewniverse to existence."
+        },
+        {
+          "kind": "fact",
+          "text": "After the failure he asks the reader whether Orachys’ presence alone sabotaged her, or whether he did it on purpose. We may never know, he says."
+        },
+        {
+          "kind": "fact",
+          "text": "He explains Constructs: training wheels to the Acatdemy, but really the place where formless potential takes shape, and proof that one dimension can touch another."
+        },
+        {
+          "kind": "fact",
+          "text": "He tells the reader the Mewniverse survives only in this tale, and so in the reader: its last refuge, its final Construct. He is counting on the reader to change it."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
         "knownBy": "C.A.T.",
-        "pages": "Dramatis Fursonae · FV p. 8, 40 · DP p. 6"
+        "pages": "Dramatis Fursonae · FV p. 8, 10, 40 · DP p. 6"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
       "sealed": true
     },
     {

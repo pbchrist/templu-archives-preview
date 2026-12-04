@@ -17,6 +17,10 @@
         {
           "kind": "fact",
           "text": "The Guild teaches that a selfish mass of common conjurations caused it, and that Leoran took the gift back from all but the Felix Magistrae. Every Initiate learns it."
+        },
+        {
+          "kind": "fact",
+          "text": "The Acatdemy teaches that a selfish mass of conjurations, chaotic hybridisations and reality-bending delusions caused it, and Leoran clawed back the gift."
         }
       ],
       "tags": {
@@ -28,6 +32,10 @@
     },
     {
       "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
       "sealed": true
     },
     {

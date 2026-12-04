@@ -17,17 +17,41 @@
         {
           "kind": "fact",
           "text": "She goes just before Sory’n at the Proving Ground, fights through her weakest element, and lights all four lingams."
+        },
+        {
+          "kind": "fact",
+          "text": "In class she gives Axmar the answer he wants: bearing the burden of power for those who cannot is not selfish. It is duty."
+        },
+        {
+          "kind": "fact",
+          "text": "The first smell she remembers is fish guts, her father home from the Headwaters with cracked, bleeding pads, too tired to stay awake. It was the smell of powerlessness."
+        },
+        {
+          "kind": "fact",
+          "text": "She refuses to imagine failing: why lend mental energy to an outcome she doesn’t want?"
+        },
+        {
+          "kind": "fact",
+          "text": "At the Assessment she reaches the Null State fastest and is the best Nyandimancer of the four. Her weakest element is air, and Aquamancy nearly breaks her, but all four lingams glow and she earns her sash."
+        },
+        {
+          "kind": "fact",
+          "text": "She steadies Sory’n with a paw on her shoulder when the Archmage appears at the Witness table: he is just here to support her."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "knownBy": "the Initiates on the Proving Ground, Sory'n",
-        "pages": "Dramatis Fursonae · FV p. 36"
+        "knownBy": "the Initiates on the Proving Ground, Sory'n, Professor Axmar, Chartru'el, Doye",
+        "pages": "Dramatis Fursonae · FV p. 14, 18, 32, 34, 36"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
       "sealed": true
     },
     {

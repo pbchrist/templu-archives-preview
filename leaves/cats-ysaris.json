@@ -17,17 +17,33 @@
         {
           "kind": "fact",
           "text": "She would rather shred the furniture than use her scratching post."
+        },
+        {
+          "kind": "fact",
+          "text": "In The Furbidden Voyd she ignores the sisal scratching post in their room: boring. At dinner she leaps onto the table for the salmon."
+        },
+        {
+          "kind": "fact",
+          "text": "Of the King: he’s a fatto catto who needs to run around more. Her mother begs her not to tell him."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "knownBy": "Sory'n",
-        "pages": "Dramatis Fursonae · FV p. 20"
+        "knownBy": "Sory'n, P'halyn, Myrrha Tol",
+        "pages": "Dramatis Fursonae · FV p. 20, 22"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
       "sealed": true
     },
     {

@@ -13,14 +13,31 @@
         {
           "kind": "fact",
           "text": "Faelspire’s foremost school of magic, where promising young cats study elemental theory, sacred pawsitions and the art of Stillness. Admission is a privilege; graduation is a license to practice sanctioned magic."
+        },
+        {
+          "kind": "fact",
+          "text": "Its domes sit on Acatdemy Road below the Templu ziggurat and the colossus of Mount Sylvest. Initiates walk home along the road after lessons."
+        },
+        {
+          "kind": "fact",
+          "text": "Its students learn to conjure inside Constructs, which C.A.T. calls training wheels with a deeper meaning."
         }
       ],
       "tags": {
         "record": "PUBLIC RECORD",
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "pages": "The Faelspire atlas"
+        "knownBy": "Sory'n, Leba, Chartru'el, Doye",
+        "pages": "The Faelspire atlas · FV p. 14, 40"
       }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
     }
   ]
 }

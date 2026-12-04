@@ -17,17 +17,33 @@
         {
           "kind": "fact",
           "text": "His friends are sure he will follow his father and become Guardian of Arcane Secrets."
+        },
+        {
+          "kind": "fact",
+          "text": "Lean and powerful, gold with ink-dark rosettes, he hangs upside down from trees. If he failed, he jokes, he would join the Tavern Mages and raise twenty kittens in a house bigger than Sory’n’s."
+        },
+        {
+          "kind": "fact",
+          "text": "He calls Sory’n milk-lapper as they part. Leba points out that he drinks milk too."
+        },
+        {
+          "kind": "fact",
+          "text": "He thinks the wind lingam’s script says something like: on the breath of wind ride the whispers of ancient mysteries. Chartru’el swears he will eat his tail if Doye doesn’t become Guardian of Arcane Secrets."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "knownBy": "Chartru'el",
-        "pages": "Dramatis Fursonae · FV p. 34"
+        "knownBy": "Chartru'el, Sory'n, Leba",
+        "pages": "Dramatis Fursonae · FV p. 14, 20, 34"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
       "sealed": true
     },
     {

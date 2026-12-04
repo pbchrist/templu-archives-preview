@@ -17,17 +17,29 @@
         {
           "kind": "fact",
           "text": "At the dinner table she keeps the twins in line and the order of service exact."
+        },
+        {
+          "kind": "fact",
+          "text": "At the tense dinner she changes the subject to the coming royal dinner, and charades like the ones at the lake. The dinner will be a prime chance to discuss bachelors."
+        },
+        {
+          "kind": "fact",
+          "text": "She tells Sory’n that pairing would give her access to important social levers."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "knownBy": "P'halyn",
-        "pages": "Dramatis Fursonae · FV p. 22"
+        "knownBy": "P'halyn, Orachys, Sory'n",
+        "pages": "Dramatis Fursonae · FV p. 22, 24"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
       "sealed": true
     },
     {

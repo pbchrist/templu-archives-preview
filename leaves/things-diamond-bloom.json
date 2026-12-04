@@ -17,13 +17,17 @@
         {
           "kind": "fact",
           "text": "The city has made a trade of it. Bakers sell Diamond Loaves, perfumers bottle its essence, tea houses brew blends the colour of Noontide light, and kites and garlands repeat its symmetry."
+        },
+        {
+          "kind": "fact",
+          "text": "At dusk, when two suns have set, the smallest, Nartai, shines through the amethyst Templu and lays a violet ribbon across the rooftops."
         }
       ],
       "tags": {
         "stream": "The Furbidden Voyd",
         "earned": "Open to every reader",
         "knownBy": "every cat of Faelspire",
-        "pages": "FV p. 28, 30"
+        "pages": "FV p. 14, 28, 30"
       }
     },
     {

@@ -373,17 +373,49 @@
           {
             "kind": "fact",
             "text": "In The Divergent Path he admits he has watched this tale many times, and that every path so far has spiraled toward the same end: the Voyd and a Second Great Severing."
+          },
+          {
+            "kind": "fact",
+            "text": "He tells the reader a tale is not a pleasant string of words but a vessel: a living, transdimensional portal. An exceptional one reaches beyond all the worlds and twitches Leoran’s ears."
+          },
+          {
+            "kind": "fact",
+            "text": "He appears with a struck match in a strangely dexterous paw, lights a carved meerschaum pipe, and builds his cave out of smoke: stool, table, a goblet of wine. He wears frayed grey robes and a stained traveller’s hat pierced for his ragged ears."
+          },
+          {
+            "kind": "fact",
+            "text": "He hopes the tale he is about to tell pleases Leoran enough to restore the Mewniverse to existence."
+          },
+          {
+            "kind": "fact",
+            "text": "After the failure he asks the reader whether Orachys’ presence alone sabotaged her, or whether he did it on purpose. We may never know, he says."
+          },
+          {
+            "kind": "fact",
+            "text": "He explains Constructs: training wheels to the Acatdemy, but really the place where formless potential takes shape, and proof that one dimension can touch another."
+          },
+          {
+            "kind": "fact",
+            "text": "He tells the reader the Mewniverse survives only in this tale, and so in the reader: its last refuge, its final Construct. He is counting on the reader to change it."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
           "knownBy": "C.A.T.",
-          "pages": "Dramatis Fursonae · FV p. 8, 40 · DP p. 6"
+          "pages": "Dramatis Fursonae · FV p. 8, 10, 40 · DP p. 6"
         }
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       },
       {
@@ -424,6 +456,10 @@
         "sealed": true
       },
       {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       },
@@ -460,13 +496,73 @@
           {
             "kind": "fact",
             "text": "At the Proving Ground her father’s angry face breaks into her construct. She collapses, retches up a hairball before the Witnesses, and fails."
+          },
+          {
+            "kind": "fact",
+            "text": "The Furbidden Voyd opens in the dark with her counting and naming herself: I am Sory’n of Tol, and I am a cat. Perhaps this is death. Perhaps not."
+          },
+          {
+            "kind": "fact",
+            "text": "Adrift, she tries to summon Ember, but finds only fear where the gratitude that first called her familiar used to be. Without gratitude, there is no Ember."
+          },
+          {
+            "kind": "fact",
+            "text": "She begs Leoran to bring the world back: she will never again try to bend the Mewniverse to her will. Light answers, and shows her world in pieces."
+          },
+          {
+            "kind": "fact",
+            "text": "The day before the Assessment she drills it in her head: the air answers her without thinking, but fire slips out sideways."
+          },
+          {
+            "kind": "fact",
+            "text": "Given work detail on Assessment Day by Professor Axmar, she calls him Ax-hole. She believes he wants her to fail. Doye says she is the golden cat, so of course he is harder on her."
+          },
+          {
+            "kind": "fact",
+            "text": "Her friends know what she will not say: for them the Assessment is about becoming Guild Magicians; for her, it is about becoming the Magician, her father’s heir."
+          },
+          {
+            "kind": "fact",
+            "text": "Her tale of failure: she would flee toward Udorria, be kidnapped by fletch pirates, escape by wit, and end up levitating yarn for pendles, the tavern wench of Doye’s story in a different city."
+          },
+          {
+            "kind": "fact",
+            "text": "She notices Doye’s showing off and fears it is a campaign to be paired with her, their fathers sitting together on the High Council. She loves him, but not like that."
+          },
+          {
+            "kind": "fact",
+            "text": "At dinner she tells her parents she will not waste the rarest gift in Nyandor being a trophy wife with almond oil rubbed into her coat. No offence, Mother."
+          },
+          {
+            "kind": "fact",
+            "text": "Unable to reach the Null State that night, she drills her pawsitions in the moonlight and makes a vow: one day she will be Archmage, and they will not say she is like her father. They will say he was like her."
+          },
+          {
+            "kind": "fact",
+            "text": "Scrubbing the lecture hall the morning of the Assessment, she asks Axmar if he meant her uncle."
+          },
+          {
+            "kind": "fact",
+            "text": "Her father has never once seen her cast Voreath. Seeing him at the Witness table, she thinks he has come to watch her fail."
+          },
+          {
+            "kind": "fact",
+            "text": "Her Nyandimancy construct is a forge of her mind: fumaroles, lava down Mount Sylvest, roots and rock rising into an orb between her paws. The first lingam wakes."
+          },
+          {
+            "kind": "fact",
+            "text": "As she leaves the Proving Ground she hears an Initiate whisper that she literally choked, and runs, three steps at a time, five, tumbling down the Golden Stairway."
+          },
+          {
+            "kind": "fact",
+            "text": "She rolls into a mud puddle at the foot of the ziggurat, peels off her robe as if it were burning, screams herself hoarse, and realises she is naked on Templu grounds."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "knownBy": "every cat of Faelspire, the Initiates on the Proving Ground, the three Witnesses",
-          "pages": "Dramatis Fursonae · FV p. 38 · DP p. 4"
+          "knownBy": "every cat of Faelspire, the Initiates on the Proving Ground, the three Witnesses, Sory'n, Leba, Doye, Chartru'el, Orachys, P'halyn, Professor Axmar",
+          "pages": "Dramatis Fursonae · FV p. 1, 6, 12, 14, 16, 18, 24, 26, 30, 32, 36, 38, 40 · DP p. 4"
         }
       },
       {
@@ -518,14 +614,46 @@
           {
             "kind": "fact",
             "text": "At his daughter’s Assessment the other Witnesses defer to him. He shakes his head once."
+          },
+          {
+            "kind": "fact",
+            "text": "In The Furbidden Voyd, C.A.T. shows him in his laboratory by candlelight: matted ruff, sleepless, writing 693,991, drawing two jagged lines, raising a pinprick of black that snaps out, crossing it out, writing 693,992."
+          },
+          {
+            "kind": "fact",
+            "text": "From his laboratory he yells at the twins to quiet down, the flea-bitten demons."
+          },
+          {
+            "kind": "fact",
+            "text": "At dinner the night before her Assessment he tells Sory’n no Initiate is prepared, recalls the overconfident ones who failed, and tells her to be ready for any outcome."
+          },
+          {
+            "kind": "fact",
+            "text": "He wants her paired with Doye. When she says she has no such feelings, he asks since when that matters: there is one path for a female cat of high station."
+          },
+          {
+            "kind": "fact",
+            "text": "When she mocks him for never catching his own meals, he leaps over the table onto her plate and stalks her into the foyer: Leoran gave him no sons, and he will not let his line end because his daughter refuses to be paired."
+          },
+          {
+            "kind": "fact",
+            "text": "Chasing her to the half-landing, he stops before the family portrait, its oil-painted perfection a lie mocking his rage, and roars up the stairs: you will be paired."
+          },
+          {
+            "kind": "fact",
+            "text": "At the Witness table he lies with his head propped on his paw, eyes heavy-lidded, looking bored. When the fire lingam flickers, he straightens."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "knownBy": "C.A.T., the three Witnesses, the Initiates on the Proving Ground",
-          "pages": "Dramatis Fursonae · FV p. 10, 38"
+          "knownBy": "C.A.T., the three Witnesses, the Initiates on the Proving Ground, Y’saris Tol, Myrrha Tol, Sory'n, P'halyn",
+          "pages": "Dramatis Fursonae · FV p. 10, 20, 22, 24, 26, 38"
         }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
       },
       {
         "id": "fv-2",
@@ -568,17 +696,29 @@
           {
             "kind": "fact",
             "text": "At the dinner table she keeps the twins in line and the order of service exact."
+          },
+          {
+            "kind": "fact",
+            "text": "At the tense dinner she changes the subject to the coming royal dinner, and charades like the ones at the lake. The dinner will be a prime chance to discuss bachelors."
+          },
+          {
+            "kind": "fact",
+            "text": "She tells Sory’n that pairing would give her access to important social levers."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "knownBy": "P'halyn",
-          "pages": "Dramatis Fursonae · FV p. 22"
+          "knownBy": "P'halyn, Orachys, Sory'n",
+          "pages": "Dramatis Fursonae · FV p. 22, 24"
         }
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
         "sealed": true
       },
       {
@@ -618,17 +758,33 @@
           {
             "kind": "fact",
             "text": "She would rather shred the furniture than use her scratching post."
+          },
+          {
+            "kind": "fact",
+            "text": "In The Furbidden Voyd she ignores the sisal scratching post in their room: boring. At dinner she leaps onto the table for the salmon."
+          },
+          {
+            "kind": "fact",
+            "text": "Of the King: he’s a fatto catto who needs to run around more. Her mother begs her not to tell him."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "knownBy": "Sory'n",
-          "pages": "Dramatis Fursonae · FV p. 20"
+          "knownBy": "Sory'n, P'halyn, Myrrha Tol",
+          "pages": "Dramatis Fursonae · FV p. 20, 22"
         }
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       },
       {
@@ -664,16 +820,29 @@
           {
             "kind": "fact",
             "text": "She swoons over the royal heir while her twin calls him a fatto catto."
+          },
+          {
+            "kind": "fact",
+            "text": "She freezes when caught, and asks Sory’n to play TailTales. At dinner she is smug in her superior impulse control."
+          },
+          {
+            "kind": "fact",
+            "text": "Of the King, she swoons: he’s handsome. Then she swats her sister."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "pages": "Dramatis Fursonae · FV p. 22"
+          "knownBy": "Sory'n, Y’saris Tol, P'halyn",
+          "pages": "Dramatis Fursonae · FV p. 20, 22"
         }
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
         "sealed": true
       },
       {
@@ -719,6 +888,10 @@
         }
       },
       {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
         "id": "fv-2",
         "sealed": true
       },
@@ -755,17 +928,41 @@
           {
             "kind": "fact",
             "text": "She goes just before Sory’n at the Proving Ground, fights through her weakest element, and lights all four lingams."
+          },
+          {
+            "kind": "fact",
+            "text": "In class she gives Axmar the answer he wants: bearing the burden of power for those who cannot is not selfish. It is duty."
+          },
+          {
+            "kind": "fact",
+            "text": "The first smell she remembers is fish guts, her father home from the Headwaters with cracked, bleeding pads, too tired to stay awake. It was the smell of powerlessness."
+          },
+          {
+            "kind": "fact",
+            "text": "She refuses to imagine failing: why lend mental energy to an outcome she doesn’t want?"
+          },
+          {
+            "kind": "fact",
+            "text": "At the Assessment she reaches the Null State fastest and is the best Nyandimancer of the four. Her weakest element is air, and Aquamancy nearly breaks her, but all four lingams glow and she earns her sash."
+          },
+          {
+            "kind": "fact",
+            "text": "She steadies Sory’n with a paw on her shoulder when the Archmage appears at the Witness table: he is just here to support her."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "knownBy": "the Initiates on the Proving Ground, Sory'n",
-          "pages": "Dramatis Fursonae · FV p. 36"
+          "knownBy": "the Initiates on the Proving Ground, Sory'n, Professor Axmar, Chartru'el, Doye",
+          "pages": "Dramatis Fursonae · FV p. 14, 18, 32, 34, 36"
         }
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
         "sealed": true
       },
       {
@@ -801,14 +998,26 @@
           {
             "kind": "fact",
             "text": "He climbs the Golden Stairway to the Assessment alongside Sory’n, Leba and Doye."
+          },
+          {
+            "kind": "fact",
+            "text": "Rotund, white-bibbed, dusky, golden-eyed. If he failed, he says, he would become a fisher-cat like his great-grandfather. His family built an empire on the smell of fish."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "knownBy": "the Initiates on the Proving Ground",
-          "pages": "Dramatis Fursonae · FV p. 30"
+          "knownBy": "the Initiates on the Proving Ground, Leba, Sory'n, Doye",
+          "pages": "Dramatis Fursonae · FV p. 16, 30"
         }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
       },
       {
         "id": "dp-1",
@@ -843,17 +1052,33 @@
           {
             "kind": "fact",
             "text": "His friends are sure he will follow his father and become Guardian of Arcane Secrets."
+          },
+          {
+            "kind": "fact",
+            "text": "Lean and powerful, gold with ink-dark rosettes, he hangs upside down from trees. If he failed, he jokes, he would join the Tavern Mages and raise twenty kittens in a house bigger than Sory’n’s."
+          },
+          {
+            "kind": "fact",
+            "text": "He calls Sory’n milk-lapper as they part. Leba points out that he drinks milk too."
+          },
+          {
+            "kind": "fact",
+            "text": "He thinks the wind lingam’s script says something like: on the breath of wind ride the whispers of ancient mysteries. Chartru’el swears he will eat his tail if Doye doesn’t become Guardian of Arcane Secrets."
           }
         ],
         "tags": {
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "knownBy": "Chartru'el",
-          "pages": "Dramatis Fursonae · FV p. 34"
+          "knownBy": "Chartru'el, Sory'n, Leba",
+          "pages": "Dramatis Fursonae · FV p. 14, 20, 34"
         }
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
         "sealed": true
       },
       {
@@ -892,6 +1117,10 @@
           "earned": "Open to every reader",
           "pages": "Dramatis Fursonae"
         }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
       },
       {
         "id": "fv-3",
@@ -939,6 +1168,10 @@
         "sealed": true
       },
       {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       },
@@ -974,6 +1207,10 @@
           "earned": "Open to every reader",
           "pages": "Dramatis Fursonae"
         }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
       },
       {
         "id": "fv-2",
@@ -1016,17 +1253,25 @@
           {
             "kind": "fact",
             "text": "He serves the family their salmon in proper order: Orachys, P’halyn, Sory’n, then the twins."
+          },
+          {
+            "kind": "fact",
+            "text": "In The Furbidden Voyd he is the Tols’ longtime housecat: a honey coat dulled to tawny, pads cracked from a lifetime of service. He still catches the family’s salmon himself, his skill outlasting his eyesight."
           }
         ],
         "tags": {
           "stream": "The Furbidden Voyd",
           "earned": "Open to every reader",
-          "knownBy": "P'halyn",
+          "knownBy": "P'halyn, Sory'n",
           "pages": "Dramatis Fursonae · FV p. 22"
         }
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
         "sealed": true
       },
       {
@@ -1091,6 +1336,14 @@
           {
             "kind": "fact",
             "text": "In the dark he calls for his kittens, A’dora and Trysa, and does not know where they are."
+          },
+          {
+            "kind": "fact",
+            "text": "Adrift in the Voyd, he recognises the Archmage’s daughter from the Hornblower and turns on her: so-called magicians, who have destroyed the world twice."
+          },
+          {
+            "kind": "fact",
+            "text": "He smells of Ashai wood shavings, sardines, tomato sauce and fear."
           }
         ],
         "tags": {
@@ -1546,13 +1799,29 @@
           {
             "kind": "fact",
             "text": "He warns Sory’n that her uncle’s path risks another Severing, and that P’taxx’s declamation was a mercy."
+          },
+          {
+            "kind": "fact",
+            "text": "When Sory’n asks how hoarding the spark can be selfless, he tells her it is no choice: Leoran did not reassign the gift after the Great Severing; he constricted the vessel. That is doctrine and biological truth."
+          },
+          {
+            "kind": "fact",
+            "text": "He punishes her with cleaning the lecture hall on the morning of her Assessment."
+          },
+          {
+            "kind": "fact",
+            "text": "He sees in her her father’s ambition and her uncle’s curiosity, and warns her. Then, more gently: with her lineage she may be the most fortunate of them all."
+          },
+          {
+            "kind": "fact",
+            "text": "At the Proving Ground he reveals the part kept from the Initiates: all four lingams must glow at once, if only for a moment."
           }
         ],
         "tags": {
           "stream": "The Furbidden Voyd",
           "earned": "Open to every reader",
           "knownBy": "the Initiates on the Proving Ground, Sory'n",
-          "pages": "FV p. 12, 30"
+          "pages": "FV p. 12, 14, 30, 32"
         }
       },
       {
@@ -1614,13 +1883,17 @@
           {
             "kind": "fact",
             "text": "Esteemed High Councilmember, a hairless Sphynx with a permanent scowl, and one of the three Witnesses at the Assessment. Orachys whispers a joke in his ear before Sory’n’s turn."
+          },
+          {
+            "kind": "fact",
+            "text": "At the Assessment Orachys whispers in his ear and they both grin, and Sory'n wonders if it is about her."
           }
         ],
         "tags": {
           "stream": "The Furbidden Voyd",
           "earned": "Open to every reader",
-          "knownBy": "the Initiates on the Proving Ground, Sory'n",
-          "pages": "FV p. 32"
+          "knownBy": "the Initiates on the Proving Ground, Sory'n, Orachys",
+          "pages": "FV p. 32, 34"
         }
       }
     ]
@@ -1990,6 +2263,10 @@
         "sealed": true
       },
       {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
         "id": "fv-3",
         "sealed": true
       },
@@ -2031,7 +2308,15 @@
         }
       },
       {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       },
       {
@@ -2073,6 +2358,10 @@
       },
       {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       },
       {
@@ -2204,6 +2493,10 @@
         }
       },
       {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
         "id": "fv-3",
         "sealed": true
       }
@@ -2231,6 +2524,10 @@
           "earned": "Open to every reader",
           "pages": "Dramatis Fursonae"
         }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
       },
       {
         "id": "fv-2",
@@ -2266,7 +2563,15 @@
         }
       },
       {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       }
     ]
@@ -2296,6 +2601,10 @@
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
         "sealed": true
       },
       {
@@ -2332,7 +2641,15 @@
         }
       },
       {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       }
     ]
@@ -2619,6 +2936,10 @@
         }
       },
       {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       },
@@ -2662,6 +2983,10 @@
         }
       },
       {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       },
@@ -2686,14 +3011,31 @@
           {
             "kind": "fact",
             "text": "Faelspire’s foremost school of magic, where promising young cats study elemental theory, sacred pawsitions and the art of Stillness. Admission is a privilege; graduation is a license to practice sanctioned magic."
+          },
+          {
+            "kind": "fact",
+            "text": "Its domes sit on Acatdemy Road below the Templu ziggurat and the colossus of Mount Sylvest. Initiates walk home along the road after lessons."
+          },
+          {
+            "kind": "fact",
+            "text": "Its students learn to conjure inside Constructs, which C.A.T. calls training wheels with a deeper meaning."
           }
         ],
         "tags": {
           "record": "PUBLIC RECORD",
           "stream": "Both tellings",
           "earned": "Open to every reader",
-          "pages": "The Faelspire atlas"
+          "knownBy": "Sory'n, Leba, Chartru'el, Doye",
+          "pages": "The Faelspire atlas · FV p. 14, 40"
         }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
       }
     ]
   },
@@ -2716,6 +3058,10 @@
           {
             "kind": "fact",
             "text": "A sunlit chamber of polished hardwood, where Professor Axmar quizzes his Initiates on the Vulgate."
+          },
+          {
+            "kind": "fact",
+            "text": "It holds thirty-five Initiates on cushions under gilded arches without losing its grandeur."
           }
         ],
         "tags": {
@@ -2755,6 +3101,10 @@
           {
             "kind": "fact",
             "text": "In The Furbidden Voyd, Sory’n fails here."
+          },
+          {
+            "kind": "fact",
+            "text": "The rite traces back three and a half thousand years, to the third epoch of the First Era. Nyandimancy wakes the first stone, Aeromancy the second, Pyromancy the third, Hydromancy the fourth."
           }
         ],
         "tags": {
@@ -2794,6 +3144,10 @@
           {
             "kind": "fact",
             "text": "Dawn breaks over it with the rise of Sauriat, gilding every crag in molten honey."
+          },
+          {
+            "kind": "fact",
+            "text": "The Golden Stairway is a jagged ribbon of seven thousand steps up its south face. The Initiates climb it single file, a bell struck every ninth step."
           }
         ],
         "tags": {
@@ -2911,7 +3265,15 @@
         }
       },
       {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
         "sealed": true
       }
     ]
@@ -2944,6 +3306,10 @@
           "knownBy": "Sory'n",
           "pages": "The Faelspire atlas · FV p. 22"
         }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
       },
       {
         "id": "fv-3",
@@ -2987,6 +3353,10 @@
           "knownBy": "Sory'n, Leba, Doye, Chartru'el",
           "pages": "The Faelspire atlas · FV p. 20"
         }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
       }
     ]
   },
@@ -3016,6 +3386,14 @@
       },
       {
         "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
         "sealed": true
       }
     ]
@@ -3110,6 +3488,10 @@
         }
       },
       {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       },
@@ -3186,6 +3568,10 @@
         "sealed": true
       },
       {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       }
@@ -3214,6 +3600,10 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
       }
     ]
   },
@@ -3274,6 +3664,10 @@
       {
         "id": "fv-2",
         "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
       }
     ]
   },
@@ -3300,6 +3694,10 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
       },
       {
         "id": "dp-2",
@@ -3335,6 +3733,10 @@
           "knownBy": "Doye, Leba",
           "pages": "The Faelspire atlas · FV p. 18"
         }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
       },
       {
         "id": "dp-1",
@@ -3402,6 +3804,10 @@
         }
       },
       {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       }
@@ -3430,6 +3836,10 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
       }
     ]
   },
@@ -3456,6 +3866,10 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
       },
       {
         "id": "dp-1",
@@ -3486,6 +3900,14 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
       },
       {
         "id": "dp-2",
@@ -3521,6 +3943,14 @@
           "knownBy": "Sory'n, Leba, Doye, Chartru'el",
           "pages": "The Faelspire atlas · FV p. 20"
         }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -3650,6 +4080,14 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -3676,6 +4114,10 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -3735,6 +4177,10 @@
       },
       {
         "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
         "sealed": true
       },
       {
@@ -3830,6 +4276,10 @@
           "earned": "Open to every reader",
           "pages": "The Faelspire atlas"
         }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
       }
     ]
   },
@@ -3924,13 +4374,17 @@
           {
             "kind": "fact",
             "text": "What breaks the caster’s concentration breaks the Construct. At the Assessment, Sory’n’s father’s voice tears through it and she falls out of the sky."
+          },
+          {
+            "kind": "fact",
+            "text": "It is a hallucinatory realm where intention becomes substance, distant from the real Proving Ground and shrouded in darkness."
           }
         ],
         "tags": {
           "stream": "The Furbidden Voyd",
           "earned": "Open to every reader",
           "knownBy": "the Initiates on the Proving Ground, Sory'n, the three Witnesses",
-          "pages": "FV p. 38"
+          "pages": "FV p. 36, 38"
         }
       }
     ]
@@ -3950,13 +4404,17 @@
           {
             "kind": "fact",
             "text": "The four elemental disciplines, and the four parts of the Assessment: one for each lingam on the Proving Ground. Aeromancy and Pyromancy are two of them."
+          },
+          {
+            "kind": "fact",
+            "text": "The Initiates learn at the last moment that they must hold all four intentions at once."
           }
         ],
         "tags": {
           "stream": "The Furbidden Voyd",
           "earned": "Open to every reader",
-          "knownBy": "the Initiates on the Proving Ground, Orachys",
-          "pages": "FV p. 22"
+          "knownBy": "the Initiates on the Proving Ground, Orachys, Sory'n, Leba",
+          "pages": "FV p. 22, 32"
         }
       },
       {
@@ -4136,6 +4594,10 @@
         }
       },
       {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
         "id": "dp-3",
         "sealed": true
       }
@@ -4163,6 +4625,10 @@
           "earned": "Open to every reader",
           "pages": "Series reference"
         }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
       },
       {
         "id": "fv-3",
@@ -4208,6 +4674,10 @@
       },
       {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       },
       {
@@ -4311,6 +4781,10 @@
       {
         "id": "fv-2",
         "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
       }
     ]
   },
@@ -4400,6 +4874,10 @@
         }
       },
       {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       },
@@ -4428,6 +4906,10 @@
           {
             "kind": "fact",
             "text": "The Guild teaches that a selfish mass of common conjurations caused it, and that Leoran took the gift back from all but the Felix Magistrae. Every Initiate learns it."
+          },
+          {
+            "kind": "fact",
+            "text": "The Acatdemy teaches that a selfish mass of conjurations, chaotic hybridisations and reality-bending delusions caused it, and Leoran clawed back the gift."
           }
         ],
         "tags": {
@@ -4439,6 +4921,10 @@
       },
       {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       },
       {
@@ -4470,13 +4956,17 @@
           {
             "kind": "fact",
             "text": "The city has made a trade of it. Bakers sell Diamond Loaves, perfumers bottle its essence, tea houses brew blends the colour of Noontide light, and kites and garlands repeat its symmetry."
+          },
+          {
+            "kind": "fact",
+            "text": "At dusk, when two suns have set, the smallest, Nartai, shines through the amethyst Templu and lays a violet ribbon across the rooftops."
           }
         ],
         "tags": {
           "stream": "The Furbidden Voyd",
           "earned": "Open to every reader",
           "knownBy": "every cat of Faelspire",
-          "pages": "FV p. 28, 30"
+          "pages": "FV p. 14, 28, 30"
         }
       },
       {
@@ -4597,6 +5087,10 @@
         "sealed": true
       },
       {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       },
@@ -4637,6 +5131,10 @@
           "knownBy": "C.A.T.",
           "pages": "DP p. 4, 6"
         }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
       },
       {
         "id": "dp-3",
@@ -4715,6 +5213,10 @@
         "sealed": true
       },
       {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       },
@@ -4753,6 +5255,10 @@
         "sealed": true
       },
       {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
         "id": "dp-1",
         "sealed": true
       }
@@ -4787,6 +5293,10 @@
       },
       {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       },
       {
@@ -4828,7 +5338,15 @@
         }
       },
       {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
         "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       },
       {
@@ -4953,7 +5471,86 @@
         "blocks": []
       },
       {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
         "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-ember",
+    "title": "Ember",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-ponderings",
+    "title": "Ponderings of the Purr",
+    "form": "record",
+    "place": "What the tellings make",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A weighty book of philosophy by Velutio, shelved in Sory’n’s room beside Paws and Effect and The Intention Lattice."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "FV p. 20"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "things-wellspring-incatporated",
+    "title": "Wellspring Incatporated",
+    "form": "record",
+    "place": "What the tellings make",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "fv-3",
         "sealed": true
       }
     ]

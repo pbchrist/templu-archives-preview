@@ -17,14 +17,26 @@
         {
           "kind": "fact",
           "text": "He climbs the Golden Stairway to the Assessment alongside Sory’n, Leba and Doye."
+        },
+        {
+          "kind": "fact",
+          "text": "Rotund, white-bibbed, dusky, golden-eyed. If he failed, he says, he would become a fisher-cat like his great-grandfather. His family built an empire on the smell of fish."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "knownBy": "the Initiates on the Proving Ground",
-        "pages": "Dramatis Fursonae · FV p. 30"
+        "knownBy": "the Initiates on the Proving Ground, Leba, Sory'n, Doye",
+        "pages": "Dramatis Fursonae · FV p. 16, 30"
       }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
     },
     {
       "id": "dp-1",

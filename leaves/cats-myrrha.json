@@ -17,16 +17,29 @@
         {
           "kind": "fact",
           "text": "She swoons over the royal heir while her twin calls him a fatto catto."
+        },
+        {
+          "kind": "fact",
+          "text": "She freezes when caught, and asks Sory’n to play TailTales. At dinner she is smug in her superior impulse control."
+        },
+        {
+          "kind": "fact",
+          "text": "Of the King, she swoons: he’s handsome. Then she swats her sister."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "pages": "Dramatis Fursonae · FV p. 22"
+        "knownBy": "Sory'n, Y’saris Tol, P'halyn",
+        "pages": "Dramatis Fursonae · FV p. 20, 22"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
       "sealed": true
     },
     {
