@@ -185,6 +185,7 @@ function decoyIds(sectionId) {
 }
 
 const TAG_NAMES = [
+  ["record", "Record"],
   ["stream", "Timestream"],
   ["earned", "Earned"],
   ["knownBy", "Known to"],
@@ -435,6 +436,7 @@ function bind() {
   document.addEventListener("click", (event) => {
     if (event.target.closest("[data-close-leaf]")) closeLeaf();
   });
+  document.addEventListener("archives:leaf", (event) => openLeaf(event.detail.id, event.detail.origin));
 }
 
 function words(query) {

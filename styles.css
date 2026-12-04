@@ -665,3 +665,28 @@ button[aria-pressed="true"] {
 }
 .tags dd { margin: 0; }
 .leaf.is-open .tags > div { border-color: rgba(90, 58, 130, .35); background: rgba(90, 58, 130, .06); }
+
+.codex-group {
+  list-style: none;
+  width: 100%;
+  margin: .6rem 0 .1rem;
+  font-family: Cinzel, Palatino, serif;
+  font-size: .8rem;
+  letter-spacing: .04em;
+  opacity: .75;
+}
+.codex-links { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1rem; align-items: center; }
+.codex-links .kicker { width: 100%; margin: 0 0 .1rem; }
+.codex-links button {
+  min-height: 40px;
+  padding: .3rem .75rem;
+  font: inherit;
+  font-size: .9rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid rgba(201, 160, 92, .5);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.codex-links button.link-leaf { border-style: dashed; }
+.codex-links button:focus-visible { outline: 3px solid #e7b65c; outline-offset: 2px; }
