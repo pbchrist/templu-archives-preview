@@ -184,6 +184,19 @@ function decoyIds(sectionId) {
   return ids;
 }
 
+const TAG_NAMES = [
+  ["stream", "Timestream"],
+  ["earned", "Earned"],
+  ["knownBy", "Known to"],
+  ["pages", "Pages"],
+];
+
+export function tagsHtml(tags) {
+  if (!tags) return "";
+  const rows = TAG_NAMES.filter(([key]) => tags[key]).map(([key, name]) => `<div><dt>${esc(name)}</dt><dd>${esc(tags[key])}</dd></div>`);
+  return rows.length ? `<dl class="tags">${rows.join("")}</dl>` : "";
+}
+
 function sealedHtml(sectionId) {
   const claws = decoyIds(sectionId).map((id) => state.byId.get(id).svg).join("");
   return `<div class="sealed" role="img" aria-label="A stretch of claw-script. It cannot be read.">${claws}</div>`;
@@ -239,6 +252,7 @@ function renderLeaf(leaf) {
     if (section.sealed) return `<section>${sealedHtml(section.id)}</section>`;
     return `<section>
       ${section.heading ? `<h3>${esc(section.heading)}</h3>` : ""}
+      ${tagsHtml(section.tags)}
       ${blocksHtml(section.blocks)}
     </section>`;
   }).join("");

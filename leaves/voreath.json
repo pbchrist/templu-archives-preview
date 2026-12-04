@@ -13,8 +13,18 @@
         {
           "kind": "fact",
           "text": "Voreath is conventional magic, which borrows from nature."
+        },
+        {
+          "kind": "fact",
+          "text": "Pawsitions are the sacred paw forms used in casting. The Null State is the threshold where mind and magic merge."
         }
-      ]
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "Guild Magicians, the Initiates on the Proving Ground",
+        "pages": "FV p. 33 · DP p. 5"
+      }
     }
   ]
 }

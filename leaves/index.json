@@ -31,7 +31,13 @@
             "kind": "fact",
             "text": "The Forest Primeval wraps the southern walls."
           }
-        ]
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire",
+          "pages": "FV p. 10"
+        }
       }
     ]
   },
@@ -50,8 +56,18 @@
           {
             "kind": "fact",
             "text": "Voreath is conventional magic, which borrows from nature."
+          },
+          {
+            "kind": "fact",
+            "text": "Pawsitions are the sacred paw forms used in casting. The Null State is the threshold where mind and magic merge."
           }
-        ]
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Guild Magicians, the Initiates on the Proving Ground",
+          "pages": "FV p. 33 · DP p. 5"
+        }
       }
     ]
   },
@@ -71,7 +87,13 @@
             "kind": "fact",
             "text": "The Nyand is the living ground through which wellsprings bleed."
           }
-        ]
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Guild Magicians",
+          "pages": "Series reference"
+        }
       }
     ]
   },
@@ -95,7 +117,13 @@
             "kind": "fact",
             "text": "Brown fur with mocha swirls and a white muzzle."
           }
-        ]
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire",
+          "pages": "Dramatis Fursonae · DP p. 4"
+        }
       }
     ]
   },
@@ -113,9 +141,19 @@
         "blocks": [
           {
             "kind": "fact",
-            "text": "Esteemed Archmage Orachys of Tol is Sory'n's father and head of the Magical Guild."
+            "text": "Esteemed Archmage Orachys of Tol is Sory’n’s father and head of the Magical Guild."
+          },
+          {
+            "kind": "quote",
+            "text": "Sory’n’s cantankerous father and head of the Magical Guild. Driven by the desire to cement his legacy, he chases the mastery of spacetime with an obsession that outshadows his obsidian coat."
           }
-        ]
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire",
+          "pages": "Dramatis Fursonae"
+        }
       },
       {
         "id": "assessment",
@@ -137,9 +175,19 @@
         "blocks": [
           {
             "kind": "fact",
-            "text": "The Nekonomicon is the Guild's grimoire."
+            "text": "The Nekonomicon is the Guild’s grimoire."
+          },
+          {
+            "kind": "fact",
+            "text": "New Magicians paw-print it at their induction."
           }
-        ]
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Guild Magicians, Leba",
+          "pages": "FV p. 78 · DP p. 92"
+        }
       },
       {
         "id": "first-era",
@@ -150,7 +198,19 @@
         "sealed": true
       },
       {
+        "id": "record",
+        "sealed": true
+      },
+      {
+        "id": "unwritten",
+        "sealed": true
+      },
+      {
         "id": "margin",
+        "sealed": true
+      },
+      {
+        "id": "fall",
         "sealed": true
       }
     ]
@@ -165,6 +225,22 @@
       {
         "id": "knot",
         "sealed": true
+      },
+      {
+        "id": "dp",
+        "sealed": true
+      },
+      {
+        "id": "rule",
+        "sealed": true
+      },
+      {
+        "id": "fv",
+        "sealed": true
+      },
+      {
+        "id": "remember",
+        "sealed": true
       }
     ]
   },
@@ -177,6 +253,27 @@
     "sections": [
       {
         "id": "blackness",
+        "sealed": true
+      },
+      {
+        "id": "writes",
+        "sealed": true
+      },
+      {
+        "id": "absent",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "refectory",
+    "title": "The Templu refectory",
+    "form": "ledger",
+    "place": "Aard Voreath Templu, east wing",
+    "enter": "closed",
+    "sections": [
+      {
+        "id": "hall",
         "sealed": true
       }
     ]

@@ -8,6 +8,14 @@
     {
       "id": "blackness",
       "sealed": true
+    },
+    {
+      "id": "writes",
+      "sealed": true
+    },
+    {
+      "id": "absent",
+      "sealed": true
     }
   ]
 }

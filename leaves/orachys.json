@@ -12,9 +12,19 @@
       "blocks": [
         {
           "kind": "fact",
-          "text": "Esteemed Archmage Orachys of Tol is Sory'n's father and head of the Magical Guild."
+          "text": "Esteemed Archmage Orachys of Tol is Sory’n’s father and head of the Magical Guild."
+        },
+        {
+          "kind": "quote",
+          "text": "Sory’n’s cantankerous father and head of the Magical Guild. Driven by the desire to cement his legacy, he chases the mastery of spacetime with an obsession that outshadows his obsidian coat."
         }
-      ]
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "every cat of Faelspire",
+        "pages": "Dramatis Fursonae"
+      }
     },
     {
       "id": "assessment",

@@ -14,7 +14,13 @@
           "kind": "fact",
           "text": "The Nyand is the living ground through which wellsprings bleed."
         }
-      ]
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "Guild Magicians",
+        "pages": "Series reference"
+      }
     }
   ]
 }

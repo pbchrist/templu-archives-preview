@@ -7,6 +7,12 @@ function seal() {
   const ids = ["03","07","11","02","14","09"];
   return `<p class="codex-seal" aria-label="Sealed">${ids.map((n) => `<img src="${new URL(`glyphs/claw-${n}.svg`, base)}" alt="" width="34" height="34">`).join("")}</p>`;
 }
+const TAGS = [["stream", "Timestream"], ["earned", "Earned"], ["knownBy", "Known to"], ["pages", "Pages"]];
+function tags(t) {
+  if (!t) return "";
+  const rows = TAGS.filter(([k]) => t[k]).map(([k, n]) => `<div><dt>${esc(n)}</dt><dd>${esc(t[k])}</dd></div>`);
+  return rows.length ? `<dl class="tags">${rows.join("")}</dl>` : "";
+}
 function render() {
   const list = entries.filter((e) => e.cat === cur);
   root.querySelector(".codex-tabs").innerHTML = cats.map((c) => `<button type="button" data-cat="${c}" aria-pressed="${c === cur}">${c}</button>`).join("");
@@ -16,7 +22,7 @@ function show(id) {
   const e = entries.find((x) => x.id === id);
   const art = root.querySelector(".codex-entry");
   art.hidden = false;
-  art.innerHTML = `<p class="kicker">${esc(e.cat)}</p><h3>${esc(e.title)}</h3>${e.text.map((t) => `<p>${esc(t)}</p>`).join("")}${e.sealed ? seal() : ""}`;
+  art.innerHTML = `<p class="kicker">${esc(e.cat)}</p><h3>${esc(e.title)}</h3>${tags(e.tags)}${e.text.map((t) => `<p>${esc(t)}</p>`).join("")}${e.sealed ? seal() : ""}`;
   art.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 root.addEventListener("click", (ev) => {

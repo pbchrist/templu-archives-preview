@@ -30,7 +30,13 @@
           "kind": "fact",
           "text": "The Forest Primeval wraps the southern walls."
         }
-      ]
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "every cat of Faelspire",
+        "pages": "FV p. 10"
+      }
     }
   ]
 }

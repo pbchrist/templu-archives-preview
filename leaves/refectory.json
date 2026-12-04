@@ -1,0 +1,13 @@
+{
+  "id": "refectory",
+  "title": "The Templu refectory",
+  "form": "ledger",
+  "place": "Aard Voreath Templu, east wing",
+  "enter": "closed",
+  "sections": [
+    {
+      "id": "hall",
+      "sealed": true
+    }
+  ]
+}

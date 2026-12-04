@@ -8,6 +8,22 @@
     {
       "id": "knot",
       "sealed": true
+    },
+    {
+      "id": "dp",
+      "sealed": true
+    },
+    {
+      "id": "rule",
+      "sealed": true
+    },
+    {
+      "id": "fv",
+      "sealed": true
+    },
+    {
+      "id": "remember",
+      "sealed": true
     }
   ]
 }

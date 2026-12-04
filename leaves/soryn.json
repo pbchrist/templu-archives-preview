@@ -18,7 +18,13 @@
           "kind": "fact",
           "text": "Brown fur with mocha swirls and a white muzzle."
         }
-      ]
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "every cat of Faelspire",
+        "pages": "Dramatis Fursonae · DP p. 4"
+      }
     }
   ]
 }

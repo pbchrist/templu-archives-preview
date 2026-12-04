@@ -638,3 +638,30 @@ button[aria-pressed="true"] {
   cursor: pointer;
 }
 .leaf-close:focus-visible { outline: 3px solid #e7b65c; outline-offset: 2px; }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .5rem;
+  margin: .35rem 0 .75rem;
+  padding: 0;
+}
+.tags > div {
+  display: inline-flex;
+  gap: .35rem;
+  align-items: baseline;
+  padding: .2rem .55rem;
+  border: 1px solid rgba(201, 160, 92, .45);
+  border-radius: 999px;
+  background: rgba(201, 160, 92, .08);
+  font-size: .82rem;
+  line-height: 1.35;
+}
+.tags dt {
+  font-family: Cinzel, Palatino, serif;
+  font-size: .72rem;
+  letter-spacing: .02em;
+  opacity: .75;
+}
+.tags dd { margin: 0; }
+.leaf.is-open .tags > div { border-color: rgba(90, 58, 130, .35); background: rgba(90, 58, 130, .06); }

@@ -12,9 +12,19 @@
       "blocks": [
         {
           "kind": "fact",
-          "text": "The Nekonomicon is the Guild's grimoire."
+          "text": "The Nekonomicon is the Guild’s grimoire."
+        },
+        {
+          "kind": "fact",
+          "text": "New Magicians paw-print it at their induction."
         }
-      ]
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "Guild Magicians, Leba",
+        "pages": "FV p. 78 · DP p. 92"
+      }
     },
     {
       "id": "first-era",
@@ -25,7 +35,19 @@
       "sealed": true
     },
     {
+      "id": "record",
+      "sealed": true
+    },
+    {
+      "id": "unwritten",
+      "sealed": true
+    },
+    {
       "id": "margin",
+      "sealed": true
+    },
+    {
+      "id": "fall",
       "sealed": true
     }
   ]
