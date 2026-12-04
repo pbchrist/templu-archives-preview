@@ -25,4 +25,11 @@ root.addEventListener("click", (ev) => {
   if (b.dataset.cat) { cur = b.dataset.cat; render(); }
   if (b.dataset.id) show(b.dataset.id);
 });
+document.addEventListener("codex:show", (ev) => {
+  const e = entries.find((x) => x.id === ev.detail);
+  if (!e) return;
+  cur = e.cat;
+  render();
+  show(e.id);
+});
 fetch(new URL("entries.json", base)).then((r) => r.json()).then((d) => { entries = d; render(); });

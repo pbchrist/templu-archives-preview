@@ -17,6 +17,7 @@ const state = {
   desk: null,
   mode: "key",
   slate: [],
+  away: false,
 };
 
 const $ = (id) => document.getElementById(id);
@@ -184,6 +185,21 @@ function sealedHtml(sectionId) {
   return `<div class="sealed" role="img" aria-label="A stretch of claw-script. It cannot be read.">${claws}</div>`;
 }
 
+/** Open the leaf beside the panel the reader clicked in, not at the foot of the page. */
+function placeLeaf(origin) {
+  const article = $("leaf");
+  const panel = origin?.closest?.(".panel");
+  if (panel && panel.nextElementSibling !== article) panel.after(article);
+}
+
+function closeLeaf() {
+  const article = $("leaf");
+  article.hidden = true;
+  article.innerHTML = "";
+}
+
+const CLOSE = `<button type="button" class="leaf-close" data-close-leaf>Close the leaf</button>`;
+
 function renderLeaf(leaf) {
   const article = $("leaf");
   article.hidden = false;
@@ -197,8 +213,9 @@ function renderLeaf(leaf) {
         <h2>${esc(leaf.title)}</h2>
         <p class="place">${esc(leaf.place || "")}</p>
         <p>${esc(leaf.utterance || state.say.vault)}</p>
+        ${CLOSE}
       </div>`;
-    article.scrollIntoView({ block: "start" });
+    article.scrollIntoView({ block: "nearest", behavior: "smooth" });
     return;
   }
   if (leaf.enter === "closed") {
@@ -207,9 +224,10 @@ function renderLeaf(leaf) {
       <div class="shut">
         <p class="kicker">Templu Archives</p>
         <h2>${esc(leaf.title)}</h2>
-        <p>${esc(leaf.utterance || state.say.timestream)}</p>
+        <p>${esc(leaf.utterance || state.say.unwalked)}</p>
+        ${CLOSE}
       </div>`;
-    article.scrollIntoView({ block: "start" });
+    article.scrollIntoView({ block: "nearest", behavior: "smooth" });
     return;
   }
   article.classList.add("is-open");
@@ -224,18 +242,31 @@ function renderLeaf(leaf) {
     <p class="kicker">A leaf of the Templu Archives</p>
     <h2>${esc(leaf.title)}</h2>
     <p class="place">${esc(leaf.place || "")}</p>
-    ${sections}`;
-  article.scrollIntoView({ block: "start" });
+    ${sections}
+    ${CLOSE}`;
+  article.scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
 
+/** POST to the worker. Never throws: with no worker behind the desk, it answers "away". */
 async function post(path, payload) {
-  const res = await fetch(path, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify(payload),
-  });
-  const data = await res.json();
-  return { status: res.status, data };
+  if (state.away) return { status: 0, data: {}, away: true };
+  try {
+    const res = await fetch(path, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    const type = res.headers.get("content-type") || "";
+    if (!type.includes("application/json")) {
+      state.away = true;
+      return { status: res.status, data: {}, away: true };
+    }
+    const data = await res.json();
+    return { status: res.status, data, away: false };
+  } catch {
+    state.away = true;
+    return { status: 0, data: {}, away: true };
+  }
 }
 
 function marksPayload() {
@@ -251,35 +282,31 @@ function remember(version, glyphs, desk) {
   renderLoom();
 }
 
-async function openLeaf(id) {
+async function openLeaf(id, origin) {
   const known = state.leaves.find((leaf) => leaf.id === id);
   if (!known) return;
-  if (known.enter === "vault" && !state.marks) {
+  placeLeaf(origin);
+  if (known.enter === "vault") {
     renderLeaf({ ...known, utterance: state.say.vault });
     return;
   }
-  try {
-    const { data } = await post(asset("api/leaf"), { id, ...marksPayload() });
-    if (data.state) state.desk = data.state;
+  const { data, away } = await post(asset("api/leaf"), { id, ...marksPayload() });
+  if (!away && data.state) {
+    state.desk = data.state;
     renderHeld();
     renderLoom();
-    if (!data.title) {
-      $("marks-utter").textContent = data.utterance || state.say.unheard;
-      if (known.enter === "open") {
-        const local = await fetch(asset(`leaves/${id}.json`)).then((res) => res.json());
-        renderLeaf(local);
-      }
-      return;
-    }
-    renderLeaf(data);
-  } catch {
-    if (known.enter === "open") {
-      const local = await fetch(asset(`leaves/${id}.json`)).then((res) => res.json());
-      renderLeaf(local);
-      return;
-    }
-    renderLeaf({ ...known, enter: known.enter === "vault" ? "vault" : "closed" });
   }
+  if (!away && data.title) {
+    renderLeaf(data);
+    return;
+  }
+  if (!away && data.utterance) $("marks-utter").textContent = data.utterance;
+  if (known.enter === "open") {
+    const local = await fetch(asset(`leaves/${id}.json`)).then((res) => res.json());
+    renderLeaf(local);
+    return;
+  }
+  renderLeaf({ ...known, enter: "closed", utterance: state.say.unwalked });
 }
 
 function slateLimit() {
@@ -299,8 +326,8 @@ async function offer() {
       utter.textContent = state.say.needSix;
       return;
     }
-    const { data } = await post(asset("api/marks/read"), { version: 1, glyphs: state.slate });
-    utter.textContent = data.utterance || "";
+    const { data, away } = await post(asset("api/marks/read"), { version: 1, glyphs: state.slate });
+    utter.textContent = away ? state.say.away : data.utterance || state.say.unheard;
     if (data.state) remember(1, [...state.slate], data.state);
     return;
   }
@@ -308,18 +335,18 @@ async function offer() {
     utter.textContent = state.say.needShort;
     return;
   }
-  const { data } = await post(asset("api/marks/press"), {
+  const { data, away } = await post(asset("api/marks/press"), {
     ...marksPayload(),
     codeVersion: 1,
     code: state.slate,
   });
-  utter.textContent = data.utterance || "";
+  utter.textContent = away ? state.say.away : data.utterance || state.say.unheard;
   if (data.glyphs && data.state) remember(data.version, data.glyphs, data.state);
 }
 
 async function cutNew() {
-  const { data } = await post(asset("api/marks"), {});
-  $("marks-utter").textContent = data.utterance || "";
+  const { data, away } = await post(asset("api/marks"), {});
+  $("marks-utter").textContent = away ? state.say.away : data.utterance || state.say.unheard;
   if (data.glyphs) {
     remember(data.version, data.glyphs, data.state);
     state.slate = [];
@@ -347,30 +374,100 @@ function bind() {
   $("mode-slip").addEventListener("click", () => setMode("slip"));
   $("floor").addEventListener("click", (event) => {
     const door = event.target.closest("[data-leaf]");
-    if (door) openLeaf(door.dataset.leaf);
+    if (door) openLeaf(door.dataset.leaf, door);
   });
   $("seek-form").addEventListener("submit", async (event) => {
     event.preventDefault();
     const q = $("seek-q").value.trim();
-    const { data } = await post(asset("api/seek"), { q, ...marksPayload() });
-    if (data.state) {
+    const out = $("seek-out");
+    if (!q) {
+      out.innerHTML = `<p>${esc(state.say.seekEmpty)}</p>`;
+      return;
+    }
+    const { data, away } = await post(asset("api/seek"), { q, ...marksPayload() });
+    if (!away && data.state) {
       state.desk = data.state;
       renderHeld();
       renderLoom();
     }
-    const results = data.results || [];
-    $("seek-out").innerHTML = results.length
-      ? results.map((result) => `
-          <button type="button" data-leaf="${esc(result.id)}">
-            <strong>${esc(result.title)}</strong>
-            ${result.snippet ? `<p>${esc(result.snippet)}</p>` : `<p>${esc(result.place || "")}</p>`}
-          </button>`).join("")
-      : `<p>${esc(data.utterance || state.say.seekEmpty)}</p>`;
+    const leafHits = away ? localSeek(q) : data.results || [];
+    const ledgerHits = await seekLedgers(q);
+    const buttons = [
+      ...ledgerHits.map((hit) => `
+        <button type="button" data-entry="${esc(hit.id)}">
+          <strong>${esc(hit.title)}</strong><p>${esc(hit.snippet)}</p>
+        </button>`),
+      ...leafHits.map((result) => `
+        <button type="button" data-leaf="${esc(result.id)}">
+          <strong>${esc(result.title)}</strong>
+          <p>${esc(result.snippet || result.place || "")}</p>
+        </button>`),
+    ];
+    out.innerHTML = buttons.length ? buttons.join("") : `<p>${esc((!away && data.utterance) || state.say.seekEmpty)}</p>`;
   });
   $("seek-out").addEventListener("click", (event) => {
+    const entry = event.target.closest("[data-entry]");
+    if (entry) {
+      document.dispatchEvent(new CustomEvent("codex:show", { detail: entry.dataset.entry }));
+      return;
+    }
     const button = event.target.closest("[data-leaf]");
-    if (button) openLeaf(button.dataset.leaf);
+    if (button) openLeaf(button.dataset.leaf, button);
   });
+  document.addEventListener("click", (event) => {
+    if (event.target.closest("[data-close-leaf]")) closeLeaf();
+  });
+}
+
+function words(query) {
+  return query.toLowerCase().split(/\s+/).filter(Boolean).slice(0, 8);
+}
+
+function clip(text, word) {
+  const clean = String(text).replace(/\s+/g, " ").trim();
+  const at = clean.toLowerCase().indexOf(word);
+  if (at < 0) return clean.slice(0, 140);
+  const start = Math.max(0, at - 40);
+  const end = Math.min(clean.length, at + 100);
+  return `${start > 0 ? "…" : ""}${clean.slice(start, end)}${end < clean.length ? "…" : ""}`;
+}
+
+/** With no keeper, search only what is already on the public desk: open sections. */
+function localSeek(query) {
+  const ws = words(query);
+  if (!ws.length) return [];
+  const hits = [];
+  for (const leaf of state.leaves) {
+    const titleHit = ws.every((w) => `${leaf.title} ${leaf.place || ""}`.toLowerCase().includes(w));
+    let snippet = "";
+    if (leaf.enter === "open") {
+      for (const section of leaf.sections || []) {
+        if (section.sealed) continue;
+        const text = (section.blocks || []).filter((b) => b.kind !== "flavor").map((b) => b.text || "").join(" ");
+        if (ws.every((w) => `${section.heading || ""} ${text}`.toLowerCase().includes(w))) {
+          snippet = clip(text, ws[0]);
+          break;
+        }
+      }
+    }
+    if (titleHit || snippet) hits.push({ id: leaf.id, title: leaf.title, place: leaf.place, snippet });
+  }
+  return hits.slice(0, 8);
+}
+
+let ledgerCache = null;
+async function seekLedgers(query) {
+  const ws = words(query);
+  if (!ws.length) return [];
+  try {
+    ledgerCache ||= await fetch(asset("entries.json")).then((res) => res.json());
+  } catch {
+    return [];
+  }
+  return ledgerCache
+    .filter((entry) => ws.every((w) => `${entry.title} ${entry.text.join(" ")}`.toLowerCase().includes(w)))
+    .slice(0, 6)
+    .map((entry) => ({ id: entry.id, title: entry.title, snippet: clip(entry.text.join(" "), ws[0]) }));
 }
 
 function setMode(mode) {
