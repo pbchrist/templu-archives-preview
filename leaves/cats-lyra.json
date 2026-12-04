@@ -13,6 +13,14 @@
         {
           "kind": "fact",
           "text": "A smoky-coated trickster and wrangler of supplies, quick-witted and quick-pawed, but no fighter. Titi’s father."
+        },
+        {
+          "kind": "tie",
+          "text": "Father of Titi."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {

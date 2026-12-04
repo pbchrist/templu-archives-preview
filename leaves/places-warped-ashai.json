@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "A strangely twisted Ashai tree on a rock outcropping deep in the Forest Primeval. Its spiral growth interests scholars of ancient hisstory, and a wellspring of magic is believed to lie beneath it. Historical references to this site have been ████████████."
+        },
+        {
+          "kind": "tie",
+          "text": "Lies within The Forest Primeval."
         }
       ],
       "tags": {

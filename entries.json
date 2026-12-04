@@ -207,6 +207,80 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "sister of",
+        "id": "ysaris",
+        "title": "Y’saris Tol",
+        "family": "kin"
+      },
+      {
+        "label": "sister of",
+        "id": "myrrha",
+        "title": "Myrrha Tol",
+        "family": "kin"
+      },
+      {
+        "label": "daughter of",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "daughter of",
+        "id": "phalyn",
+        "title": "P’halyn Tol",
+        "family": "kin"
+      },
+      {
+        "label": "niece of",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "granddaughter of",
+        "id": "odarthu",
+        "title": "Ebon O’darthu Tol",
+        "family": "kin"
+      },
+      {
+        "label": "closest friend of",
+        "id": "leba",
+        "title": "Leba Whitebelly",
+        "family": "hearts"
+      },
+      {
+        "label": "friend of",
+        "id": "chartruel",
+        "title": "Chartru’el Duskyfur",
+        "family": "hearts"
+      },
+      {
+        "label": "friend of",
+        "id": "doye",
+        "title": "Doye Spottedlegs",
+        "family": "hearts"
+      },
+      {
+        "label": "quietly loved by",
+        "id": "doye",
+        "title": "Doye Spottedlegs",
+        "family": "hearts"
+      },
+      {
+        "label": "taught by",
+        "id": "axmar",
+        "title": "Professor Axmar",
+        "family": "standing"
+      },
+      {
+        "label": "lives at",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -407,6 +481,74 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "father of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "father of",
+        "id": "ysaris",
+        "title": "Y’saris Tol",
+        "family": "kin"
+      },
+      {
+        "label": "father of",
+        "id": "myrrha",
+        "title": "Myrrha Tol",
+        "family": "kin"
+      },
+      {
+        "label": "paired with",
+        "id": "phalyn",
+        "title": "P’halyn Tol",
+        "family": "kin"
+      },
+      {
+        "label": "brother of",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "rival of",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs",
+        "family": "hearts"
+      },
+      {
+        "label": "leads",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath",
+        "family": "standing"
+      },
+      {
+        "label": "chairs",
+        "id": "council",
+        "title": "The Guild Council",
+        "family": "standing"
+      },
+      {
+        "label": "kept house by",
+        "id": "hort",
+        "title": "Hort",
+        "family": "standing"
+      },
+      {
+        "label": "kept house by",
+        "id": "kolso",
+        "title": "Kolso",
+        "family": "standing"
+      },
+      {
+        "label": "lives at",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -566,6 +708,50 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "paired with",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "mother of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "mother of",
+        "id": "ysaris",
+        "title": "Y’saris Tol",
+        "family": "kin"
+      },
+      {
+        "label": "mother of",
+        "id": "myrrha",
+        "title": "Myrrha Tol",
+        "family": "kin"
+      },
+      {
+        "label": "worships the Queen of",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail",
+        "family": "hearts"
+      },
+      {
+        "label": "lives at",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      },
+      {
+        "label": "born in",
+        "id": "eastclaw",
+        "title": "Eastclaw",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -690,6 +876,44 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "sister of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "daughter of",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "daughter of",
+        "id": "phalyn",
+        "title": "P’halyn Tol",
+        "family": "kin"
+      },
+      {
+        "label": "twin of",
+        "id": "myrrha",
+        "title": "Myrrha Tol",
+        "family": "kin"
+      },
+      {
+        "label": "niece of",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "lives at",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -760,6 +984,44 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "sister of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "daughter of",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "daughter of",
+        "id": "phalyn",
+        "title": "P’halyn Tol",
+        "family": "kin"
+      },
+      {
+        "label": "twin of",
+        "id": "ysaris",
+        "title": "Y’saris Tol",
+        "family": "kin"
+      },
+      {
+        "label": "niece of",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "lives at",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -828,6 +1090,44 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "brother of",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "uncle of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "uncle of",
+        "id": "ysaris",
+        "title": "Y’saris Tol",
+        "family": "kin"
+      },
+      {
+        "label": "uncle of",
+        "id": "myrrha",
+        "title": "Myrrha Tol",
+        "family": "kin"
+      },
+      {
+        "label": "once sat on",
+        "id": "council",
+        "title": "The Guild Council",
+        "family": "standing"
+      },
+      {
+        "label": "quietly aids",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -921,6 +1221,26 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "closest friend of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "hearts"
+      },
+      {
+        "label": "friend of",
+        "id": "chartruel",
+        "title": "Chartru’el Duskyfur",
+        "family": "hearts"
+      },
+      {
+        "label": "friend of",
+        "id": "doye",
+        "title": "Doye Spottedlegs",
+        "family": "hearts"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -1035,6 +1355,26 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "friend of",
+        "id": "leba",
+        "title": "Leba Whitebelly",
+        "family": "hearts"
+      },
+      {
+        "label": "friend of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "hearts"
+      },
+      {
+        "label": "friend of",
+        "id": "doye",
+        "title": "Doye Spottedlegs",
+        "family": "hearts"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -1116,6 +1456,38 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "son of",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs",
+        "family": "kin"
+      },
+      {
+        "label": "friend of",
+        "id": "leba",
+        "title": "Leba Whitebelly",
+        "family": "hearts"
+      },
+      {
+        "label": "friend of",
+        "id": "chartruel",
+        "title": "Chartru’el Duskyfur",
+        "family": "hearts"
+      },
+      {
+        "label": "friend of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "hearts"
+      },
+      {
+        "label": "quietly fond of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "hearts"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -1171,6 +1543,10 @@
       "id": "cats-mokto",
       "sealed": [
         {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
           "heading": "The Furbidden Voyd · the second bead",
           "earned": "The Furbidden Voyd, bead 2"
         },
@@ -1192,6 +1568,26 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "father of",
+        "id": "doye",
+        "title": "Doye Spottedlegs",
+        "family": "kin"
+      },
+      {
+        "label": "rival of",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "hearts"
+      },
+      {
+        "label": "sits second on",
+        "id": "council",
+        "title": "The Guild Council",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -1271,6 +1667,10 @@
           "earned": "The Furbidden Voyd, bead 1"
         },
         {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
           "heading": "The Furbidden Voyd · the third bead",
           "earned": "The Furbidden Voyd, bead 3"
         },
@@ -1288,6 +1688,26 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "the Queen worshipped by",
+        "id": "phalyn",
+        "title": "P’halyn Tol",
+        "family": "hearts"
+      },
+      {
+        "label": "has for secret police",
+        "id": "alaric",
+        "title": "Alaric R’ast",
+        "family": "standing"
+      },
+      {
+        "label": "lives at",
+        "id": "royal-palace",
+        "title": "The Royal Palace",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -1393,6 +1813,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "leads",
+        "id": "kiton",
+        "title": "The Royal Kiton",
+        "family": "standing"
+      },
+      {
+        "label": "secret police to",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -1483,6 +1917,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "housecat to",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "standing"
+      },
+      {
+        "label": "lives at",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -1532,6 +1980,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "housecat to",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "standing"
+      },
+      {
+        "label": "lives at",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2097,6 +2559,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "wrote",
+        "id": "ponderings",
+        "title": "Ponderings of the Purr",
+        "family": "the art"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2207,6 +2677,10 @@
       "id": "cats-council",
       "sealed": [
         {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
           "heading": "The Divergent Path · the second bead",
           "earned": "The Divergent Path, bead 2"
         },
@@ -2216,6 +2690,38 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "chaired by",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "standing"
+      },
+      {
+        "label": "once counted among its own",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol",
+        "family": "standing"
+      },
+      {
+        "label": "has second in its seats",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "firetooth",
+        "title": "L’friari Firetooth",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "blueye",
+        "title": "Trag’os Blueye",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2358,6 +2864,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "teaches",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2422,6 +2936,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "council",
+        "title": "The Guild Council",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2474,6 +2996,14 @@
       "id": "cats-blueye",
       "sealed": []
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "council",
+        "title": "The Guild Council",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2797,6 +3327,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "works at",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2846,6 +3384,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "works at",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2891,6 +3437,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "works at",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -2950,6 +3504,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "edits",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3016,6 +3578,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "leads",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      },
+      {
+        "label": "advised by",
+        "id": "iatris",
+        "title": "Iatris",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3131,6 +3707,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "advises",
+        "id": "ertree",
+        "title": "Mother Ertree",
+        "family": "standing"
+      },
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3207,6 +3797,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3268,6 +3866,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3328,6 +3934,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "leads",
+        "id": "ferals",
+        "title": "The Ferals",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3377,6 +3991,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "father of",
+        "id": "titi",
+        "title": "Titi",
+        "family": "kin"
+      },
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3426,6 +4054,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "daughter of",
+        "id": "lyra",
+        "title": "Lyra",
+        "family": "kin"
+      },
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3475,6 +4117,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3523,6 +4173,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3571,6 +4229,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3638,6 +4304,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3691,6 +4365,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3726,6 +4408,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3765,6 +4455,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "member of",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "standing"
+      },
+      {
+        "label": "once of",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3906,6 +4610,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "wrote",
+        "id": "morands-fables",
+        "title": "M’orand’s Fables",
+        "family": "the art"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -3931,6 +4643,10 @@
         {
           "heading": "The Furbidden Voyd · the third bead",
           "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
         }
       ]
     },
@@ -3999,6 +4715,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "grandfather of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "kin"
+      },
+      {
+        "label": "built",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4151,6 +4881,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "stands at the foot of",
+        "id": "mount-sylvest",
+        "title": "Mount Sylvest",
+        "family": "places"
+      },
+      {
+        "label": "seat of",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4258,6 +5002,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "holds",
+        "id": "amethyst-atrium",
+        "title": "The Amethyst Atrium",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4306,6 +5058,14 @@
       "id": "places-amethyst-atrium",
       "sealed": []
     },
+    "ties": [
+      {
+        "label": "lies within",
+        "id": "acatdemy",
+        "title": "The Acatdemy",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4346,6 +5106,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "lies within",
+        "id": "mount-sylvest",
+        "title": "Mount Sylvest",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4430,6 +5198,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "has at its foot",
+        "id": "aard-voreath-templu",
+        "title": "Aard Voreath Templu",
+        "family": "places"
+      },
+      {
+        "label": "holds",
+        "id": "proving-ground",
+        "title": "The Proving Ground",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4478,6 +5260,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "home of",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4643,6 +5433,62 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "home of",
+        "id": "soryn",
+        "title": "Sory’n of Tol",
+        "family": "places"
+      },
+      {
+        "label": "home of",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "places"
+      },
+      {
+        "label": "home of",
+        "id": "phalyn",
+        "title": "P’halyn Tol",
+        "family": "places"
+      },
+      {
+        "label": "home of",
+        "id": "ysaris",
+        "title": "Y’saris Tol",
+        "family": "places"
+      },
+      {
+        "label": "home of",
+        "id": "myrrha",
+        "title": "Myrrha Tol",
+        "family": "places"
+      },
+      {
+        "label": "home of",
+        "id": "hort",
+        "title": "Hort",
+        "family": "places"
+      },
+      {
+        "label": "home of",
+        "id": "kolso",
+        "title": "Kolso",
+        "family": "places"
+      },
+      {
+        "label": "built by",
+        "id": "odarthu",
+        "title": "Ebon O’darthu Tol",
+        "family": "places"
+      },
+      {
+        "label": "lies within",
+        "id": "ebon-heights",
+        "title": "Ebon Heights",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4715,6 +5561,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "holds",
+        "id": "tol-manor",
+        "title": "Tol Manor",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4812,6 +5666,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "birthplace of",
+        "id": "phalyn",
+        "title": "P’halyn Tol",
+        "family": "places"
+      },
+      {
+        "label": "holds",
+        "id": "hammerstrike-street",
+        "title": "Hammerstrike Street",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4849,6 +5717,20 @@
       "id": "places-commerce-district",
       "sealed": []
     },
+    "ties": [
+      {
+        "label": "holds",
+        "id": "upper-commerce",
+        "title": "Upper Commerce",
+        "family": "places"
+      },
+      {
+        "label": "holds",
+        "id": "lower-commerce",
+        "title": "Lower Commerce",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4917,6 +5799,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "lies within",
+        "id": "commerce-district",
+        "title": "The Commerce District",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -4965,6 +5855,26 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "lies within",
+        "id": "commerce-district",
+        "title": "The Commerce District",
+        "family": "places"
+      },
+      {
+        "label": "holds",
+        "id": "barter-crossing",
+        "title": "Barter Crossing",
+        "family": "places"
+      },
+      {
+        "label": "where you find",
+        "id": "hornblower",
+        "title": "The Faelspiran Hornblower",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -5033,6 +5943,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "holds",
+        "id": "felixia-street",
+        "title": "Felixia Street",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -5085,6 +6003,10 @@
         {
           "heading": "The Divergent Path · the second bead",
           "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
@@ -5167,6 +6089,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "lies within",
+        "id": "lower-commerce",
+        "title": "Lower Commerce",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -5257,6 +6187,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "lies within",
+        "id": "felixiata",
+        "title": "Felixiata",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -5526,6 +6464,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "lies within",
+        "id": "eastclaw",
+        "title": "Eastclaw",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -5739,11 +6685,23 @@
       "id": "places-ebonwood",
       "sealed": [
         {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
           "heading": "The Furbidden Voyd · the third bead",
           "earned": "The Furbidden Voyd, bead 3"
         }
       ]
     },
+    "ties": [
+      {
+        "label": "named for",
+        "id": "ebontrees",
+        "title": "The Ebontrees",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -5796,6 +6754,20 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "holds",
+        "id": "warped-ashai",
+        "title": "The Warped Ashai",
+        "family": "places"
+      },
+      {
+        "label": "where you find",
+        "id": "strays",
+        "title": "The Strays",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -5921,6 +6893,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "lies within",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -5976,6 +6956,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "give their name to",
+        "id": "ebonwood",
+        "title": "Ebonwood",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -6530,6 +7518,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "kept by",
+        "id": "guild",
+        "title": "The Magical Guild of Voreath",
+        "family": "the art"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -6634,6 +7630,10 @@
         {
           "heading": "The Divergent Path · the second bead",
           "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
         }
       ]
     },
@@ -7120,6 +8120,38 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "employs",
+        "id": "cattinson",
+        "title": "Art Cattinson",
+        "family": "standing"
+      },
+      {
+        "label": "employs",
+        "id": "spur",
+        "title": "Maidencoat Spur",
+        "family": "standing"
+      },
+      {
+        "label": "employs",
+        "id": "tuftwallow",
+        "title": "“Arcane” Arthur Tuftwallow",
+        "family": "standing"
+      },
+      {
+        "label": "edited by",
+        "id": "yellowtail",
+        "title": "Ossi’van Yellowtail",
+        "family": "standing"
+      },
+      {
+        "label": "found at",
+        "id": "lower-commerce",
+        "title": "Lower Commerce",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -7265,6 +8297,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "written by",
+        "id": "morand",
+        "title": "M’orand",
+        "family": "the art"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -7436,6 +8476,10 @@
       "id": "things-guild",
       "sealed": [
         {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
           "heading": "The Furbidden Voyd · the second bead",
           "earned": "The Furbidden Voyd, bead 2"
         },
@@ -7453,6 +8497,32 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "led by",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol",
+        "family": "standing"
+      },
+      {
+        "label": "once counted among its own",
+        "id": "feryn",
+        "title": "Fery’n",
+        "family": "standing"
+      },
+      {
+        "label": "seated in",
+        "id": "aard-voreath-templu",
+        "title": "Aard Voreath Templu",
+        "family": "places"
+      },
+      {
+        "label": "keeps",
+        "id": "nekonomicon",
+        "title": "The Nekonomicon",
+        "family": "the art"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -7598,6 +8668,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "led by",
+        "id": "alaric",
+        "title": "Alaric R’ast",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -7671,6 +8749,98 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "led by",
+        "id": "ertree",
+        "title": "Mother Ertree",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "iatris",
+        "title": "Iatris",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "cazzanha",
+        "title": "Cazza’nha",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "yond",
+        "title": "Y’ond",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "lyra",
+        "title": "Lyra",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "titi",
+        "title": "Titi",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "hema",
+        "title": "Hema",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "endo",
+        "title": "Endo the Chef",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "jitra",
+        "title": "Jit’ra",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "tresor",
+        "title": "T’resor",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "vdath",
+        "title": "V’dath",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "nonose",
+        "title": "No-Nose",
+        "family": "standing"
+      },
+      {
+        "label": "counts among its own",
+        "id": "feryn",
+        "title": "Fery’n",
+        "family": "standing"
+      },
+      {
+        "label": "quietly aided by",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol",
+        "family": "standing"
+      },
+      {
+        "label": "found at",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval",
+        "family": "places"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -7740,6 +8910,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "led by",
+        "id": "feareater",
+        "title": "Fear-Eater",
+        "family": "standing"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",
@@ -7958,6 +9136,14 @@
         }
       ]
     },
+    "ties": [
+      {
+        "label": "written by",
+        "id": "velutio",
+        "title": "Velutio",
+        "family": "the art"
+      }
+    ],
     "links": [
       {
         "kind": "ledger",

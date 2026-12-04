@@ -17,6 +17,42 @@
         {
           "kind": "fact",
           "text": "Dinners there are always tense affairs."
+        },
+        {
+          "kind": "tie",
+          "text": "Home of Sory’n of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Home of Esteemed Archmage Orachys of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Home of P’halyn Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Home of Y’saris Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Home of Myrrha Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Home of Hort."
+        },
+        {
+          "kind": "tie",
+          "text": "Home of Kolso."
+        },
+        {
+          "kind": "tie",
+          "text": "Built by Ebon O’darthu Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Lies within Ebon Heights."
         }
       ],
       "tags": {
@@ -24,7 +60,7 @@
         "stream": "Both tellings",
         "earned": "Open to every reader",
         "knownBy": "Sory'n",
-        "pages": "The Faelspire atlas · FV p. 22"
+        "pages": "The Faelspire atlas · Dramatis Fursonae · FV p. 20, 22"
       }
     },
     {

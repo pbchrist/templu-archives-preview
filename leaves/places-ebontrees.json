@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "Great trees bound up with the magical protection of Faelspire, of particular importance to the Guild. How their energies are harnessed is not disclosed to the public."
+        },
+        {
+          "kind": "tie",
+          "text": "Give their name to Ebonwood."
         }
       ],
       "tags": {

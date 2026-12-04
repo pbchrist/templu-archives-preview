@@ -25,13 +25,41 @@
         {
           "kind": "fact",
           "text": "She tells Sory’n that pairing would give her access to important social levers."
+        },
+        {
+          "kind": "tie",
+          "text": "Paired with Esteemed Archmage Orachys of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Mother of Sory’n of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Mother of Y’saris Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Mother of Myrrha Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Worships the Queen of King Catophilus and Queen M’areta Greytail."
+        },
+        {
+          "kind": "tie",
+          "text": "Lives at Tol Manor."
+        },
+        {
+          "kind": "tie",
+          "text": "Born in Eastclaw."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
         "knownBy": "P'halyn, Orachys, Sory'n",
-        "pages": "Dramatis Fursonae · FV p. 22, 24"
+        "pages": "The Faelspire atlas · Dramatis Fursonae · FV p. 22, 24"
       }
     },
     {

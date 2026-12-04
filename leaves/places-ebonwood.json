@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "The woods on the western approaches, crossed by old paths between the Forest Primeval and the Southwest Gate. It is named for the Ebontrees, trunks wider than market stalls, whose canopy lets almost no light reach the ground."
+        },
+        {
+          "kind": "tie",
+          "text": "Named for The Ebontrees."
         }
       ],
       "tags": {
@@ -21,6 +25,10 @@
         "earned": "Open to every reader",
         "pages": "The Faelspire atlas"
       }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
     },
     {
       "id": "fv-3",

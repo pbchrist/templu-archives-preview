@@ -13,6 +13,14 @@
         {
           "kind": "fact",
           "text": "Head of the Royal Kiton, the King’s secret police. Cunning, ambitious, an adept hunter and a deductive mastermind, in golden armor bearing the Greytail crest."
+        },
+        {
+          "kind": "tie",
+          "text": "Leads The Royal Kiton."
+        },
+        {
+          "kind": "tie",
+          "text": "Secret police to King Catophilus and Queen M’areta Greytail."
         }
       ],
       "tags": {

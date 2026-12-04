@@ -13,10 +13,14 @@
         {
           "kind": "fact",
           "text": "The King’s secret police, led by Alaric R’ast."
+        },
+        {
+          "kind": "tie",
+          "text": "Led by Alaric R’ast."
         }
       ],
       "tags": {
-        "stream": "The Furbidden Voyd",
+        "stream": "Both tellings",
         "earned": "Open to every reader",
         "pages": "Dramatis Fursonae"
       }

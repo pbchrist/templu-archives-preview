@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "Beat reporter for The Faelspiran Hornblower, all long limbs and a torn ear. His curiosity is newsroom legend: there is a bell beside the door that rings whenever he catches a scent."
+        },
+        {
+          "kind": "tie",
+          "text": "Works at The Faelspiran Hornblower."
         }
       ],
       "tags": {

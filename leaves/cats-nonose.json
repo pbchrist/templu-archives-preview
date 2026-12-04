@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "A young, city-born tom, impulsive and curious, forever asking the questions the veterans would rather not answer."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {

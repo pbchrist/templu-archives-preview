@@ -13,16 +13,32 @@
         {
           "kind": "fact",
           "text": "Nyandor’s rulers. The King is corpulent and bombastic, given to half-baked decrees and Antidivinian wine. The Queen, regal and strategic, understands politics better than anyone at court, and P’halyn worships her."
+        },
+        {
+          "kind": "tie",
+          "text": "The Queen worshipped by P’halyn Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Lives at The Royal Palace."
+        },
+        {
+          "kind": "tie",
+          "text": "Has for secret police Alaric R’ast."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "pages": "Dramatis Fursonae"
+        "pages": "The Faelspire atlas · Dramatis Fursonae"
       }
     },
     {
       "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
       "sealed": true
     },
     {

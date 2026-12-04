@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "Sory’n’s favourite book since kittenhood, which her father used to read to her aloud."
+        },
+        {
+          "kind": "tie",
+          "text": "Written by M’orand."
         }
       ],
       "tags": {

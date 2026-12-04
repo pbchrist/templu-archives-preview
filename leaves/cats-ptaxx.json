@@ -17,13 +17,37 @@
         {
           "kind": "fact",
           "text": "Professor Axmar calls him a mind of singular brilliance, thrown away on an ignorant fantasy."
+        },
+        {
+          "kind": "tie",
+          "text": "Brother of Esteemed Archmage Orachys of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Uncle of Sory’n of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Uncle of Y’saris Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Uncle of Myrrha Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Once sat on The Guild Council."
+        },
+        {
+          "kind": "tie",
+          "text": "Quietly aids The Strays."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "knownBy": "Professor Axmar, Sory'n",
-        "pages": "Dramatis Fursonae · FV p. 30"
+        "knownBy": "Professor Axmar, Sory'n, P'taxx",
+        "pages": "Dramatis Fursonae · FV p. 30 · DP p. 1"
       }
     },
     {

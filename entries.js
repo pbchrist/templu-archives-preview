@@ -20,6 +20,11 @@ function linksHtml(links) {
     : `<button type="button" data-id="${esc(l.id)}">${esc(l.title)}</button>`).join("");
   return `<div class="codex-links"><p class="kicker">Bound to</p>${buttons}</div>`;
 }
+function tiesHtml(ties) {
+  if (!ties || !ties.length) return "";
+  const rows = ties.map((t) => `<li><span class="tie-label">${esc(t.label)}</span> <button type="button" data-id="${esc(t.id)}">${esc(t.title)}</button></li>`).join("");
+  return `<div class="codex-ties"><p class="kicker">Ties</p><ul>${rows}</ul></div>`;
+}
 function recordHtml(leaf) {
   if (!leaf) return "";
   const rows = leaf.sealed.map((s) => `<li><span>${esc(s.heading)}</span></li>`).join("");
@@ -39,7 +44,7 @@ function show(id) {
   const e = entries.find((x) => x.id === id);
   const art = root.querySelector(".codex-entry");
   art.hidden = false;
-  art.innerHTML = `<p class="kicker">${esc(e.cat)}</p><h3>${esc(e.title)}</h3>${tags(e.tags)}${e.text.length ? e.text.map((t) => `<p>${esc(t)}</p>`).join("") : `<p class="codex-shut">The stacks hold this record under seal.</p>`}${e.sealed ? seal() : ""}${recordHtml(e.leaf)}${linksHtml(e.links)}`;
+  art.innerHTML = `<p class="kicker">${esc(e.cat)}</p><h3>${esc(e.title)}</h3>${tags(e.tags)}${e.text.length ? e.text.map((t) => `<p>${esc(t)}</p>`).join("") : `<p class="codex-shut">The stacks hold this record under seal.</p>`}${e.sealed ? seal() : ""}${tiesHtml(e.ties)}${recordHtml(e.leaf)}${linksHtml(e.links)}`;
   art.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 root.addEventListener("click", (ev) => {

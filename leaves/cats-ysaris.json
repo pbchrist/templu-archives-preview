@@ -25,13 +25,37 @@
         {
           "kind": "fact",
           "text": "Of the King: he’s a fatto catto who needs to run around more. Her mother begs her not to tell him."
+        },
+        {
+          "kind": "tie",
+          "text": "Sister of Sory’n of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Daughter of Esteemed Archmage Orachys of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Daughter of P’halyn Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Twin of Myrrha Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Lives at Tol Manor."
+        },
+        {
+          "kind": "tie",
+          "text": "Niece of P’taxx of Tol."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
         "knownBy": "Sory'n, P'halyn, Myrrha Tol",
-        "pages": "Dramatis Fursonae · FV p. 20, 22"
+        "pages": "The Faelspire atlas · Dramatis Fursonae · FV p. 20, 22"
       }
     },
     {

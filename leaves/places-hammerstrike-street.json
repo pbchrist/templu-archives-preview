@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "An Eastclaw street of tradescats and family businesses, where textile shops and homes share the same buildings."
+        },
+        {
+          "kind": "tie",
+          "text": "Lies within Eastclaw."
         }
       ],
       "tags": {

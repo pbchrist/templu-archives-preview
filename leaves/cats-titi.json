@@ -13,6 +13,14 @@
         {
           "kind": "fact",
           "text": "A kitten born in a wellspring, a puffball of boundless energy, and already the clowder’s master of fire."
+        },
+        {
+          "kind": "tie",
+          "text": "Daughter of Lyra."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {

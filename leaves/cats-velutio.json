@@ -9,7 +9,17 @@
       "id": "open",
       "sealed": false,
       "heading": "Who they are",
-      "blocks": []
+      "blocks": [
+        {
+          "kind": "tie",
+          "text": "Wrote Ponderings of the Purr."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "pages": "FV p. 20"
+      }
     },
     {
       "id": "fv-3",

@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "The Guild of Voreath’s grimoire and living record: the lineage of every spell, pawsition and derivation, added to by Magicians for more than three thousand years."
+        },
+        {
+          "kind": "tie",
+          "text": "Kept by The Magical Guild of Voreath."
         }
       ],
       "tags": {

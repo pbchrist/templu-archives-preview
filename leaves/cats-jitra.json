@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "A silvery former garment salescat, empathetic and kind, who lost her whole family to a Guild-led purge. She cares for the clowder’s kittens."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {

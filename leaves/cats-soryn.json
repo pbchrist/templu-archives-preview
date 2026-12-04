@@ -81,13 +81,61 @@
         {
           "kind": "fact",
           "text": "She rolls into a mud puddle at the foot of the ziggurat, peels off her robe as if it were burning, screams herself hoarse, and realises she is naked on Templu grounds."
+        },
+        {
+          "kind": "tie",
+          "text": "Sister of Y’saris Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Sister of Myrrha Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Lives at Tol Manor."
+        },
+        {
+          "kind": "tie",
+          "text": "Daughter of Esteemed Archmage Orachys of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Daughter of P’halyn Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Niece of P’taxx of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Closest friend of Leba Whitebelly."
+        },
+        {
+          "kind": "tie",
+          "text": "Friend of Chartru’el Duskyfur."
+        },
+        {
+          "kind": "tie",
+          "text": "Friend of Doye Spottedlegs."
+        },
+        {
+          "kind": "tie",
+          "text": "Quietly loved by Doye Spottedlegs."
+        },
+        {
+          "kind": "tie",
+          "text": "Taught by Professor Axmar."
+        },
+        {
+          "kind": "tie",
+          "text": "Granddaughter of Ebon O’darthu Tol."
         }
       ],
       "tags": {
         "stream": "Both tellings",
         "earned": "Open to every reader",
         "knownBy": "every cat of Faelspire, the Initiates on the Proving Ground, the three Witnesses, Sory'n, Leba, Doye, Chartru'el, Orachys, P'halyn, Professor Axmar",
-        "pages": "Dramatis Fursonae · FV p. 1, 6, 12, 14, 16, 18, 24, 26, 30, 32, 36, 38, 40 · DP p. 4"
+        "pages": "The Faelspire atlas · Dramatis Fursonae · FV p. 1, 6, 12, 14, 16, 18, 20, 24, 26, 30, 32, 36, 38, 40 · DP p. 4"
       }
     },
     {

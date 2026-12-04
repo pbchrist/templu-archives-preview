@@ -13,6 +13,14 @@
         {
           "kind": "fact",
           "text": "Spiritual leader of the Strays of the Forest Primeval. Selfless and wise, with mismatched eyes, one viridian and one blue, and a trusting heart that sometimes puts her clowder in danger."
+        },
+        {
+          "kind": "tie",
+          "text": "Leads The Strays."
+        },
+        {
+          "kind": "tie",
+          "text": "Advised by Iatris."
         }
       ],
       "tags": {

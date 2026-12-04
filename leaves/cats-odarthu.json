@@ -13,6 +13,14 @@
         {
           "kind": "fact",
           "text": "Sory’n’s grandfather, the Archmage Ebon Heights is named for. He was the first to see that the title opened doors to power, and Tol Manor is his ambition built in stone."
+        },
+        {
+          "kind": "tie",
+          "text": "Grandfather of Sory’n of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Built Tol Manor."
         }
       ],
       "tags": {

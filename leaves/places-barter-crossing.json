@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "The main north–south artery of Lower Commerce: shops of practical necessities under rented catpartments, washing lines between old tenements. The signpost at Low Street vanished long ago."
+        },
+        {
+          "kind": "tie",
+          "text": "Lies within Lower Commerce."
         }
       ],
       "tags": {

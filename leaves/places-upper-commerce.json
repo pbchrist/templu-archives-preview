@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "The polished northern half of the Commerce District, from High Street down to Tradewinds: glossy boutiques, fine furnishings, scratching posts, luxurious textiles. Across Tradewinds, the velvet ends."
+        },
+        {
+          "kind": "tie",
+          "text": "Lies within The Commerce District."
         }
       ],
       "tags": {

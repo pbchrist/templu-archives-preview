@@ -13,6 +13,14 @@
         {
           "kind": "fact",
           "text": "A hairless Sphynx, Mother Ertree’s longtime advisor and perhaps more. A fierce, cunning strategist whose cool counsel balances Ertree’s flights of faith."
+        },
+        {
+          "kind": "tie",
+          "text": "Advises Mother Ertree."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {

@@ -17,6 +17,10 @@
         {
           "kind": "fact",
           "text": "Its Tavern Mages pretend to levitate yarn to swindle tourists. Doye jokes that if he fails, he will join them."
+        },
+        {
+          "kind": "tie",
+          "text": "Lies within Felixiata."
         }
       ],
       "tags": {

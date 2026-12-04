@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "Leader of the Ferals, the wild warriors of the forest. He loves camaraderie and killing in equal measure, prefers claws to magic, and would die for any of his comrades."
+        },
+        {
+          "kind": "tie",
+          "text": "Leads The Ferals."
         }
       ],
       "tags": {

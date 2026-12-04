@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "A wizened elder of the clowder, coon-like, with a salt-and-pepper ruff. Born and raised in the Forest Primeval. His counsel is measured and his fire is feared."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {

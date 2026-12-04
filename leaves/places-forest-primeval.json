@@ -13,6 +13,14 @@
         {
           "kind": "fact",
           "text": "Ancient woodland beyond the southern and western walls, thick with wildlife and with communities out of the Crown’s easy reach. Among them are the Strays, a clowder whose customs ████████████."
+        },
+        {
+          "kind": "tie",
+          "text": "Holds The Warped Ashai."
+        },
+        {
+          "kind": "tie",
+          "text": "Where you find The Strays."
         }
       ],
       "tags": {

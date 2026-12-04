@@ -13,13 +13,21 @@
         {
           "kind": "fact",
           "text": "An old eastern neighborhood of shopkeepers and tradescats, where textile shops sit under the family catpartment. Hammerstrike Street runs through it."
+        },
+        {
+          "kind": "tie",
+          "text": "Birthplace of P’halyn Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Holds Hammerstrike Street."
         }
       ],
       "tags": {
         "record": "PUBLIC RECORD",
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "pages": "The Faelspire atlas"
+        "pages": "The Faelspire atlas · Dramatis Fursonae"
       }
     },
     {

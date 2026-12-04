@@ -25,6 +25,14 @@
         {
           "kind": "fact",
           "text": "The Golden Stairway is a jagged ribbon of seven thousand steps up its south face. The Initiates climb it single file, a bell struck every ninth step."
+        },
+        {
+          "kind": "tie",
+          "text": "Has at its foot Aard Voreath Templu."
+        },
+        {
+          "kind": "tie",
+          "text": "Holds The Proving Ground."
         }
       ],
       "tags": {

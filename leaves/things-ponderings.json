@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "A weighty book of philosophy by Velutio, shelved in Sory’n’s room beside Paws and Effect and The Intention Lattice."
+        },
+        {
+          "kind": "tie",
+          "text": "Written by Velutio."
         }
       ],
       "tags": {

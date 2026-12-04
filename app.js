@@ -168,6 +168,7 @@ function blocksHtml(blocks) {
   return (blocks || []).map((block) => {
     if (block.kind === "quote") return `<blockquote class="quote">${esc(block.text)}</blockquote>`;
     if (block.kind === "flavor") return flavorParagraph(block.text);
+    if (block.kind === "tie") return `<p class="fact tie">${esc(block.text)}</p>`;
     return `<p class="fact">${esc(block.text)}</p>`;
   }).join("");
 }

@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "Editor-in-Chief of the Hornblower, named for his golden tail. He walks the razor’s edge between printing the truth and offending the Crown."
+        },
+        {
+          "kind": "tie",
+          "text": "Edits The Faelspiran Hornblower."
         }
       ],
       "tags": {

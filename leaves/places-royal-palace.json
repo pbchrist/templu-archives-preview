@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "Home of King Catophilus and Queen M’areta Greytail: marble balconies, monumental columns, and friezes of ancestors proclaiming how long the Greytails have ruled. It hosts the ThreeSun Ball, where nobles, envoys and new Magicians glitter together."
+        },
+        {
+          "kind": "tie",
+          "text": "Home of King Catophilus and Queen M’areta Greytail."
         }
       ],
       "tags": {

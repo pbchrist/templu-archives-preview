@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "A striped tabby, Esteemed High Councilmember, and one of the three Witnesses at the Assessment."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Guild Council."
         }
       ],
       "tags": {

@@ -9,7 +9,38 @@
       "id": "open",
       "sealed": false,
       "heading": "Who they are",
-      "blocks": []
+      "blocks": [
+        {
+          "kind": "tie",
+          "text": "Chaired by Esteemed Archmage Orachys of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Once counted among its own P’taxx of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Has second in its seats M’okto Spottedlegs."
+        },
+        {
+          "kind": "tie",
+          "text": "Counts among its own L’friari Firetooth."
+        },
+        {
+          "kind": "tie",
+          "text": "Counts among its own Trag’os Blueye."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Sory'n",
+        "pages": "Dramatis Fursonae · FV p. 32"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
     },
     {
       "id": "dp-2",

@@ -17,6 +17,14 @@
         {
           "kind": "fact",
           "text": "Ateliers stamp their wares with diamonds and bakeries sell golden Diamond Loaves."
+        },
+        {
+          "kind": "tie",
+          "text": "Holds Upper Commerce."
+        },
+        {
+          "kind": "tie",
+          "text": "Holds Lower Commerce."
         }
       ],
       "tags": {

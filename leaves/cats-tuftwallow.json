@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "Head of Research at the Hornblower. A walking archive whose knowledge always bottoms out in the murky annals of First Era hisstory."
+        },
+        {
+          "kind": "tie",
+          "text": "Works at The Faelspiran Hornblower."
         }
       ],
       "tags": {

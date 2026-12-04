@@ -13,13 +13,25 @@
         {
           "kind": "fact",
           "text": "A busy working quarter where shopkeepers live above their shops, selling washing powder, cooking oil, herbs, tea and every other necessity. The cobbles are worn, the tenements lean, and there is no room for pretension."
+        },
+        {
+          "kind": "tie",
+          "text": "Lies within The Commerce District."
+        },
+        {
+          "kind": "tie",
+          "text": "Holds Barter Crossing."
+        },
+        {
+          "kind": "tie",
+          "text": "Where you find The Faelspiran Hornblower."
         }
       ],
       "tags": {
         "record": "PUBLIC RECORD",
         "stream": "Both tellings",
         "earned": "Open to every reader",
-        "pages": "The Faelspire atlas"
+        "pages": "The Faelspire atlas · Dramatis Fursonae"
       }
     },
     {

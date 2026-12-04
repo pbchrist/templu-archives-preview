@@ -17,14 +17,34 @@
         {
           "kind": "fact",
           "text": "Its High Council has kept magic among the powerful since the Great Severing."
+        },
+        {
+          "kind": "tie",
+          "text": "Led by Esteemed Archmage Orachys of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Once counted among its own Fery’n."
+        },
+        {
+          "kind": "tie",
+          "text": "Seated in Aard Voreath Templu."
+        },
+        {
+          "kind": "tie",
+          "text": "Keeps The Nekonomicon."
         }
       ],
       "tags": {
-        "stream": "The Furbidden Voyd",
+        "stream": "Both tellings",
         "earned": "Open to every reader",
         "knownBy": "every cat of Faelspire, C.A.T.",
-        "pages": "FV p. 1, 10"
+        "pages": "The Faelspire atlas · Dramatis Fursonae · FV p. 1, 10"
       }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
     },
     {
       "id": "fv-2",

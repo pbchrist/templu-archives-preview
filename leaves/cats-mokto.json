@@ -13,13 +13,29 @@
         {
           "kind": "fact",
           "text": "The Guild’s Guardian of Arcane Secrets and Doye’s father. A rigid doctrinaire and Orachys’ fiercest rival, he treats any break with tradition as a threat to the Realm."
+        },
+        {
+          "kind": "tie",
+          "text": "Rival of Esteemed Archmage Orachys of Tol."
+        },
+        {
+          "kind": "tie",
+          "text": "Father of Doye Spottedlegs."
+        },
+        {
+          "kind": "tie",
+          "text": "Sits second on The Guild Council."
         }
       ],
       "tags": {
-        "stream": "The Divergent Path",
+        "stream": "Both tellings",
         "earned": "Open to every reader",
         "pages": "Dramatis Fursonae"
       }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
     },
     {
       "id": "fv-2",

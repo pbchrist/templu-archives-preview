@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "A corpulent, forest-born calico with unequalled mastery of Nyand magic, and a strong preference for relaxation over exertion."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {

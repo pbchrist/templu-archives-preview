@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "An orphaned kitten: gentle, curious and affectionate, and all the more vulnerable for it."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {

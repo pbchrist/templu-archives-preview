@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "The forest’s wild warriors, led by Fear-Eater. Pelts, bone trinkets, and claws before magic."
+        },
+        {
+          "kind": "tie",
+          "text": "Led by Fear-Eater."
         }
       ],
       "tags": {

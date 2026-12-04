@@ -17,6 +17,10 @@
         {
           "kind": "fact",
           "text": "Sable Street is its northern entrance, where the clowder of four part ways before the Assessment."
+        },
+        {
+          "kind": "tie",
+          "text": "Holds Tol Manor."
         }
       ],
       "tags": {

@@ -13,6 +13,10 @@
         {
           "kind": "fact",
           "text": "A wily, paranoid orange tabby, loyal to the hilt and a master of wind magic. His other wind-related talents are equally notorious."
+        },
+        {
+          "kind": "tie",
+          "text": "Member of The Strays."
         }
       ],
       "tags": {
