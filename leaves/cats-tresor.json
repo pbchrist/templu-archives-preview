@@ -1,0 +1,33 @@
+{
+  "id": "cats-tresor",
+  "title": "T’resor",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A corpulent, forest-born calico with unequalled mastery of Nyand magic, and a strong preference for relaxation over exertion."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

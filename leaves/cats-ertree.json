@@ -1,0 +1,41 @@
+{
+  "id": "cats-ertree",
+  "title": "Mother Ertree",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Spiritual leader of the Strays of the Forest Primeval. Selfless and wise, with mismatched eyes, one viridian and one blue, and a trusting heart that sometimes puts her clowder in danger."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

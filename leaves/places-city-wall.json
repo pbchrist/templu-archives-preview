@@ -1,0 +1,26 @@
+{
+  "id": "places-city-wall",
+  "title": "The City Wall",
+  "form": "record",
+  "place": "ROYAL DEFENSES — RESTRICTED",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The fortified perimeter, its masonry working in concert with the city’s magical defenses under the Crown and the Guild. Leaving is discouraged: the forest is deemed dangerous and pike-guards watch every gate. Specifications of the protective enchantments remain ████████████."
+        }
+      ],
+      "tags": {
+        "record": "ROYAL DEFENSES — RESTRICTED",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    }
+  ]
+}

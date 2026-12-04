@@ -341,5 +341,2528 @@
     "place": "A vault beneath the Archives.",
     "enter": "vault",
     "sections": []
+  },
+  {
+    "id": "cats-cat",
+    "title": "C.A.T., Creator of All Tales",
+    "form": "record",
+    "place": "The tale",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The narrator of both tellings. He watches from a liminal cave, pipe in paw, and renders scenes in smoke for the two-legger who is reading. He believes in free will, which is why he so seldom uses his power to change what happens."
+          },
+          {
+            "kind": "fact",
+            "text": "He calls Sory’n’s failure at the Proving Ground one of the constants: a point in the tale that never shifts."
+          },
+          {
+            "kind": "fact",
+            "text": "He tells the reader that the Mewniverse once lived in Leoran’s mind, was undone into the Voyd, and now survives only inside this tale, and inside whoever is reading it."
+          },
+          {
+            "kind": "fact",
+            "text": "In The Divergent Path he admits he has watched this tale many times, and that every path so far has spiraled toward the same end: the Voyd and a Second Great Severing."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "C.A.T.",
+          "pages": "Dramatis Fursonae · FV p. 40 · DP p. 6"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-soryn",
+    "title": "Sory’n of Tol",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Eldest daughter of the House of Tol and an Initiate of the Acatdemy. Keen-minded, restless, and starved for her father’s approval, she has staked everything on passing the Assessment and joining the Guild of Voreath."
+          },
+          {
+            "kind": "fact",
+            "text": "Brown fur with mocha swirls, a white muzzle, and white-tipped forelegs."
+          },
+          {
+            "kind": "fact",
+            "text": "At the Proving Ground her father’s angry face breaks into her construct. She collapses, retches up a hairball before the Witnesses, and fails."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire, the Initiates on the Proving Ground, the three Witnesses",
+          "pages": "Dramatis Fursonae · FV p. 38 · DP p. 4"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-orachys",
+    "title": "Esteemed Archmage Orachys of Tol",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Sory’n’s father: Archmage, head of the Magical Guild, Architect of Magical Defense for the Realm, and Lifetime High Council Chair. Cantankerous and cold, he wants a legacy and chases the mastery of spacetime itself."
+          },
+          {
+            "kind": "fact",
+            "text": "Night after night he logs his attempts in his laboratory. C.A.T. finds him at number 693,991."
+          },
+          {
+            "kind": "fact",
+            "text": "At his daughter’s Assessment the other Witnesses defer to him. He shakes his head once."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "C.A.T., the three Witnesses, the Initiates on the Proving Ground",
+          "pages": "Dramatis Fursonae · FV p. 10, 38"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-phalyn",
+    "title": "P’halyn Tol",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Sory’n’s mother, born in hardscrabble Eastclaw, who traded her way into Ebon Heights through a strategic pairing with Orachys. Pragmatic, staunch and wary of anything arcane, she runs Tol Manor like a campaign."
+          },
+          {
+            "kind": "fact",
+            "text": "At the dinner table she keeps the twins in line and the order of service exact."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "P'halyn",
+          "pages": "Dramatis Fursonae · FV p. 22"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-ysaris",
+    "title": "Y’saris Tol",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "One of Sory’n’s kitten-aged twin sisters, velvety grey and rebellious. Of the two, she is the one who takes after Sory’n."
+          },
+          {
+            "kind": "fact",
+            "text": "She would rather shred the furniture than use her scratching post."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n",
+          "pages": "Dramatis Fursonae · FV p. 20"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-myrrha",
+    "title": "Myrrha Tol",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Y’saris’ twin, and her opposite. Myrrha wants to be perfect in every way, and takes after their mother."
+          },
+          {
+            "kind": "fact",
+            "text": "She swoons over the royal heir while her twin calls him a fatto catto."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae · FV p. 22"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-ptaxx",
+    "title": "P’taxx of Tol",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Orachys’ younger brother, a fluffy grey longhair with a kind face. Once a member of the High Council, he was Declaimed for teaching the heresy of the common spark: that every cat has magic in it. The family does not speak his name."
+          },
+          {
+            "kind": "fact",
+            "text": "Professor Axmar calls him a mind of singular brilliance, thrown away on an ignorant fantasy."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Professor Axmar, Sory'n",
+          "pages": "Dramatis Fursonae · FV p. 30"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-leba",
+    "title": "Leba Whitebelly",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Sory’n’s closest friend: a black-and-white shorthair with lime-green eyes and a white splotch on her face. Authoritative, pragmatic and serious, she is the model Guild aspirant."
+          },
+          {
+            "kind": "fact",
+            "text": "She goes just before Sory’n at the Proving Ground, fights through her weakest element, and lights all four lingams."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, Sory'n",
+          "pages": "Dramatis Fursonae · FV p. 36"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-chartruel",
+    "title": "Chartru’el Duskyfur",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A philosophical silver-gray tom with a white bib, of noble lineage and fond of a pretension. Part of Sory’n’s inner circle, and the cat who drew the map of Faelspire."
+          },
+          {
+            "kind": "fact",
+            "text": "He climbs the Golden Stairway to the Assessment alongside Sory’n, Leba and Doye."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground",
+          "pages": "Dramatis Fursonae · FV p. 30"
+        }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-doye",
+    "title": "Doye Spottedlegs",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A sharp-witted, freethinking tabby tom, quietly fond of Sory’n. His father sits second only to Orachys on the Guild’s council."
+          },
+          {
+            "kind": "fact",
+            "text": "His friends are sure he will follow his father and become Guardian of Arcane Secrets."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Chartru'el",
+          "pages": "Dramatis Fursonae · FV p. 34"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-mokto",
+    "title": "M’okto Spottedlegs",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The Guild’s Guardian of Arcane Secrets and Doye’s father. A rigid doctrinaire and Orachys’ fiercest rival, he treats any break with tradition as a threat to the Realm."
+          }
+        ],
+        "tags": {
+          "stream": "The Divergent Path",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-greytails",
+    "title": "King Catophilus and Queen M’areta Greytail",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Nyandor’s rulers. The King is corpulent and bombastic, given to half-baked decrees and Antidivinian wine. The Queen, regal and strategic, understands politics better than anyone at court, and P’halyn worships her."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-alaric",
+    "title": "Alaric R’ast",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Head of the Royal Kiton, the King’s secret police. Cunning, ambitious, an adept hunter and a deductive mastermind, in golden armor bearing the Greytail crest."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-hort",
+    "title": "Hort",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Longtime housecat and caretaker of Tol Manor, honey-coated and greying. His loyalty more than makes up for fading eyesight and slowing paws."
+          },
+          {
+            "kind": "fact",
+            "text": "He serves the family their salmon in proper order: Orachys, P’halyn, Sory’n, then the twins."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "P'halyn",
+          "pages": "Dramatis Fursonae · FV p. 22"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-kolso",
+    "title": "Kolso",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Longtime housecat of Tol Manor in The Divergent Path: elderly, round, cheerful, with flour forever on his whiskers and an Irlandian brogue."
+          }
+        ],
+        "tags": {
+          "stream": "The Divergent Path",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-ulro",
+    "title": "Ulro the Wheelwright",
+    "form": "record",
+    "place": "City cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A wheelwright from Lower Commerce, father of two kittens. Sory’n meets him adrift in the dark, and he knows her name from the Hornblower."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n",
+          "pages": "FV p. 4"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-axmar",
+    "title": "Professor Axmar",
+    "form": "record",
+    "place": "At the Assessment",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Sory’n’s professor at the Acatdemy, who lectures the Initiates in the Amethyst Atrium and leads them up the Golden Stairway on Assessment day."
+          },
+          {
+            "kind": "fact",
+            "text": "He warns Sory’n that her uncle’s path risks another Severing, and that P’taxx’s declamation was a mercy."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, Sory'n",
+          "pages": "FV p. 12, 30"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-firetooth",
+    "title": "L’friari Firetooth",
+    "form": "record",
+    "place": "At the Assessment",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A striped tabby, Esteemed High Councilmember, and one of the three Witnesses at the Assessment."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground",
+          "pages": "FV p. 32"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-blueye",
+    "title": "Trag’os Blueye",
+    "form": "record",
+    "place": "At the Assessment",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Esteemed High Councilmember, a hairless Sphynx with a permanent scowl, and one of the three Witnesses at the Assessment. Orachys whispers a joke in his ear before Sory’n’s turn."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, Sory'n",
+          "pages": "FV p. 32"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cats-cattinson",
+    "title": "Art Cattinson",
+    "form": "record",
+    "place": "The Hornblower",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Beat reporter for The Faelspiran Hornblower, all long limbs and a torn ear. His curiosity is newsroom legend: there is a bell beside the door that rings whenever he catches a scent."
+          }
+        ],
+        "tags": {
+          "stream": "The Divergent Path",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-spur",
+    "title": "Maidencoat Spur",
+    "form": "record",
+    "place": "The Hornblower",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Typesetter and cub reporter at the Hornblower: lean, bespectacled, tiger-striped, ink to the elbows, and waiting for the story that turns her from a laborer of ink into a voice of the city."
+          }
+        ],
+        "tags": {
+          "stream": "The Divergent Path",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-tuftwallow",
+    "title": "“Arcane” Arthur Tuftwallow",
+    "form": "record",
+    "place": "The Hornblower",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Head of Research at the Hornblower. A walking archive whose knowledge always bottoms out in the murky annals of First Era hisstory."
+          }
+        ],
+        "tags": {
+          "stream": "The Divergent Path",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-yellowtail",
+    "title": "Ossi’van Yellowtail",
+    "form": "record",
+    "place": "The Hornblower",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Editor-in-Chief of the Hornblower, named for his golden tail. He walks the razor’s edge between printing the truth and offending the Crown."
+          }
+        ],
+        "tags": {
+          "stream": "The Divergent Path",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-ertree",
+    "title": "Mother Ertree",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Spiritual leader of the Strays of the Forest Primeval. Selfless and wise, with mismatched eyes, one viridian and one blue, and a trusting heart that sometimes puts her clowder in danger."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-iatris",
+    "title": "Iatris",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A hairless Sphynx, Mother Ertree’s longtime advisor and perhaps more. A fierce, cunning strategist whose cool counsel balances Ertree’s flights of faith."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-cazzanha",
+    "title": "Cazza’nha",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A wizened elder of the clowder, coon-like, with a salt-and-pepper ruff. Born and raised in the Forest Primeval. His counsel is measured and his fire is feared."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-yond",
+    "title": "Y’ond",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A wily, paranoid orange tabby, loyal to the hilt and a master of wind magic. His other wind-related talents are equally notorious."
+          }
+        ],
+        "tags": {
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-feareater",
+    "title": "Fear-Eater",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Leader of the Ferals, the wild warriors of the forest. He loves camaraderie and killing in equal measure, prefers claws to magic, and would die for any of his comrades."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-lyra",
+    "title": "Lyra",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A smoky-coated trickster and wrangler of supplies, quick-witted and quick-pawed, but no fighter. Titi’s father."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-titi",
+    "title": "Titi",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A kitten born in a wellspring, a puffball of boundless energy, and already the clowder’s master of fire."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-hema",
+    "title": "Hema",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "An orphaned kitten: gentle, curious and affectionate, and all the more vulnerable for it."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-endo",
+    "title": "Endo the Chef",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Round-faced and flat-nosed: a former Catservatory dramatist, a master of water magic, and the clowder’s much-maligned cook."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-jitra",
+    "title": "Jit’ra",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A silvery former garment salescat, empathetic and kind, who lost her whole family to a Guild-led purge. She cares for the clowder’s kittens."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-tresor",
+    "title": "T’resor",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A corpulent, forest-born calico with unequalled mastery of Nyand magic, and a strong preference for relaxation over exertion."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-vdath",
+    "title": "V’dath",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A short-haired blue she-cat with a logistician’s mind. She leads the clandestine supply runs back into the city."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-nonose",
+    "title": "No-Nose",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A young, city-born tom, impulsive and curious, forever asking the questions the veterans would rather not answer."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "cats-feryn",
+    "title": "Fery’n",
+    "form": "record",
+    "place": "Forest cats",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "Who they are",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A former Guild member and Decennial Acatdemy merit scholar who fled to the forest after witnessing a Guild-led purge."
+          }
+        ],
+        "tags": {
+          "stream": "The Furbidden Voyd",
+          "earned": "Open to every reader",
+          "pages": "Dramatis Fursonae"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-royal-city-of-faelspire",
+    "title": "The Royal City of Faelspire",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The Eternal Catpital of Nyandor, under three suns. Amethyst spires rise over crowded markets and old neighborhoods, and the Greytails rule from its heart. Here wealth, pedigree and magic decide a cat’s standing, and the city is magnificent for any cat who knows their place."
+          },
+          {
+            "kind": "fact",
+            "text": "At Noontide the three suns align and every cat on Centerline Street trails a diamond-shaped shadow: the Diamond Bloom."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire",
+          "pages": "The Faelspire atlas · FV p. 28"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-aard-voreath-templu",
+    "title": "Aard Voreath Templu",
+    "form": "record",
+    "place": "GUILD RECORD — RESTRICTED",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The great amethyst ziggurat at the foot of Mount Sylvest and the seat of the Guild of Voreath. Licensed Magicians study the four disciplines inside its translucent walls, and entry to its libraries and inner chambers is strictly controlled. Records pertaining to ████████████ remain under Guild seal."
+          },
+          {
+            "kind": "fact",
+            "text": "Sory’n flees past its northeast corner after the Assessment and tears off her muddy robe on Templu grounds."
+          }
+        ],
+        "tags": {
+          "record": "GUILD RECORD — RESTRICTED",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n",
+          "pages": "The Faelspire atlas · FV p. 40"
+        }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-acatdemy",
+    "title": "The Acatdemy",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Faelspire’s foremost school of magic, where promising young cats study elemental theory, sacred pawsitions and the art of Stillness. Admission is a privilege; graduation is a license to practice sanctioned magic."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-amethyst-atrium",
+    "title": "The Amethyst Atrium",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The Acatdemy’s central hall, where violet-tinted windows break the light of three suns into a daily reminder of who belongs to the Guild and who does not."
+          },
+          {
+            "kind": "fact",
+            "text": "A sunlit chamber of polished hardwood, where Professor Axmar quizzes his Initiates on the Vulgate."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground",
+          "pages": "The Faelspire atlas · FV p. 12"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-proving-ground",
+    "title": "The Proving Ground",
+    "form": "record",
+    "place": "ASSESSMENT SITE",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A windswept shelf of stone on Mount Sylvest’s southern slope, where Initiates face the four-part Assessment that decides whether they join the Guild. Proceedings are confidential. Requests for ████████████ will not be entertained."
+          },
+          {
+            "kind": "fact",
+            "text": "Four megalithic amethyst lingams stand there, carved with circles of First Era script, beside a stone table for the Witnesses."
+          },
+          {
+            "kind": "fact",
+            "text": "It smells of ozone and fear: three and a half thousand years of Assessments."
+          },
+          {
+            "kind": "fact",
+            "text": "In The Furbidden Voyd, Sory’n fails here."
+          }
+        ],
+        "tags": {
+          "record": "ASSESSMENT SITE",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground, the three Witnesses",
+          "pages": "The Faelspire atlas · FV p. 32, 38"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-mount-sylvest",
+    "title": "Mount Sylvest",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The mountain north of the city, crowned by the icy K’otan summit. The Proving Ground sits on its southern slope and the Templu at its foot. At sunset Nartai’s light passes through the ziggurat and lays a violet ribbon across the rooftops."
+          },
+          {
+            "kind": "fact",
+            "text": "The Golden Stairway climbs its south face in seven thousand steps, the risers carved with First Era script."
+          },
+          {
+            "kind": "fact",
+            "text": "Dawn breaks over it with the rise of Sauriat, gilding every crag in molten honey."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "the Initiates on the Proving Ground",
+          "pages": "The Faelspire atlas · FV p. 28, 30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-royal-palace",
+    "title": "The Royal Palace",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Home of King Catophilus and Queen M’areta Greytail: marble balconies, monumental columns, and friezes of ancestors proclaiming how long the Greytails have ruled. It hosts the ThreeSun Ball, where nobles, envoys and new Magicians glitter together."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-corpus",
+    "title": "The Corpus",
+    "form": "record",
+    "place": "ROYAL ADMINISTRATION — RESTRICTED",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A great domed complex in central Faelspire with a famous underworld of cisterns, lower chambers and restricted passages. Public access to the underlevels is prohibited by order of ████████████."
+          }
+        ],
+        "tags": {
+          "record": "ROYAL ADMINISTRATION — RESTRICTED",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-gistli-square",
+    "title": "Gistli Square",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The square beneath the royal balconies, where the Crown’s ceremony meets the capital’s bustle: proclamations, processions, and civic occasions."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-tol-manor",
+    "title": "Tol Manor",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The Tol family’s house in Ebon Heights, among the finest estates in the capital, built on generations of influence in the Guild and at court. Esteemed Archmage Orachys of Tol and P’halyn head the household."
+          },
+          {
+            "kind": "fact",
+            "text": "Dinners there are always tense affairs."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n",
+          "pages": "The Faelspire atlas · FV p. 22"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-ebon-heights",
+    "title": "Ebon Heights",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The fashionable hilltop enclave of rich families, senior Guild members and the social elite: grand houses, palanquins, fine tailoring. Its residents command a view of the whole capital, if not an understanding of life below."
+          },
+          {
+            "kind": "fact",
+            "text": "Sable Street is its northern entrance, where the clowder of four part ways before the Assessment."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n, Leba, Doye, Chartru'el",
+          "pages": "The Faelspire atlas · FV p. 20"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-northclaw",
+    "title": "Northclaw",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A crowded residential quarter east of the city’s great institutions, of modest catpartments for working families, students and the ambitious. Respectability matters here, even when Ebon Heights is out of reach."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-eastclaw",
+    "title": "Eastclaw",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "An old eastern neighborhood of shopkeepers and tradescats, where textile shops sit under the family catpartment. Hammerstrike Street runs through it."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-commerce-district",
+    "title": "The Commerce District",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The mercantile heart of Faelspire, where traders, artisans and hawkers do business under three suns. Its finer shops trade on the Diamond Bloom with diamond-shaped pastries and motifs. Anything can be bought here, given enough coin."
+          },
+          {
+            "kind": "fact",
+            "text": "Ateliers stamp their wares with diamonds and bakeries sell golden Diamond Loaves."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire",
+          "pages": "The Faelspire atlas · FV p. 28"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-upper-commerce",
+    "title": "Upper Commerce",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The polished northern half of the Commerce District, from High Street down to Tradewinds: glossy boutiques, fine furnishings, scratching posts, luxurious textiles. Across Tradewinds, the velvet ends."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-lower-commerce",
+    "title": "Lower Commerce",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A busy working quarter where shopkeepers live above their shops, selling washing powder, cooking oil, herbs, tea and every other necessity. The cobbles are worn, the tenements lean, and there is no room for pretension."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-felixiata",
+    "title": "Felixiata",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The notorious southern neighborhood of taverns, crowded markets and dubious entertainments, gleefully careless of polite convention. Upper-class cats speak of it with fascination and horror in equal measure, and its residents have better things to worry about."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-hatchery-row",
+    "title": "Hatchery Row",
+    "form": "record",
+    "place": "ROYAL FISHERIES — CROWN HOLDING",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The fish-hatchery quarter, all pools, channels and breeding tanks feeding the city’s enormous appetite for fish, among them the King’s own royal salmon hatchery."
+          }
+        ],
+        "tags": {
+          "record": "ROYAL FISHERIES — CROWN HOLDING",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-north-of-high-street",
+    "title": "North-of-High-Street",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Less a place than a line drawn in society: shorthand for the privileged north and its respectable households, held most dear by cats who seldom cross it."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-barter-crossing",
+    "title": "Barter Crossing",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The main north–south artery of Lower Commerce: shops of practical necessities under rented catpartments, washing lines between old tenements. The signpost at Low Street vanished long ago."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-low-street",
+    "title": "Low Street",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A busy street at the edge of the poorer south: fishmongers, crowded stalls, old buildings and a mingling of market smells. For many northerners it marks the limit of respectable exploration."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-felixia-street",
+    "title": "Felixia Street",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The main artery of Felixiata: hawkers, taverns, carts, rickshaws and tuk-tuks, and an enthusiastic flexibility about the finer points of regulation."
+          },
+          {
+            "kind": "fact",
+            "text": "Its Tavern Mages pretend to levitate yarn to swindle tourists. Doye jokes that if he fails, he will join them."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Doye, Leba",
+          "pages": "The Faelspire atlas · FV p. 18"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-centerline-street",
+    "title": "Centerline Street",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A great avenue through the heart of the city. During the Diamond Bloom the aligned suns throw geometric shadows across its paving."
+          },
+          {
+            "kind": "fact",
+            "text": "At Noontide cats stroll it trailing diamond-shaped shadows."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "every cat of Faelspire",
+          "pages": "The Faelspire atlas · FV p. 28"
+        }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-high-street",
+    "title": "High Street",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A main thoroughfare of the prosperous north, lined with shops and promenades for the city’s comfortable households."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-commerce-street",
+    "title": "Commerce Street",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A commercial street linking the trading quarters. Its northern end serves established merchants; further south it narrows, gets louder and much less formal."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-tradewinds",
+    "title": "Tradewinds",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The paired Tradewinds avenues that cross the commercial quarters, East and West: a familiar route for merchants, tradescats and residents."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-west-end-avenue",
+    "title": "West End Avenue",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A street along the west side of the Commerce District, near the city’s outer defenses, serving the shops and homes of the western quarter."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-sable-street",
+    "title": "Sable Street",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The northern approach to Ebon Heights and its grand houses, well worn by Guild officials and the privileged."
+          },
+          {
+            "kind": "fact",
+            "text": "The clowder of four huddle at its sign, nuzzling noses, before they part."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "Sory'n, Leba, Doye, Chartru'el",
+          "pages": "The Faelspire atlas · FV p. 20"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-hammerstrike-street",
+    "title": "Hammerstrike Street",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "An Eastclaw street of tradescats and family businesses, where textile shops and homes share the same buildings."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-tail-tip-lane",
+    "title": "Tail Tip Lane",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A fashionable lane known for the Four Corner Tea House, where taking tea is an occasion rather than a necessity."
+          },
+          {
+            "kind": "fact",
+            "text": "The Four Corner Tea House is a favorite haunt of Sory’n’s mother and her set, serving blends tinted like Noontide light."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "knownBy": "P'halyn",
+          "pages": "The Faelspire atlas · FV p. 28"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-southwest-gate",
+    "title": "The Southwest Gate",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A fortified passage through the southwestern defenses, onto the wooded roads to the Forest Primeval. Its pike-guards turn back anyone heading out with no destination. As one warns, the forest has a way of swallowing wanderers."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-city-wall",
+    "title": "The City Wall",
+    "form": "record",
+    "place": "ROYAL DEFENSES — RESTRICTED",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The fortified perimeter, its masonry working in concert with the city’s magical defenses under the Crown and the Guild. Leaving is discouraged: the forest is deemed dangerous and pike-guards watch every gate. Specifications of the protective enchantments remain ████████████."
+          }
+        ],
+        "tags": {
+          "record": "ROYAL DEFENSES — RESTRICTED",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-city-gates",
+    "title": "The City Gates",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The fortified gates between Faelspire and the countryside, where merchants, travelers and patrols pass under the Crown’s law and its guards’ scrutiny."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      }
+    ]
+  },
+  {
+    "id": "places-ebonwood",
+    "title": "Ebonwood",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The woods on the western approaches, crossed by old paths between the Forest Primeval and the Southwest Gate. It is named for the Ebontrees, trunks wider than market stalls, whose canopy lets almost no light reach the ground."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-forest-primeval",
+    "title": "The Forest Primeval",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Ancient woodland beyond the southern and western walls, thick with wildlife and with communities out of the Crown’s easy reach. Among them are the Strays, a clowder whose customs ████████████."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "fv-1",
+        "sealed": true
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-warped-ashai",
+    "title": "The Warped Ashai",
+    "form": "record",
+    "place": "ARCHIVAL RECORD — RESTRICTED",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "A strangely twisted Ashai tree on a rock outcropping deep in the Forest Primeval. Its spiral growth interests scholars of ancient hisstory, and a wellspring of magic is believed to lie beneath it. Historical references to this site have been ████████████."
+          }
+        ],
+        "tags": {
+          "record": "ARCHIVAL RECORD — RESTRICTED",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "dp-1",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-ebontrees",
+    "title": "The Ebontrees",
+    "form": "record",
+    "place": "GUILD DEFENSES — RESTRICTED",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "Great trees bound up with the magical protection of Faelspire, of particular importance to the Guild. How their energies are harnessed is not disclosed to the public."
+          }
+        ],
+        "tags": {
+          "record": "GUILD DEFENSES — RESTRICTED",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      },
+      {
+        "id": "dp-3",
+        "sealed": true
+      }
+    ]
+  },
+  {
+    "id": "places-eastern-forest",
+    "title": "The Eastern Forest",
+    "form": "record",
+    "place": "PUBLIC RECORD",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "The place",
+        "blocks": [
+          {
+            "kind": "fact",
+            "text": "The woods beyond the eastern approaches, part of the country around the capital, with paths east to the farther settlements."
+          }
+        ],
+        "tags": {
+          "record": "PUBLIC RECORD",
+          "stream": "Both tellings",
+          "earned": "Open to every reader",
+          "pages": "The Faelspire atlas"
+        }
+      }
+    ]
   }
 ]

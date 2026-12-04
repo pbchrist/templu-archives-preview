@@ -1,0 +1,33 @@
+{
+  "id": "cats-cazzanha",
+  "title": "Cazza’nha",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A wizened elder of the clowder, coon-like, with a salt-and-pepper ruff. Born and raised in the Forest Primeval. His counsel is measured and his fire is feared."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

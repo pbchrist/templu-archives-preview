@@ -1,0 +1,29 @@
+{
+  "id": "cats-nonose",
+  "title": "No-Nose",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A young, city-born tom, impulsive and curious, forever asking the questions the veterans would rather not answer."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    }
+  ]
+}

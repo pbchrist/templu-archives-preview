@@ -1,0 +1,34 @@
+{
+  "id": "cats-axmar",
+  "title": "Professor Axmar",
+  "form": "record",
+  "place": "At the Assessment",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Sory’n’s professor at the Acatdemy, who lectures the Initiates in the Amethyst Atrium and leads them up the Golden Stairway on Assessment day."
+        },
+        {
+          "kind": "fact",
+          "text": "He warns Sory’n that her uncle’s path risks another Severing, and that P’taxx’s declamation was a mercy."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Sory'n",
+        "pages": "FV p. 12, 30"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "places-corpus",
+  "title": "The Corpus",
+  "form": "record",
+  "place": "ROYAL ADMINISTRATION — RESTRICTED",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A great domed complex in central Faelspire with a famous underworld of cisterns, lower chambers and restricted passages. Public access to the underlevels is prohibited by order of ████████████."
+        }
+      ],
+      "tags": {
+        "record": "ROYAL ADMINISTRATION — RESTRICTED",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

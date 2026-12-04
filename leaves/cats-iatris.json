@@ -1,0 +1,41 @@
+{
+  "id": "cats-iatris",
+  "title": "Iatris",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A hairless Sphynx, Mother Ertree’s longtime advisor and perhaps more. A fierce, cunning strategist whose cool counsel balances Ertree’s flights of faith."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

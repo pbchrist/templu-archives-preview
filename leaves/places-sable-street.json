@@ -1,0 +1,31 @@
+{
+  "id": "places-sable-street",
+  "title": "Sable Street",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The northern approach to Ebon Heights and its grand houses, well worn by Guild officials and the privileged."
+        },
+        {
+          "kind": "fact",
+          "text": "The clowder of four huddle at its sign, nuzzling noses, before they part."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "Sory'n, Leba, Doye, Chartru'el",
+        "pages": "The Faelspire atlas · FV p. 20"
+      }
+    }
+  ]
+}

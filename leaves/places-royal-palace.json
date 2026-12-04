@@ -1,0 +1,34 @@
+{
+  "id": "places-royal-palace",
+  "title": "The Royal Palace",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Home of King Catophilus and Queen M’areta Greytail: marble balconies, monumental columns, and friezes of ancestors proclaiming how long the Greytails have ruled. It hosts the ThreeSun Ball, where nobles, envoys and new Magicians glitter together."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

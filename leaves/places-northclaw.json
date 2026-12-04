@@ -1,0 +1,30 @@
+{
+  "id": "places-northclaw",
+  "title": "Northclaw",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A crowded residential quarter east of the city’s great institutions, of modest catpartments for working families, students and the ambitious. Respectability matters here, even when Ebon Heights is out of reach."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

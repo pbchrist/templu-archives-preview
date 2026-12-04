@@ -1,0 +1,29 @@
+{
+  "id": "cats-jitra",
+  "title": "Jit’ra",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A silvery former garment salescat, empathetic and kind, who lost her whole family to a Guild-led purge. She cares for the clowder’s kittens."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cats-ptaxx",
+  "title": "P’taxx of Tol",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Orachys’ younger brother, a fluffy grey longhair with a kind face. Once a member of the High Council, he was Declaimed for teaching the heresy of the common spark: that every cat has magic in it. The family does not speak his name."
+        },
+        {
+          "kind": "fact",
+          "text": "Professor Axmar calls him a mind of singular brilliance, thrown away on an ignorant fantasy."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "Professor Axmar, Sory'n",
+        "pages": "Dramatis Fursonae · FV p. 30"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    }
+  ]
+}

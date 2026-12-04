@@ -1,0 +1,26 @@
+{
+  "id": "cats-blueye",
+  "title": "Trag’os Blueye",
+  "form": "record",
+  "place": "At the Assessment",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Esteemed High Councilmember, a hairless Sphynx with a permanent scowl, and one of the three Witnesses at the Assessment. Orachys whispers a joke in his ear before Sory’n’s turn."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Sory'n",
+        "pages": "FV p. 32"
+      }
+    }
+  ]
+}

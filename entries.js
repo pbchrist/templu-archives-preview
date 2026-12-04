@@ -1,7 +1,7 @@
 const base = new URL(".", import.meta.url);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const cats = ["Cats", "Places", "Things"];
-let entries = [], cur = "Cats";
+let cats = [];
+let entries = [], cur = "";
 const root = document.getElementById("codex");
 function seal() {
   const ids = ["03","07","11","02","14","09"];
@@ -20,6 +20,11 @@ function linksHtml(links) {
     : `<button type="button" data-id="${esc(l.id)}">${esc(l.title)}</button>`).join("");
   return `<div class="codex-links"><p class="kicker">Bound to</p>${buttons}</div>`;
 }
+function recordHtml(leaf) {
+  if (!leaf) return "";
+  const rows = leaf.sealed.map((s) => `<li><span>${esc(s.heading)}</span></li>`).join("");
+  return `<div class="codex-record"><p class="kicker">The full record</p>${rows ? `<ul>${rows}</ul>` : ""}<button type="button" class="link-leaf" data-leaf-link="${esc(leaf.id)}">Open the record</button></div>`;
+}
 function render() {
   const list = entries.filter((e) => e.cat === cur);
   root.querySelector(".codex-tabs").innerHTML = cats.map((c) => `<button type="button" data-cat="${c}" aria-pressed="${c === cur}">${c}</button>`).join("");
@@ -34,7 +39,7 @@ function show(id) {
   const e = entries.find((x) => x.id === id);
   const art = root.querySelector(".codex-entry");
   art.hidden = false;
-  art.innerHTML = `<p class="kicker">${esc(e.cat)}</p><h3>${esc(e.title)}</h3>${tags(e.tags)}${e.text.map((t) => `<p>${esc(t)}</p>`).join("")}${e.sealed ? seal() : ""}${linksHtml(e.links)}`;
+  art.innerHTML = `<p class="kicker">${esc(e.cat)}</p><h3>${esc(e.title)}</h3>${tags(e.tags)}${e.text.map((t) => `<p>${esc(t)}</p>`).join("")}${e.sealed ? seal() : ""}${recordHtml(e.leaf)}${linksHtml(e.links)}`;
   art.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 root.addEventListener("click", (ev) => {
@@ -55,4 +60,9 @@ document.addEventListener("codex:show", (ev) => {
   render();
   show(e.id);
 });
-fetch(new URL(`entries.json${new URL(import.meta.url).search}`, base)).then((r) => r.json()).then((d) => { entries = d; render(); });
+fetch(new URL(`entries.json${new URL(import.meta.url).search}`, base)).then((r) => r.json()).then((d) => {
+  entries = d;
+  cats = [...new Set(d.map((e) => e.cat))];
+  cur = cats[0] || "";
+  render();
+});

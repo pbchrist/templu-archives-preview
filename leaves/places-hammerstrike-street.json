@@ -1,0 +1,30 @@
+{
+  "id": "places-hammerstrike-street",
+  "title": "Hammerstrike Street",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "An Eastclaw street of tradescats and family businesses, where textile shops and homes share the same buildings."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    }
+  ]
+}

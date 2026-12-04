@@ -1,0 +1,30 @@
+{
+  "id": "places-warped-ashai",
+  "title": "The Warped Ashai",
+  "form": "record",
+  "place": "ARCHIVAL RECORD — RESTRICTED",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A strangely twisted Ashai tree on a rock outcropping deep in the Forest Primeval. Its spiral growth interests scholars of ancient hisstory, and a wellspring of magic is believed to lie beneath it. Historical references to this site have been ████████████."
+        }
+      ],
+      "tags": {
+        "record": "ARCHIVAL RECORD — RESTRICTED",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

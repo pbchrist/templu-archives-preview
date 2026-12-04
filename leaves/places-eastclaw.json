@@ -1,0 +1,34 @@
+{
+  "id": "places-eastclaw",
+  "title": "Eastclaw",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "An old eastern neighborhood of shopkeepers and tradescats, where textile shops sit under the family catpartment. Hammerstrike Street runs through it."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "places-aard-voreath-templu",
+  "title": "Aard Voreath Templu",
+  "form": "record",
+  "place": "GUILD RECORD — RESTRICTED",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The great amethyst ziggurat at the foot of Mount Sylvest and the seat of the Guild of Voreath. Licensed Magicians study the four disciplines inside its translucent walls, and entry to its libraries and inner chambers is strictly controlled. Records pertaining to ████████████ remain under Guild seal."
+        },
+        {
+          "kind": "fact",
+          "text": "Sory’n flees past its northeast corner after the Assessment and tears off her muddy robe on Templu grounds."
+        }
+      ],
+      "tags": {
+        "record": "GUILD RECORD — RESTRICTED",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "Sory'n",
+        "pages": "The Faelspire atlas · FV p. 40"
+      }
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

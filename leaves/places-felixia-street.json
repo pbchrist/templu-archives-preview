@@ -1,0 +1,31 @@
+{
+  "id": "places-felixia-street",
+  "title": "Felixia Street",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The main artery of Felixiata: hawkers, taverns, carts, rickshaws and tuk-tuks, and an enthusiastic flexibility about the finer points of regulation."
+        },
+        {
+          "kind": "fact",
+          "text": "Its Tavern Mages pretend to levitate yarn to swindle tourists. Doye jokes that if he fails, he will join them."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "Doye, Leba",
+        "pages": "The Faelspire atlas · FV p. 18"
+      }
+    }
+  ]
+}

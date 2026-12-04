@@ -1,0 +1,41 @@
+{
+  "id": "cats-mokto",
+  "title": "M’okto Spottedlegs",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The Guild’s Guardian of Arcane Secrets and Doye’s father. A rigid doctrinaire and Orachys’ fiercest rival, he treats any break with tradition as a threat to the Realm."
+        }
+      ],
+      "tags": {
+        "stream": "The Divergent Path",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

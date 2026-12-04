@@ -1,0 +1,29 @@
+{
+  "id": "cats-tuftwallow",
+  "title": "“Arcane” Arthur Tuftwallow",
+  "form": "record",
+  "place": "The Hornblower",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Head of Research at the Hornblower. A walking archive whose knowledge always bottoms out in the murky annals of First Era hisstory."
+        }
+      ],
+      "tags": {
+        "stream": "The Divergent Path",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    }
+  ]
+}

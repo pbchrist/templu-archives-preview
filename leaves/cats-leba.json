@@ -1,0 +1,38 @@
+{
+  "id": "cats-leba",
+  "title": "Leba Whitebelly",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Sory’n’s closest friend: a black-and-white shorthair with lime-green eyes and a white splotch on her face. Authoritative, pragmatic and serious, she is the model Guild aspirant."
+        },
+        {
+          "kind": "fact",
+          "text": "She goes just before Sory’n at the Proving Ground, fights through her weakest element, and lights all four lingams."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, Sory'n",
+        "pages": "Dramatis Fursonae · FV p. 36"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cats-cat",
+  "title": "C.A.T., Creator of All Tales",
+  "form": "record",
+  "place": "The tale",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The narrator of both tellings. He watches from a liminal cave, pipe in paw, and renders scenes in smoke for the two-legger who is reading. He believes in free will, which is why he so seldom uses his power to change what happens."
+        },
+        {
+          "kind": "fact",
+          "text": "He calls Sory’n’s failure at the Proving Ground one of the constants: a point in the tale that never shifts."
+        },
+        {
+          "kind": "fact",
+          "text": "He tells the reader that the Mewniverse once lived in Leoran’s mind, was undone into the Voyd, and now survives only inside this tale, and inside whoever is reading it."
+        },
+        {
+          "kind": "fact",
+          "text": "In The Divergent Path he admits he has watched this tale many times, and that every path so far has spiraled toward the same end: the Voyd and a Second Great Severing."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "C.A.T.",
+        "pages": "Dramatis Fursonae · FV p. 40 · DP p. 6"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

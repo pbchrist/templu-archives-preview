@@ -1,0 +1,42 @@
+{
+  "id": "cats-phalyn",
+  "title": "P’halyn Tol",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Sory’n’s mother, born in hardscrabble Eastclaw, who traded her way into Ebon Heights through a strategic pairing with Orachys. Pragmatic, staunch and wary of anything arcane, she runs Tol Manor like a campaign."
+        },
+        {
+          "kind": "fact",
+          "text": "At the dinner table she keeps the twins in line and the order of service exact."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "P'halyn",
+        "pages": "Dramatis Fursonae · FV p. 22"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cats-endo",
+  "title": "Endo the Chef",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Round-faced and flat-nosed: a former Catservatory dramatist, a master of water magic, and the clowder’s much-maligned cook."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cats-cattinson",
+  "title": "Art Cattinson",
+  "form": "record",
+  "place": "The Hornblower",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Beat reporter for The Faelspiran Hornblower, all long limbs and a torn ear. His curiosity is newsroom legend: there is a bell beside the door that rings whenever he catches a scent."
+        }
+      ],
+      "tags": {
+        "stream": "The Divergent Path",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

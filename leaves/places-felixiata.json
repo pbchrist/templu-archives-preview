@@ -1,0 +1,34 @@
+{
+  "id": "places-felixiata",
+  "title": "Felixiata",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The notorious southern neighborhood of taverns, crowded markets and dubious entertainments, gleefully careless of polite convention. Upper-class cats speak of it with fascination and horror in equal measure, and its residents have better things to worry about."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

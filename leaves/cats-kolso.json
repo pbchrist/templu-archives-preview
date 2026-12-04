@@ -1,0 +1,33 @@
+{
+  "id": "cats-kolso",
+  "title": "Kolso",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Longtime housecat of Tol Manor in The Divergent Path: elderly, round, cheerful, with flour forever on his whiskers and an Irlandian brogue."
+        }
+      ],
+      "tags": {
+        "stream": "The Divergent Path",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

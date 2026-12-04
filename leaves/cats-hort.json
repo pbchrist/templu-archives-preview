@@ -1,0 +1,38 @@
+{
+  "id": "cats-hort",
+  "title": "Hort",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Longtime housecat and caretaker of Tol Manor, honey-coated and greying. His loyalty more than makes up for fading eyesight and slowing paws."
+        },
+        {
+          "kind": "fact",
+          "text": "He serves the family their salmon in proper order: Orachys, P’halyn, Sory’n, then the twins."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "P'halyn",
+        "pages": "Dramatis Fursonae · FV p. 22"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

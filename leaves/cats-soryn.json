@@ -1,0 +1,58 @@
+{
+  "id": "cats-soryn",
+  "title": "Sory’n of Tol",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Eldest daughter of the House of Tol and an Initiate of the Acatdemy. Keen-minded, restless, and starved for her father’s approval, she has staked everything on passing the Assessment and joining the Guild of Voreath."
+        },
+        {
+          "kind": "fact",
+          "text": "Brown fur with mocha swirls, a white muzzle, and white-tipped forelegs."
+        },
+        {
+          "kind": "fact",
+          "text": "At the Proving Ground her father’s angry face breaks into her construct. She collapses, retches up a hairball before the Witnesses, and fails."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "every cat of Faelspire, the Initiates on the Proving Ground, the three Witnesses",
+        "pages": "Dramatis Fursonae · FV p. 38 · DP p. 4"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

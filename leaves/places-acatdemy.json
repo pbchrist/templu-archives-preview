@@ -1,0 +1,26 @@
+{
+  "id": "places-acatdemy",
+  "title": "The Acatdemy",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Faelspire’s foremost school of magic, where promising young cats study elemental theory, sacred pawsitions and the art of Stillness. Admission is a privilege; graduation is a license to practice sanctioned magic."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    }
+  ]
+}

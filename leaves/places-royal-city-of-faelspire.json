@@ -1,0 +1,35 @@
+{
+  "id": "places-royal-city-of-faelspire",
+  "title": "The Royal City of Faelspire",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The Eternal Catpital of Nyandor, under three suns. Amethyst spires rise over crowded markets and old neighborhoods, and the Greytails rule from its heart. Here wealth, pedigree and magic decide a cat’s standing, and the city is magnificent for any cat who knows their place."
+        },
+        {
+          "kind": "fact",
+          "text": "At Noontide the three suns align and every cat on Centerline Street trails a diamond-shaped shadow: the Diamond Bloom."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "every cat of Faelspire",
+        "pages": "The Faelspire atlas · FV p. 28"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

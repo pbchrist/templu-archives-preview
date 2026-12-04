@@ -1,0 +1,34 @@
+{
+  "id": "cats-firetooth",
+  "title": "L’friari Firetooth",
+  "form": "record",
+  "place": "At the Assessment",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A striped tabby, Esteemed High Councilmember, and one of the three Witnesses at the Assessment."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground",
+        "pages": "FV p. 32"
+      }
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

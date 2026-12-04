@@ -1,0 +1,38 @@
+{
+  "id": "cats-ysaris",
+  "title": "Y’saris Tol",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "One of Sory’n’s kitten-aged twin sisters, velvety grey and rebellious. Of the two, she is the one who takes after Sory’n."
+        },
+        {
+          "kind": "fact",
+          "text": "She would rather shred the furniture than use her scratching post."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "Sory'n",
+        "pages": "Dramatis Fursonae · FV p. 20"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

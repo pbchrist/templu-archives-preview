@@ -1,0 +1,35 @@
+{
+  "id": "places-mount-sylvest",
+  "title": "Mount Sylvest",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The mountain north of the city, crowned by the icy K’otan summit. The Proving Ground sits on its southern slope and the Templu at its foot. At sunset Nartai’s light passes through the ziggurat and lays a violet ribbon across the rooftops."
+        },
+        {
+          "kind": "fact",
+          "text": "The Golden Stairway climbs its south face in seven thousand steps, the risers carved with First Era script."
+        },
+        {
+          "kind": "fact",
+          "text": "Dawn breaks over it with the rise of Sauriat, gilding every crag in molten honey."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground",
+        "pages": "The Faelspire atlas · FV p. 28, 30"
+      }
+    }
+  ]
+}

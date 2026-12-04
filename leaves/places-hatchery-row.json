@@ -1,0 +1,26 @@
+{
+  "id": "places-hatchery-row",
+  "title": "Hatchery Row",
+  "form": "record",
+  "place": "ROYAL FISHERIES — CROWN HOLDING",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The fish-hatchery quarter, all pools, channels and breeding tanks feeding the city’s enormous appetite for fish, among them the King’s own royal salmon hatchery."
+        }
+      ],
+      "tags": {
+        "record": "ROYAL FISHERIES — CROWN HOLDING",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    }
+  ]
+}

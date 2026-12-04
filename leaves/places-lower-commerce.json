@@ -1,0 +1,34 @@
+{
+  "id": "places-lower-commerce",
+  "title": "Lower Commerce",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A busy working quarter where shopkeepers live above their shops, selling washing powder, cooking oil, herbs, tea and every other necessity. The cobbles are worn, the tenements lean, and there is no room for pretension."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

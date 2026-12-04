@@ -1,0 +1,30 @@
+{
+  "id": "places-upper-commerce",
+  "title": "Upper Commerce",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The polished northern half of the Commerce District, from High Street down to Tradewinds: glossy boutiques, fine furnishings, scratching posts, luxurious textiles. Across Tradewinds, the velvet ends."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    }
+  ]
+}

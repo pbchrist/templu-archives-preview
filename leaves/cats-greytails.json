@@ -1,0 +1,37 @@
+{
+  "id": "cats-greytails",
+  "title": "King Catophilus and Queen M’areta Greytail",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Nyandor’s rulers. The King is corpulent and bombastic, given to half-baked decrees and Antidivinian wine. The Queen, regal and strategic, understands politics better than anyone at court, and P’halyn worships her."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    }
+  ]
+}

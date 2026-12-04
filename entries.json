@@ -4,16 +4,31 @@
     "id": "cat",
     "title": "C.A.T., Creator of All Tales",
     "text": [
-      "Our transdimensional Narrator, capable of weaving tales and shaping their outcomes. His belief in free will often precludes the latter impulse.",
-      "one of the constants. A point in our tale that never shifts."
+      "The narrator of both tellings. He watches from a liminal cave, pipe in paw, and renders scenes in smoke for the two-legger who is reading. He believes in free will, which is why he so seldom uses his power to change what happens.",
+      "He calls Sory’n’s failure at the Proving Ground one of the constants: a point in the tale that never shifts.",
+      "He tells the reader that the Mewniverse once lived in Leoran’s mind, was undone into the Voyd, and now survives only inside this tale, and inside whoever is reading it.",
+      "In The Divergent Path he admits he has watched this tale many times, and that every path so far has spiraled toward the same end: the Voyd and a Second Great Severing."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "knownBy": "C.A.T.",
-      "pages": "Dramatis Fursonae · FV p. 40"
+      "pages": "Dramatis Fursonae · FV p. 40 · DP p. 6"
     },
     "group": "The tale",
+    "leaf": {
+      "id": "cats-cat",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "leaf",
@@ -30,18 +45,48 @@
   {
     "cat": "Cats",
     "id": "soryn",
-    "title": "Sory'n of Tol",
+    "title": "Sory’n of Tol",
     "text": [
-      "A young feline of keen mind and restless spirit. Her need to prove herself is the spark that most often sets her troubles alight.",
-      "Brown fur with mocha swirls and a white muzzle."
+      "Eldest daughter of the House of Tol and an Initiate of the Acatdemy. Keen-minded, restless, and starved for her father’s approval, she has staked everything on passing the Assessment and joining the Guild of Voreath.",
+      "Brown fur with mocha swirls, a white muzzle, and white-tipped forelegs.",
+      "At the Proving Ground her father’s angry face breaks into her construct. She collapses, retches up a hairball before the Witnesses, and fails."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "Dramatis Fursonae · DP p. 4"
+      "knownBy": "every cat of Faelspire, the Initiates on the Proving Ground, the three Witnesses",
+      "pages": "Dramatis Fursonae · FV p. 38 · DP p. 4"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-soryn",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -76,7 +121,7 @@
       {
         "kind": "ledger",
         "id": "chartruel",
-        "title": "Chartru'el Duskyfur"
+        "title": "Chartru’el Duskyfur"
       },
       {
         "kind": "ledger",
@@ -85,18 +130,28 @@
       },
       {
         "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
+      },
+      {
+        "kind": "ledger",
         "id": "tol-manor",
         "title": "Tol Manor"
       },
       {
         "kind": "ledger",
-        "id": "ebon-heights",
-        "title": "Ebon Heights"
+        "id": "proving-ground",
+        "title": "The Proving Ground"
       },
       {
         "kind": "ledger",
-        "id": "proving-ground",
-        "title": "The Proving Ground"
+        "id": "kolso",
+        "title": "Kolso"
+      },
+      {
+        "kind": "ledger",
+        "id": "ulro",
+        "title": "Ulro the Wheelwright"
       },
       {
         "kind": "ledger",
@@ -125,34 +180,52 @@
     "id": "orachys",
     "title": "Esteemed Archmage Orachys of Tol",
     "text": [
-      "Sory’n’s cantankerous father and head of the Magical Guild. Driven by the desire to cement his legacy, he chases the mastery of spacetime with an obsession that outshadows his obsidian coat."
+      "Sory’n’s father: Archmage, head of the Magical Guild, Architect of Magical Defense for the Realm, and Lifetime High Council Chair. Cantankerous and cold, he wants a legacy and chases the mastery of spacetime itself.",
+      "Night after night he logs his attempts in his laboratory. C.A.T. finds him at number 693,991.",
+      "At his daughter’s Assessment the other Witnesses defer to him. He shakes his head once."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "knownBy": "C.A.T., the three Witnesses, the Initiates on the Proving Ground",
+      "pages": "Dramatis Fursonae · FV p. 10, 38"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-orachys",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
         "id": "phalyn",
         "title": "P’halyn Tol"
-      },
-      {
-        "kind": "ledger",
-        "id": "ysaris",
-        "title": "Y’saris Tol"
-      },
-      {
-        "kind": "ledger",
-        "id": "myrrha",
-        "title": "Myrrha Tol"
       },
       {
         "kind": "ledger",
@@ -166,6 +239,16 @@
       },
       {
         "kind": "ledger",
+        "id": "greytails",
+        "title": "King Catophilus and Queen M’areta Greytail"
+      },
+      {
+        "kind": "ledger",
+        "id": "alaric",
+        "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
         "id": "aard-voreath-templu",
         "title": "Aard Voreath Templu"
       },
@@ -176,13 +259,18 @@
       },
       {
         "kind": "ledger",
-        "id": "hort",
-        "title": "Hort"
+        "id": "ysaris",
+        "title": "Y’saris Tol"
       },
       {
         "kind": "ledger",
-        "id": "kolso",
-        "title": "Kolso"
+        "id": "myrrha",
+        "title": "Myrrha Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "hort",
+        "title": "Hort"
       },
       {
         "kind": "ledger",
@@ -198,6 +286,11 @@
         "kind": "leaf",
         "id": "orachys",
         "title": "Orachys of Tol"
+      },
+      {
+        "kind": "leaf",
+        "id": "voyd",
+        "title": "The Voyd"
       }
     ]
   },
@@ -206,19 +299,38 @@
     "id": "phalyn",
     "title": "P’halyn Tol",
     "text": [
-      "Sory’n’s mother and a master strategist. She parlayed her hardscrabble Eastclaw upbringing into a strategic pair-bonding with Orachys. Pragmatic, staunch, and wary of the arcane."
+      "Sory’n’s mother, born in hardscrabble Eastclaw, who traded her way into Ebon Heights through a strategic pairing with Orachys. Pragmatic, staunch and wary of anything arcane, she runs Tol Manor like a campaign.",
+      "At the dinner table she keeps the twins in line and the order of service exact."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "knownBy": "P'halyn",
+      "pages": "Dramatis Fursonae · FV p. 22"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-phalyn",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
@@ -237,23 +349,23 @@
       },
       {
         "kind": "ledger",
-        "id": "eastclaw",
-        "title": "Eastclaw"
-      },
-      {
-        "kind": "ledger",
         "id": "greytails",
         "title": "King Catophilus and Queen M’areta Greytail"
       },
       {
         "kind": "ledger",
-        "id": "tail-tip-lane",
-        "title": "Tail Tip Lane"
+        "id": "eastclaw",
+        "title": "Eastclaw"
       },
       {
         "kind": "ledger",
         "id": "tol-manor",
         "title": "Tol Manor"
+      },
+      {
+        "kind": "ledger",
+        "id": "tail-tip-lane",
+        "title": "Tail Tip Lane"
       },
       {
         "kind": "ledger",
@@ -272,25 +384,34 @@
     "id": "ysaris",
     "title": "Y’saris Tol",
     "text": [
-      "Sory’n’s kitten-aged, velvety gray-haired sister. Rebellious and contrarian, she takes after Sory’n in this regard.",
-      "Sory’n’s kitten-aged sisters. Identical in their velvety grey coats, they are spirits divided: Y’saris is a rebellious contrarian who takes after Sory’n, while Myrrha aspires to the perfection their mother demands."
+      "One of Sory’n’s kitten-aged twin sisters, velvety grey and rebellious. Of the two, she is the one who takes after Sory’n.",
+      "She would rather shred the furniture than use her scratching post."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "knownBy": "Sory'n",
+      "pages": "Dramatis Fursonae · FV p. 20"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-ysaris",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
-      },
-      {
-        "kind": "ledger",
-        "id": "orachys",
-        "title": "Esteemed Archmage Orachys of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
@@ -304,6 +425,11 @@
       },
       {
         "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
         "id": "tol-manor",
         "title": "Tol Manor"
       }
@@ -314,25 +440,33 @@
     "id": "myrrha",
     "title": "Myrrha Tol",
     "text": [
-      "Y’saris’ twin. Aspires toward perfection in every way. Takes after her mother in this regard.",
-      "Sory’n’s kitten-aged sisters. Identical in their velvety grey coats, they are spirits divided: Y’saris is a rebellious contrarian who takes after Sory’n, while Myrrha aspires to the perfection their mother demands."
+      "Y’saris’ twin, and her opposite. Myrrha wants to be perfect in every way, and takes after their mother.",
+      "She swoons over the royal heir while her twin calls him a fatto catto."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "pages": "Dramatis Fursonae · FV p. 22"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-myrrha",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
-      },
-      {
-        "kind": "ledger",
-        "id": "orachys",
-        "title": "Esteemed Archmage Orachys of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
@@ -346,6 +480,11 @@
       },
       {
         "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
         "id": "tol-manor",
         "title": "Tol Manor"
       }
@@ -356,24 +495,68 @@
     "id": "ptaxx",
     "title": "P’taxx of Tol",
     "text": [
-      "Sory’n’s elusive uncle, expelled from the Guild for propagating the heresy of the common spark."
+      "Orachys’ younger brother, a fluffy grey longhair with a kind face. Once a member of the High Council, he was Declaimed for teaching the heresy of the common spark: that every cat has magic in it. The family does not speak his name.",
+      "Professor Axmar calls him a mind of singular brilliance, thrown away on an ignorant fantasy."
     ],
     "tags": {
-      "stream": "The Furbidden Voyd",
+      "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "knownBy": "Professor Axmar, Sory'n",
+      "pages": "Dramatis Fursonae · FV p. 30"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-ptaxx",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
         "id": "orachys",
         "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
+      },
+      {
+        "kind": "ledger",
+        "id": "lower-commerce",
+        "title": "Lower Commerce"
+      },
+      {
+        "kind": "ledger",
+        "id": "axmar",
+        "title": "Professor Axmar"
+      },
+      {
+        "kind": "ledger",
+        "id": "tuftwallow",
+        "title": "“Arcane” Arthur Tuftwallow"
+      },
+      {
+        "kind": "leaf",
+        "id": "voyd",
+        "title": "The Voyd"
       }
     ]
   },
@@ -382,24 +565,39 @@
     "id": "leba",
     "title": "Leba Whitebelly",
     "text": [
-      "A black-and-white shorthair with lime-green eyes and a splotch of white on her face. Authoritative, pragmatic, and serious. A model Guild aspirant and Sory’n’s closest friend."
+      "Sory’n’s closest friend: a black-and-white shorthair with lime-green eyes and a white splotch on her face. Authoritative, pragmatic and serious, she is the model Guild aspirant.",
+      "She goes just before Sory’n at the Proving Ground, fights through her weakest element, and lights all four lingams."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "knownBy": "the Initiates on the Proving Ground, Sory'n",
+      "pages": "Dramatis Fursonae · FV p. 36"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-leba",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
         "id": "chartruel",
-        "title": "Chartru'el Duskyfur"
+        "title": "Chartru’el Duskyfur"
       },
       {
         "kind": "ledger",
@@ -415,27 +613,43 @@
         "kind": "leaf",
         "id": "the-constant",
         "title": "The failed Assessment"
+      },
+      {
+        "kind": "leaf",
+        "id": "neekonomicon",
+        "title": "The Nekonomicon"
       }
     ]
   },
   {
     "cat": "Cats",
     "id": "chartruel",
-    "title": "Chartru'el Duskyfur",
+    "title": "Chartru’el Duskyfur",
     "text": [
-      "A philosophical silver-gray tom with a white bib. Born of noble lineage and inclined to pretension. A core member of Sory’n’s inner circle."
+      "A philosophical silver-gray tom with a white bib, of noble lineage and fond of a pretension. Part of Sory’n’s inner circle, and the cat who drew the map of Faelspire.",
+      "He climbs the Golden Stairway to the Assessment alongside Sory’n, Leba and Doye."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "knownBy": "the Initiates on the Proving Ground",
+      "pages": "Dramatis Fursonae · FV p. 30"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-chartruel",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
@@ -459,19 +673,34 @@
     "id": "doye",
     "title": "Doye Spottedlegs",
     "text": [
-      "A sharp-witted, freethinking tabby tom, quietly fond of Sory’n."
+      "A sharp-witted, freethinking tabby tom, quietly fond of Sory’n. His father sits second only to Orachys on the Guild’s council.",
+      "His friends are sure he will follow his father and become Guardian of Arcane Secrets."
     ],
     "tags": {
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "knownBy": "Chartru'el",
+      "pages": "Dramatis Fursonae · FV p. 34"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-doye",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
@@ -481,7 +710,7 @@
       {
         "kind": "ledger",
         "id": "chartruel",
-        "title": "Chartru'el Duskyfur"
+        "title": "Chartru’el Duskyfur"
       },
       {
         "kind": "ledger",
@@ -495,7 +724,7 @@
     "id": "mokto",
     "title": "M’okto Spottedlegs",
     "text": [
-      "The Magical Guild’s Guardian of Arcane Secrets and father to Doye. A rigid doctrinaire and Orachys’ fiercest political rival, he enforces the Guild’s edicts with an iron claw, viewing any deviation from tradition as a threat to the realm."
+      "The Guild’s Guardian of Arcane Secrets and Doye’s father. A rigid doctrinaire and Orachys’ fiercest rival, he treats any break with tradition as a threat to the Realm."
     ],
     "tags": {
       "stream": "The Divergent Path",
@@ -503,6 +732,27 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-mokto",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -516,8 +766,23 @@
       },
       {
         "kind": "ledger",
+        "id": "alaric",
+        "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "firetooth",
+        "title": "L’friari Firetooth"
+      },
+      {
+        "kind": "ledger",
         "id": "aard-voreath-templu",
         "title": "Aard Voreath Templu"
+      },
+      {
+        "kind": "leaf",
+        "id": "neekonomicon",
+        "title": "The Nekonomicon"
       }
     ]
   },
@@ -526,9 +791,7 @@
     "id": "greytails",
     "title": "King Catophilus and Queen M’areta Greytail",
     "text": [
-      "Nyandor’s bombastic and corpulent ruler, known for his half-baked decrees and an undying devotion to Antidivinian wine.",
-      "Nyandor’s corpulent ruler, known for bombast, half-baked decrees and an undying devotion to Antidivinian wine.",
-      "Regal and strategic, she wields a keen understanding of political nuance. P’halyn’s role model and the King’s trusted partner."
+      "Nyandor’s rulers. The King is corpulent and bombastic, given to half-baked decrees and Antidivinian wine. The Queen, regal and strategic, understands politics better than anyone at court, and P’halyn worships her."
     ],
     "tags": {
       "stream": "Both tellings",
@@ -536,7 +799,29 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-greytails",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
       {
         "kind": "ledger",
         "id": "phalyn",
@@ -569,7 +854,7 @@
     "id": "alaric",
     "title": "Alaric R’ast",
     "text": [
-      "The cunning and ambitious head of the Royal Kiton (secret police). An adept hunter and deductive mastermind."
+      "Head of the Royal Kiton, the King’s secret police. Cunning, ambitious, an adept hunter and a deductive mastermind, in golden armor bearing the Greytail crest."
     ],
     "tags": {
       "stream": "Both tellings",
@@ -577,11 +862,57 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-alaric",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs"
+      },
       {
         "kind": "ledger",
         "id": "greytails",
         "title": "King Catophilus and Queen M’areta Greytail"
+      },
+      {
+        "kind": "ledger",
+        "id": "iatris",
+        "title": "Iatris"
+      },
+      {
+        "kind": "ledger",
+        "id": "lyra",
+        "title": "Lyra"
+      },
+      {
+        "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
       },
       {
         "kind": "ledger",
@@ -595,14 +926,29 @@
     "id": "hort",
     "title": "Hort",
     "text": [
-      "Longtime caretaker of the Tol family estate. His loyalty more than compensates for fading eyesight and diminished reflexes."
+      "Longtime housecat and caretaker of Tol Manor, honey-coated and greying. His loyalty more than makes up for fading eyesight and slowing paws.",
+      "He serves the family their salmon in proper order: Orachys, P’halyn, Sory’n, then the twins."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
       "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
+      "knownBy": "P'halyn",
+      "pages": "Dramatis Fursonae · FV p. 22"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-hort",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -618,6 +964,11 @@
         "kind": "ledger",
         "id": "phalyn",
         "title": "P’halyn Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "kolso",
+        "title": "Kolso"
       }
     ]
   },
@@ -626,7 +977,7 @@
     "id": "kolso",
     "title": "Kolso",
     "text": [
-      "Longtime housecat of the Tol family estate. An overweight, elderly tom with a cheerful, open face and a perpetual dusting of flour on his whiskers. He speaks with a friendly brogue and is fiercely loyal to the family he serves."
+      "Longtime housecat of Tol Manor in The Divergent Path: elderly, round, cheerful, with flour forever on his whiskers and an Irlandian brogue."
     ],
     "tags": {
       "stream": "The Divergent Path",
@@ -634,7 +985,25 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-kolso",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "hort",
+        "title": "Hort"
+      },
       {
         "kind": "ledger",
         "id": "tol-manor",
@@ -642,8 +1011,8 @@
       },
       {
         "kind": "ledger",
-        "id": "orachys",
-        "title": "Esteemed Archmage Orachys of Tol"
+        "id": "soryn",
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
@@ -657,7 +1026,7 @@
     "id": "ulro",
     "title": "Ulro the Wheelwright",
     "text": [
-      "“I’m Ulro the Wheelwright. Or... I was.”"
+      "A wheelwright from Lower Commerce, father of two kittens. Sory’n meets him adrift in the dark, and he knows her name from the Hornblower."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
@@ -666,11 +1035,29 @@
       "pages": "FV p. 4"
     },
     "group": "City cats",
+    "leaf": {
+      "id": "cats-ulro",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "lower-commerce",
         "title": "Lower Commerce"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "leaf",
@@ -681,10 +1068,148 @@
   },
   {
     "cat": "Cats",
+    "id": "axmar",
+    "title": "Professor Axmar",
+    "text": [
+      "Sory’n’s professor at the Acatdemy, who lectures the Initiates in the Amethyst Atrium and leads them up the Golden Stairway on Assessment day.",
+      "He warns Sory’n that her uncle’s path risks another Severing, and that P’taxx’s declamation was a mercy."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, Sory'n",
+      "pages": "FV p. 12, 30"
+    },
+    "group": "At the Assessment",
+    "leaf": {
+      "id": "cats-axmar",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "proving-ground",
+        "title": "The Proving Ground"
+      },
+      {
+        "kind": "ledger",
+        "id": "amethyst-atrium",
+        "title": "The Amethyst Atrium"
+      },
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "acatdemy",
+        "title": "The Acatdemy"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "firetooth",
+    "title": "L’friari Firetooth",
+    "text": [
+      "A striped tabby, Esteemed High Councilmember, and one of the three Witnesses at the Assessment."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground",
+      "pages": "FV p. 32"
+    },
+    "group": "At the Assessment",
+    "leaf": {
+      "id": "cats-firetooth",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "mokto",
+        "title": "M’okto Spottedlegs"
+      },
+      {
+        "kind": "ledger",
+        "id": "proving-ground",
+        "title": "The Proving Ground"
+      },
+      {
+        "kind": "ledger",
+        "id": "blueye",
+        "title": "Trag’os Blueye"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "blueye",
+    "title": "Trag’os Blueye",
+    "text": [
+      "Esteemed High Councilmember, a hairless Sphynx with a permanent scowl, and one of the three Witnesses at the Assessment. Orachys whispers a joke in his ear before Sory’n’s turn."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "knownBy": "the Initiates on the Proving Ground, Sory'n",
+      "pages": "FV p. 32"
+    },
+    "group": "At the Assessment",
+    "leaf": {
+      "id": "cats-blueye",
+      "sealed": []
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "firetooth",
+        "title": "L’friari Firetooth"
+      },
+      {
+        "kind": "ledger",
+        "id": "proving-ground",
+        "title": "The Proving Ground"
+      },
+      {
+        "kind": "ledger",
+        "id": "orachys",
+        "title": "Esteemed Archmage Orachys of Tol"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
     "id": "cattinson",
     "title": "Art Cattinson",
     "text": [
-      "Beat reporter for The Faelspiran Hornblower. Hungry for stories with teeth, his relentless curiosity is the subject of newsroom legend—memorialized by a “Curiosity Bell” hung in jest beside the newsroom door."
+      "Beat reporter for The Faelspiran Hornblower, all long limbs and a torn ear. His curiosity is newsroom legend: there is a bell beside the door that rings whenever he catches a scent."
     ],
     "tags": {
       "stream": "The Divergent Path",
@@ -692,6 +1217,19 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "The Hornblower",
+    "leaf": {
+      "id": "cats-cattinson",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -720,7 +1258,7 @@
     "id": "spur",
     "title": "Maidencoat Spur",
     "text": [
-      "Typesetter and cub reporter. While she manages the physical presses, she shares Cattinson’s hunger for the big scoop, waiting for the story that will transform her from a laborer of ink into a voice of the city."
+      "Typesetter and cub reporter at the Hornblower: lean, bespectacled, tiger-striped, ink to the elbows, and waiting for the story that turns her from a laborer of ink into a voice of the city."
     ],
     "tags": {
       "stream": "The Divergent Path",
@@ -728,6 +1266,19 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "The Hornblower",
+    "leaf": {
+      "id": "cats-spur",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -743,6 +1294,11 @@
         "kind": "ledger",
         "id": "hornblower",
         "title": "The Faelspiran Hornblower"
+      },
+      {
+        "kind": "ledger",
+        "id": "tuftwallow",
+        "title": "“Arcane” Arthur Tuftwallow"
       }
     ]
   },
@@ -751,7 +1307,7 @@
     "id": "tuftwallow",
     "title": "“Arcane” Arthur Tuftwallow",
     "text": [
-      "Head of Research, the Hornblower. A walking archive with a weakness for the obscure. His encyclopedic range reliably bottoms out in the murky, disputed annals of First Era hisstory."
+      "Head of Research at the Hornblower. A walking archive whose knowledge always bottoms out in the murky annals of First Era hisstory."
     ],
     "tags": {
       "stream": "The Divergent Path",
@@ -759,6 +1315,15 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "The Hornblower",
+    "leaf": {
+      "id": "cats-tuftwallow",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -767,13 +1332,23 @@
       },
       {
         "kind": "ledger",
-        "id": "yellowtail",
-        "title": "Ossi’van Yellowtail"
+        "id": "spur",
+        "title": "Maidencoat Spur"
+      },
+      {
+        "kind": "ledger",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol"
       },
       {
         "kind": "ledger",
         "id": "hornblower",
         "title": "The Faelspiran Hornblower"
+      },
+      {
+        "kind": "ledger",
+        "id": "yellowtail",
+        "title": "Ossi’van Yellowtail"
       }
     ]
   },
@@ -782,7 +1357,7 @@
     "id": "yellowtail",
     "title": "Ossi’van Yellowtail",
     "text": [
-      "Editor-In-Chief of the Hornblower. A pragmatist who walks the razor’s edge, balancing the burden of publishing the truth against the deadly cost of offending the Crown."
+      "Editor-in-Chief of the Hornblower, named for his golden tail. He walks the razor’s edge between printing the truth and offending the Crown."
     ],
     "tags": {
       "stream": "The Divergent Path",
@@ -790,6 +1365,19 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "The Hornblower",
+    "leaf": {
+      "id": "cats-yellowtail",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -818,7 +1406,7 @@
     "id": "ertree",
     "title": "Mother Ertree",
     "text": [
-      "Charismatic spiritual leader of the so-called Strays. Selfless and wise, her trusting nature sometimes endangers her clowder."
+      "Spiritual leader of the Strays of the Forest Primeval. Selfless and wise, with mismatched eyes, one viridian and one blue, and a trusting heart that sometimes puts her clowder in danger."
     ],
     "tags": {
       "stream": "Both tellings",
@@ -826,16 +1414,47 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "Forest cats",
+    "leaf": {
+      "id": "cats-ertree",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "alaric",
+        "title": "Alaric R’ast"
+      },
       {
         "kind": "ledger",
         "id": "iatris",
         "title": "Iatris"
-      },
-      {
-        "kind": "ledger",
-        "id": "forest-primeval",
-        "title": "The Forest Primeval"
       },
       {
         "kind": "ledger",
@@ -854,48 +1473,18 @@
       },
       {
         "kind": "ledger",
-        "id": "titi",
-        "title": "Titi"
-      },
-      {
-        "kind": "ledger",
-        "id": "hema",
-        "title": "Hema"
-      },
-      {
-        "kind": "ledger",
-        "id": "endo",
-        "title": "Endo the Chef"
-      },
-      {
-        "kind": "ledger",
-        "id": "jitra",
-        "title": "Jit’ra"
-      },
-      {
-        "kind": "ledger",
-        "id": "tresor",
-        "title": "T’resor"
-      },
-      {
-        "kind": "ledger",
-        "id": "lyra",
-        "title": "Lyra"
-      },
-      {
-        "kind": "ledger",
-        "id": "vdath",
-        "title": "V’dath"
-      },
-      {
-        "kind": "ledger",
-        "id": "nonose",
-        "title": "No-Nose"
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
       },
       {
         "kind": "ledger",
         "id": "feryn",
         "title": "Fery’n"
+      },
+      {
+        "kind": "leaf",
+        "id": "the-constant",
+        "title": "The failed Assessment"
       }
     ]
   },
@@ -904,7 +1493,7 @@
     "id": "iatris",
     "title": "Iatris",
     "text": [
-      "Hairless female Sphynx. Longtime advisor, and perhaps more, to Ertree. A fierce and cunning strategist whose staid counsel counterbalances Mother Ertree’s flighty inclinations."
+      "A hairless Sphynx, Mother Ertree’s longtime advisor and perhaps more. A fierce, cunning strategist whose cool counsel balances Ertree’s flights of faith."
     ],
     "tags": {
       "stream": "Both tellings",
@@ -912,6 +1501,81 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "Forest cats",
+    "leaf": {
+      "id": "cats-iatris",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "alaric",
+        "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
+      },
+      {
+        "kind": "ledger",
+        "id": "feareater",
+        "title": "Fear-Eater"
+      },
+      {
+        "kind": "ledger",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "vdath",
+        "title": "V’dath"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "cazzanha",
+    "title": "Cazza’nha",
+    "text": [
+      "A wizened elder of the clowder, coon-like, with a salt-and-pepper ruff. Born and raised in the Forest Primeval. His counsel is measured and his fire is feared."
+    ],
+    "tags": {
+      "stream": "Both tellings",
+      "earned": "Open to every reader",
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-cazzanha",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -920,8 +1584,76 @@
       },
       {
         "kind": "ledger",
+        "id": "yond",
+        "title": "Y’ond"
+      },
+      {
+        "kind": "ledger",
         "id": "forest-primeval",
         "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "ebontrees",
+        "title": "The Ebontrees"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "yond",
+    "title": "Y’ond",
+    "text": [
+      "A wily, paranoid orange tabby, loyal to the hilt and a master of wind magic. His other wind-related talents are equally notorious."
+    ],
+    "tags": {
+      "stream": "Both tellings",
+      "earned": "Open to every reader",
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-yond",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "ertree",
+        "title": "Mother Ertree"
+      },
+      {
+        "kind": "ledger",
+        "id": "cazzanha",
+        "title": "Cazza’nha"
+      },
+      {
+        "kind": "ledger",
+        "id": "tresor",
+        "title": "T’resor"
+      },
+      {
+        "kind": "ledger",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "nonose",
+        "title": "No-Nose"
       }
     ]
   },
@@ -930,7 +1662,7 @@
     "id": "feareater",
     "title": "Fear-Eater",
     "text": [
-      "Leader of the Ferals. A stalwart warrior who delights in camaraderie and killing. Prefers claws to magic. Would give his life for any of his comrades without hesitation."
+      "Leader of the Ferals, the wild warriors of the forest. He loves camaraderie and killing in equal measure, prefers claws to magic, and would die for any of his comrades."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
@@ -938,6 +1670,15 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "Forest cats",
+    "leaf": {
+      "id": "cats-feareater",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -946,158 +1687,8 @@
       },
       {
         "kind": "ledger",
-        "id": "forest-primeval",
-        "title": "The Forest Primeval"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "titi",
-    "title": "Titi",
-    "text": [
-      "Kitten-aged, Wellspring-born, forest cat. A puffball of boundless energy and the clowder’s resident master of fire magic."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
-    },
-    "group": "Forest cats",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "lyra",
-        "title": "Lyra"
-      },
-      {
-        "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
-      },
-      {
-        "kind": "ledger",
-        "id": "forest-primeval",
-        "title": "The Forest Primeval"
-      },
-      {
-        "kind": "ledger",
-        "id": "jitra",
-        "title": "Jit’ra"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "hema",
-    "title": "Hema",
-    "text": [
-      "Kitten-aged orphan. Gentle, curious, and affectionate, with an innocent outlook that makes her both endearing and vulnerable."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
-    },
-    "group": "Forest cats",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "jitra",
-        "title": "Jit’ra"
-      },
-      {
-        "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
-      },
-      {
-        "kind": "ledger",
-        "id": "forest-primeval",
-        "title": "The Forest Primeval"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "endo",
-    "title": "Endo the Chef",
-    "text": [
-      "Former Catservatory dramatist. Master of water magic and much maligned for his questionable culinary skill."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
-    },
-    "group": "Forest cats",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
-      },
-      {
-        "kind": "ledger",
-        "id": "forest-primeval",
-        "title": "The Forest Primeval"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "jitra",
-    "title": "Jit’ra",
-    "text": [
-      "A former garment salescat. Empathetic and kind. Lost her entire family to a Guild-led purge. Caretaker to clowder kittens."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
-    },
-    "group": "Forest cats",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "hema",
-        "title": "Hema"
-      },
-      {
-        "kind": "ledger",
-        "id": "titi",
-        "title": "Titi"
-      },
-      {
-        "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
-      },
-      {
-        "kind": "ledger",
-        "id": "forest-primeval",
-        "title": "The Forest Primeval"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "tresor",
-    "title": "T’resor",
-    "text": [
-      "Corpulent, forest-born calico tom with unparalleled mastery of Nyand magic. Prefers relaxation to exertion."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
-    },
-    "group": "Forest cats",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
+        "id": "iatris",
+        "title": "Iatris"
       },
       {
         "kind": "ledger",
@@ -1111,7 +1702,7 @@
     "id": "lyra",
     "title": "Lyra",
     "text": [
-      "Smoky-coated trickster and resource wrangler with a quick wit. Master of sleight-of-paw though lacking in subtlety and combat skill. Titi’s father."
+      "A smoky-coated trickster and wrangler of supplies, quick-witted and quick-pawed, but no fighter. Titi’s father."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
@@ -1119,6 +1710,187 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "Forest cats",
+    "leaf": {
+      "id": "cats-lyra",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "alaric",
+        "title": "Alaric R’ast"
+      },
+      {
+        "kind": "ledger",
+        "id": "titi",
+        "title": "Titi"
+      },
+      {
+        "kind": "ledger",
+        "id": "endo",
+        "title": "Endo the Chef"
+      },
+      {
+        "kind": "ledger",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "titi",
+    "title": "Titi",
+    "text": [
+      "A kitten born in a wellspring, a puffball of boundless energy, and already the clowder’s master of fire."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-titi",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "lyra",
+        "title": "Lyra"
+      },
+      {
+        "kind": "ledger",
+        "id": "jitra",
+        "title": "Jit’ra"
+      },
+      {
+        "kind": "ledger",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "hema",
+    "title": "Hema",
+    "text": [
+      "An orphaned kitten: gentle, curious and affectionate, and all the more vulnerable for it."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-hema",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "jitra",
+        "title": "Jit’ra"
+      },
+      {
+        "kind": "ledger",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "endo",
+    "title": "Endo the Chef",
+    "text": [
+      "Round-faced and flat-nosed: a former Catservatory dramatist, a master of water magic, and the clowder’s much-maligned cook."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-endo",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "lyra",
+        "title": "Lyra"
+      },
+      {
+        "kind": "ledger",
+        "id": "tresor",
+        "title": "T’resor"
+      },
+      {
+        "kind": "ledger",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
+      }
+    ]
+  },
+  {
+    "cat": "Cats",
+    "id": "jitra",
+    "title": "Jit’ra",
+    "text": [
+      "A silvery former garment salescat, empathetic and kind, who lost her whole family to a Guild-led purge. She cares for the clowder’s kittens."
+    ],
+    "tags": {
+      "stream": "The Furbidden Voyd",
+      "earned": "Open to every reader",
+      "pages": "Dramatis Fursonae"
+    },
+    "group": "Forest cats",
+    "leaf": {
+      "id": "cats-jitra",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -1127,60 +1899,62 @@
       },
       {
         "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
+        "id": "hema",
+        "title": "Hema"
+      },
+      {
+        "kind": "ledger",
+        "id": "eastclaw",
+        "title": "Eastclaw"
       },
       {
         "kind": "ledger",
         "id": "forest-primeval",
         "title": "The Forest Primeval"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "cazzanha",
-    "title": "Cazza’nha",
-    "text": [
-      "Elder clowder member, fierce and wise. Born and raised in the Forest Primeval. His measured counsel and fire mastery both command respect."
-    ],
-    "tags": {
-      "stream": "Both tellings",
-      "earned": "Open to every reader",
-      "pages": "Dramatis Fursonae"
-    },
-    "group": "Forest cats",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
       },
       {
         "kind": "ledger",
-        "id": "forest-primeval",
-        "title": "The Forest Primeval"
+        "id": "hammerstrike-street",
+        "title": "Hammerstrike Street"
       }
     ]
   },
   {
     "cat": "Cats",
-    "id": "yond",
-    "title": "Y’ond",
+    "id": "tresor",
+    "title": "T’resor",
     "text": [
-      "Wily and paranoid orange tabby tom. Loyal to the hilt, with mastery over wind magic. His other wind-related talents are equally notorious."
+      "A corpulent, forest-born calico with unequalled mastery of Nyand magic, and a strong preference for relaxation over exertion."
     ],
     "tags": {
-      "stream": "Both tellings",
+      "stream": "The Furbidden Voyd",
       "earned": "Open to every reader",
       "pages": "Dramatis Fursonae"
     },
     "group": "Forest cats",
+    "leaf": {
+      "id": "cats-tresor",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
+        "id": "yond",
+        "title": "Y’ond"
+      },
+      {
+        "kind": "ledger",
+        "id": "endo",
+        "title": "Endo the Chef"
       },
       {
         "kind": "ledger",
@@ -1194,7 +1968,7 @@
     "id": "vdath",
     "title": "V’dath",
     "text": [
-      "Short-haired blue female with a keen logistical mind. Leads clandestine missions back into the city to retrieve much-needed supplies."
+      "A short-haired blue she-cat with a logistician’s mind. She leads the clandestine supply runs back into the city."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
@@ -1202,11 +1976,20 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "Forest cats",
+    "leaf": {
+      "id": "cats-vdath",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
+        "id": "iatris",
+        "title": "Iatris"
       },
       {
         "kind": "ledger",
@@ -1220,7 +2003,7 @@
     "id": "nonose",
     "title": "No-Nose",
     "text": [
-      "Young, city-born tom. Impulsive and curious, prone to asking questions the veterans would rather not answer."
+      "A young, city-born tom, impulsive and curious, forever asking the questions the veterans would rather not answer."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
@@ -1228,11 +2011,20 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "Forest cats",
+    "leaf": {
+      "id": "cats-nonose",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
-        "id": "ertree",
-        "title": "Mother Ertree"
+        "id": "yond",
+        "title": "Y’ond"
       },
       {
         "kind": "ledger",
@@ -1246,7 +2038,7 @@
     "id": "feryn",
     "title": "Fery’n",
     "text": [
-      "Former Guild member and Decennial Acatdemy merit scholar. Fled to the Forest Primeval after witnessing a Guild-led purge."
+      "A former Guild member and Decennial Acatdemy merit scholar who fled to the forest after witnessing a Guild-led purge."
     ],
     "tags": {
       "stream": "The Furbidden Voyd",
@@ -1254,6 +2046,19 @@
       "pages": "Dramatis Fursonae"
     },
     "group": "Forest cats",
+    "leaf": {
+      "id": "cats-feryn",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
@@ -1262,109 +2067,13 @@
       },
       {
         "kind": "ledger",
-        "id": "forest-primeval",
-        "title": "The Forest Primeval"
-      },
-      {
-        "kind": "ledger",
         "id": "acatdemy",
         "title": "The Acatdemy"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "axmar",
-    "title": "Professor Axmar",
-    "text": [
-      "Professor Axmar leads the Initiates up the Golden Stairway and introduces the Witnesses at the Proving Ground."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "knownBy": "the Initiates on the Proving Ground",
-      "pages": "FV p. 30"
-    },
-    "group": "At the Assessment",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "proving-ground",
-        "title": "The Proving Ground"
       },
       {
         "kind": "ledger",
-        "id": "aard-voreath-templu",
-        "title": "Aard Voreath Templu"
-      },
-      {
-        "kind": "ledger",
-        "id": "soryn",
-        "title": "Sory'n of Tol"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "firetooth",
-    "title": "L’friari Firetooth",
-    "text": [
-      "Esteemed High Councilmember L’friari Firetooth, a striped tabby, is one of the three Witnesses at the Assessment."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "knownBy": "the Initiates on the Proving Ground",
-      "pages": "FV p. 32"
-    },
-    "group": "At the Assessment",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "proving-ground",
-        "title": "The Proving Ground"
-      },
-      {
-        "kind": "ledger",
-        "id": "blueye",
-        "title": "Trag’os Blueye"
-      },
-      {
-        "kind": "ledger",
-        "id": "orachys",
-        "title": "Esteemed Archmage Orachys of Tol"
-      }
-    ]
-  },
-  {
-    "cat": "Cats",
-    "id": "blueye",
-    "title": "Trag’os Blueye",
-    "text": [
-      "Esteemed High Councilmember Trag’os Blueye, a hairless Sphynx with a permanent scowl, is one of the three Witnesses at the Assessment."
-    ],
-    "tags": {
-      "stream": "The Furbidden Voyd",
-      "earned": "Open to every reader",
-      "knownBy": "the Initiates on the Proving Ground",
-      "pages": "FV p. 32"
-    },
-    "group": "At the Assessment",
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "firetooth",
-        "title": "L’friari Firetooth"
-      },
-      {
-        "kind": "ledger",
-        "id": "proving-ground",
-        "title": "The Proving Ground"
-      },
-      {
-        "kind": "ledger",
-        "id": "orachys",
-        "title": "Esteemed Archmage Orachys of Tol"
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
       }
     ]
   },
@@ -1373,22 +2082,30 @@
     "id": "royal-city-of-faelspire",
     "title": "The Royal City of Faelspire",
     "text": [
-      "The Eternal Catpital of Nyandor. Beneath three suns, amethyst spires rise above crowded markets, ancient neighborhoods, and the seat of the Greytail monarchy. Wealth, pedigree, and magical privilege determine much of a cat's standing here. Faelspire is a magnificent city, provided one knows one's place.",
-      "The Royal City of Faelspire is the eternal Catpital.",
-      "The Forest Primeval wraps the southern walls."
+      "The Eternal Catpital of Nyandor, under three suns. Amethyst spires rise over crowded markets and old neighborhoods, and the Greytails rule from its heart. Here wealth, pedigree and magic decide a cat’s standing, and the city is magnificent for any cat who knows their place.",
+      "At Noontide the three suns align and every cat on Centerline Street trails a diamond-shaped shadow: the Diamond Bloom."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 10"
+      "pages": "The Faelspire atlas · FV p. 28"
+    },
+    "leaf": {
+      "id": "places-royal-city-of-faelspire",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
         "kind": "ledger",
         "id": "chartruel",
-        "title": "Chartru'el Duskyfur"
+        "title": "Chartru’el Duskyfur"
       },
       {
         "kind": "ledger",
@@ -1427,15 +2144,24 @@
     "id": "aard-voreath-templu",
     "title": "Aard Voreath Templu",
     "text": [
-      "The monumental amethyst ziggurat at the foot of Mount Sylvest, seat of the Guild of Voreath. Within its translucent walls, licensed Magicians study and practice the four elemental disciplines. Access to its libraries and inner chambers is strictly regulated.\n\nRecords pertaining to ████████████ remain under Guild seal.",
-      "The amethyst ziggurat that is the seat of the Guild, up north in Faelspire."
+      "The great amethyst ziggurat at the foot of Mount Sylvest and the seat of the Guild of Voreath. Licensed Magicians study the four disciplines inside its translucent walls, and entry to its libraries and inner chambers is strictly controlled. Records pertaining to ████████████ remain under Guild seal.",
+      "Sory’n flees past its northeast corner after the Assessment and tears off her muddy robe on Templu grounds."
     ],
     "tags": {
       "record": "GUILD RECORD — RESTRICTED",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas"
+      "knownBy": "Sory'n",
+      "pages": "The Faelspire atlas · FV p. 40"
+    },
+    "leaf": {
+      "id": "places-aard-voreath-templu",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
     },
     "links": [
       {
@@ -1447,11 +2173,6 @@
         "kind": "ledger",
         "id": "mokto",
         "title": "M’okto Spottedlegs"
-      },
-      {
-        "kind": "ledger",
-        "id": "axmar",
-        "title": "Professor Axmar"
       },
       {
         "kind": "ledger",
@@ -1510,15 +2231,17 @@
     "id": "acatdemy",
     "title": "The Acatdemy",
     "text": [
-      "Faelspire's foremost institution of magical education, where promising young felines study the disciplines of Voreath. Instruction includes elemental theory, sacred pawsitions, and the art of Stillness. Admission is a privilege; graduation confers the right to practice sanctioned magic.",
-      "The Acatdemy of Faelspire, with its Amethyst Atrium."
+      "Faelspire’s foremost school of magic, where promising young cats study elemental theory, sacred pawsitions and the art of Stillness. Admission is a privilege; graduation is a license to practice sanctioned magic."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 12 · DP p. 8"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-acatdemy",
+      "sealed": []
     },
     "links": [
       {
@@ -1535,6 +2258,11 @@
         "kind": "ledger",
         "id": "amethyst-atrium",
         "title": "The Amethyst Atrium"
+      },
+      {
+        "kind": "ledger",
+        "id": "axmar",
+        "title": "Professor Axmar"
       }
     ]
   },
@@ -1543,15 +2271,26 @@
     "id": "amethyst-atrium",
     "title": "The Amethyst Atrium",
     "text": [
-      "The Acatdemy's magnificent central hall, where violet-tinted windows refract the light of three suns into a dazzling display. Its architectural splendor serves as a daily reminder of the prestige enjoyed by the Guild and those fortunate enough to enter its ranks."
+      "The Acatdemy’s central hall, where violet-tinted windows break the light of three suns into a daily reminder of who belongs to the Guild and who does not.",
+      "A sunlit chamber of polished hardwood, where Professor Axmar quizzes his Initiates on the Vulgate."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "The Faelspire atlas"
+      "knownBy": "the Initiates on the Proving Ground",
+      "pages": "The Faelspire atlas · FV p. 12"
+    },
+    "leaf": {
+      "id": "places-amethyst-atrium",
+      "sealed": []
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "axmar",
+        "title": "Professor Axmar"
+      },
       {
         "kind": "ledger",
         "id": "acatdemy",
@@ -1564,22 +2303,32 @@
     "id": "proving-ground",
     "title": "The Proving Ground",
     "text": [
-      "A windswept shelf of stone on Mount Sylvest's southern slope. Here, Initiates undergo the four-part Assessment that determines their eligibility for full membership in the Guild of Voreath. The trials demand mastery of the elemental disciplines under the scrutiny of the Guild's senior practitioners.\n\nAssessment proceedings are confidential. Requests for ████████████ will not be entertained.",
-      "Four megalithic amethyst lingams stand on the Proving Ground, high above the city, each emblazoned with circular clusters of First Era script.",
-      "All four lingams must be activated together, at least for a moment, or the Initiate fails."
+      "A windswept shelf of stone on Mount Sylvest’s southern slope, where Initiates face the four-part Assessment that decides whether they join the Guild. Proceedings are confidential. Requests for ████████████ will not be entertained.",
+      "Four megalithic amethyst lingams stand there, carved with circles of First Era script, beside a stone table for the Witnesses.",
+      "It smells of ozone and fear: three and a half thousand years of Assessments.",
+      "In The Furbidden Voyd, Sory’n fails here."
     ],
     "tags": {
       "record": "ASSESSMENT SITE",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "the Initiates on the Proving Ground, Professor Axmar",
-      "pages": "The Faelspire atlas · FV p. 32"
+      "knownBy": "the Initiates on the Proving Ground, the three Witnesses",
+      "pages": "The Faelspire atlas · FV p. 32, 38"
+    },
+    "leaf": {
+      "id": "places-proving-ground",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
@@ -1623,16 +2372,20 @@
     "id": "mount-sylvest",
     "title": "Mount Sylvest",
     "text": [
-      "The towering mountain north of Faelspire, crowned by the icy K'otan summit. Its southern slopes hold the Guild's Proving Ground, while the great amethyst Templu stands beneath its heights. At sunset, Nartai's light passes through the ziggurat, casting a violet ribbon across the rooftops of the capital.",
-      "Mount Sylvest rises in Faelspire. The Proving Ground lies on its southern slope.",
-      "Seven thousand steps of the Golden Stairway climb the south face of Mount Sylvest, their risers carved with First Era script."
+      "The mountain north of the city, crowned by the icy K’otan summit. The Proving Ground sits on its southern slope and the Templu at its foot. At sunset Nartai’s light passes through the ziggurat and lays a violet ribbon across the rooftops.",
+      "The Golden Stairway climbs its south face in seven thousand steps, the risers carved with First Era script.",
+      "Dawn breaks over it with the rise of Sauriat, gilding every crag in molten honey."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire, the Initiates on the Proving Ground",
-      "pages": "The Faelspire atlas · FV p. 30 · DP p. 4"
+      "knownBy": "the Initiates on the Proving Ground",
+      "pages": "The Faelspire atlas · FV p. 28, 30"
+    },
+    "leaf": {
+      "id": "places-mount-sylvest",
+      "sealed": []
     },
     "links": [
       {
@@ -1657,16 +2410,26 @@
     "id": "royal-palace",
     "title": "The Royal Palace",
     "text": [
-      "Residence of King Catophilus Greytail and Queen M'areta. Its marble balconies, monumental columns, and ancestral friezes proclaim the longevity of the Greytail dynasty. The palace hosts the celebrated ThreeSun Ball, a glittering assembly of nobility, foreign dignitaries, and newly initiated Magicians.",
-      "The Royal Palace’s open doors are set between towering stone columns. Above them, a colossal frieze depicts Greytail’s most important ancestors.",
-      "Its marbled balconies are festooned for the ThreeSun Ball, the most exclusive event on the continent."
+      "Home of King Catophilus and Queen M’areta Greytail: marble balconies, monumental columns, and friezes of ancestors proclaiming how long the Greytails have ruled. It hosts the ThreeSun Ball, where nobles, envoys and new Magicians glitter together."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 82 · DP p. 42"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-royal-palace",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -1706,15 +2469,26 @@
     "id": "corpus",
     "title": "The Corpus",
     "text": [
-      "An imposing complex in central Faelspire, distinguished by its great domes and extensive subterranean infrastructure. Its lower chambers, cisterns, and restricted passages have inspired considerable speculation among the citizenry.\n\nPublic access to the underlevels is prohibited by order of ████████████.",
-      "Cats who speak ill of the Royal Guard wind up swimming in the Corpus cistern. “With weights.”"
+      "A great domed complex in central Faelspire with a famous underworld of cisterns, lower chambers and restricted passages. Public access to the underlevels is prohibited by order of ████████████."
     ],
     "tags": {
       "record": "ROYAL ADMINISTRATION — RESTRICTED",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · DP p. 14"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-corpus",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -1729,13 +2503,17 @@
     "id": "gistli-square",
     "title": "Gistli Square",
     "text": [
-      "The public square adjoining the Royal Palace, where the ceremonial grandeur of the Crown meets the daily bustle of the capital. Its position beneath the royal balconies makes it a natural gathering place for proclamations, processions, and civic occasions."
+      "The square beneath the royal balconies, where the Crown’s ceremony meets the capital’s bustle: proclamations, processions, and civic occasions."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-gistli-square",
+      "sealed": []
     },
     "links": [
       {
@@ -1755,19 +2533,34 @@
     "id": "tol-manor",
     "title": "Tol Manor",
     "text": [
-      "The distinguished residence of the Tol family in Ebon Heights. Its position among the capital's finest estates reflects generations of influence within the Guild and royal society. The household is headed by Esteemed Archmage Orachys of Tol and his wife, P'halyn."
+      "The Tol family’s house in Ebon Heights, among the finest estates in the capital, built on generations of influence in the Guild and at court. Esteemed Archmage Orachys of Tol and P’halyn head the household.",
+      "Dinners there are always tense affairs."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "The Faelspire atlas"
+      "knownBy": "Sory'n",
+      "pages": "The Faelspire atlas · FV p. 22"
+    },
+    "leaf": {
+      "id": "places-tol-manor",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
     },
     "links": [
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       },
       {
         "kind": "ledger",
@@ -1811,22 +2604,21 @@
     "id": "ebon-heights",
     "title": "Ebon Heights",
     "text": [
-      "Faelspire's fashionable hilltop enclave, home to wealthy families, senior Guild members, and the city's social elite. Grand residences, palanquins, fine tailoring, and exclusive establishments distinguish the neighborhood. Its inhabitants enjoy a commanding view of the capital, though not necessarily an understanding of life below.",
-      "Sory’n’s tony hilltop enclave. Sable Street is its northern entrance."
+      "The fashionable hilltop enclave of rich families, senior Guild members and the social elite: grand houses, palanquins, fine tailoring. Its residents command a view of the whole capital, if not an understanding of life below.",
+      "Sable Street is its northern entrance, where the clowder of four part ways before the Assessment."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 20 · DP p. 8"
+      "knownBy": "Sory'n, Leba, Doye, Chartru'el",
+      "pages": "The Faelspire atlas · FV p. 20"
+    },
+    "leaf": {
+      "id": "places-ebon-heights",
+      "sealed": []
     },
     "links": [
-      {
-        "kind": "ledger",
-        "id": "soryn",
-        "title": "Sory'n of Tol"
-      },
       {
         "kind": "ledger",
         "id": "royal-city-of-faelspire",
@@ -1854,15 +2646,22 @@
     "id": "northclaw",
     "title": "Northclaw",
     "text": [
-      "A densely inhabited residential quarter east of the city's central institutions. Its modest catpartments accommodate working families, students, and aspiring professionals. Respectability is prized here, even when the comforts of Ebon Heights remain beyond reach.",
-      "Leba makes the trip from Northclaw every day."
+      "A crowded residential quarter east of the city’s great institutions, of modest catpartments for working families, students and the ambitious. Respectability matters here, even when Ebon Heights is out of reach."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "Chartru'el",
-      "pages": "The Faelspire atlas · DP p. 122"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-northclaw",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -1877,21 +2676,37 @@
     "id": "eastclaw",
     "title": "Eastclaw",
     "text": [
-      "An established eastern neighborhood of shopkeepers, tradescats, and working families. Its textile shops and upper-floor catpartments exemplify the close relationship between commerce and domestic life. Hammerstrike Street is among its known thoroughfares.",
-      "P’halyn’s hardscrabble birthplace. Sory’n has never ventured there."
+      "An old eastern neighborhood of shopkeepers and tradescats, where textile shops sit under the family catpartment. Hammerstrike Street runs through it."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "P'halyn",
-      "pages": "The Faelspire atlas · FV p. 124"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-eastclaw",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
         "kind": "ledger",
         "id": "phalyn",
         "title": "P’halyn Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "jitra",
+        "title": "Jit’ra"
       },
       {
         "kind": "ledger",
@@ -1905,8 +2720,8 @@
     "id": "commerce-district",
     "title": "The Commerce District",
     "text": [
-      "The mercantile heart of Faelspire, where traders, artisans, property owners, and hawkers conduct business beneath the three suns. Its finer establishments celebrate the famous Diamond Bloom with diamond-inspired wares, pastries, and decorative motifs. Every imaginable necessity and luxury can be found here, assuming one possesses sufficient coin.",
-      "The Diamond Bloom birthed diamond-inspired branding throughout the Commerce District. Ateliers adorned their wares with diamond motifs. Bakeries displayed golden-crusted Diamond Loaves."
+      "The mercantile heart of Faelspire, where traders, artisans and hawkers do business under three suns. Its finer shops trade on the Diamond Bloom with diamond-shaped pastries and motifs. Anything can be bought here, given enough coin.",
+      "Ateliers stamp their wares with diamonds and bakeries sell golden Diamond Loaves."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
@@ -1914,6 +2729,10 @@
       "earned": "Open to every reader",
       "knownBy": "every cat of Faelspire",
       "pages": "The Faelspire atlas · FV p. 28"
+    },
+    "leaf": {
+      "id": "places-commerce-district",
+      "sealed": []
     },
     "links": [
       {
@@ -1958,13 +2777,22 @@
     "id": "upper-commerce",
     "title": "Upper Commerce",
     "text": [
-      "The polished northern half of the Commerce District, stretching from High Street down to Tradewinds. Its glossy boutiques trade in fine pawmade furnishings, scratching posts, and luxurious textiles. Across Tradewinds, the velvet ends and Lower Commerce begins."
+      "The polished northern half of the Commerce District, from High Street down to Tradewinds: glossy boutiques, fine furnishings, scratching posts, luxurious textiles. Across Tradewinds, the velvet ends."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-upper-commerce",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
     },
     "links": [
       {
@@ -1989,17 +2817,33 @@
     "id": "lower-commerce",
     "title": "Lower Commerce",
     "text": [
-      "A bustling working-class quarter where shopkeepers commonly live above their establishments. Its narrow streets offer washing powder, cooking oil, medicinal herbs, tea, produce, and countless other necessities. Cobblestones are worn, tenements lean, and the business of everyday survival leaves little room for pretension.",
-      "Barter Crossing, the main artery of Lower Commerce, where cats rent cathouses above their shoppes."
+      "A busy working quarter where shopkeepers live above their shops, selling washing powder, cooking oil, herbs, tea and every other necessity. The cobbles are worn, the tenements lean, and there is no room for pretension."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 204 · DP p. 56"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-lower-commerce",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "ptaxx",
+        "title": "P’taxx of Tol"
+      },
       {
         "kind": "ledger",
         "id": "ulro",
@@ -2032,15 +2876,26 @@
     "id": "felixiata",
     "title": "Felixiata",
     "text": [
-      "The notorious southern neighborhood, renowned for its taverns, crowded markets, dubious entertainments, and spirited disregard for polite convention. Upper-class felines speak of Felixiata with equal measures of fascination and horror. Its residents generally have more pressing concerns than the opinions of Ebon Heights.",
-      "To the North-Of-High-Street set, Felixiata felt less like a place and more like a whispered cautionary tale."
+      "The notorious southern neighborhood of taverns, crowded markets and dubious entertainments, gleefully careless of polite convention. Upper-class cats speak of it with fascination and horror in equal measure, and its residents have better things to worry about."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 50"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-felixiata",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -2065,13 +2920,17 @@
     "id": "hatchery-row",
     "title": "Hatchery Row",
     "text": [
-      "Faelspire's fish-hatchery neighborhood, where pools, channels, and breeding facilities supply the city's considerable appetite for fish. Among its establishments is the royal salmon hatchery belonging to King Catophilus Greytail. The industry provides both sustenance and employment, and its produce finds its way into kitchens throughout the capital."
+      "The fish-hatchery quarter, all pools, channels and breeding tanks feeding the city’s enormous appetite for fish, among them the King’s own royal salmon hatchery."
     ],
     "tags": {
       "record": "ROYAL FISHERIES — CROWN HOLDING",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-hatchery-row",
+      "sealed": []
     },
     "links": [
       {
@@ -2086,13 +2945,22 @@
     "id": "north-of-high-street",
     "title": "North-of-High-Street",
     "text": [
-      "An informal designation for Faelspire's privileged northern society. More a social boundary than a geographical one, the phrase distinguishes respectable households from the supposedly disreputable neighborhoods farther south. The distinction is particularly cherished by cats who seldom cross it."
+      "Less a place than a line drawn in society: shorthand for the privileged north and its respectable households, held most dear by cats who seldom cross it."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-north-of-high-street",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -2104,6 +2972,11 @@
         "kind": "ledger",
         "id": "high-street",
         "title": "High Street"
+      },
+      {
+        "kind": "ledger",
+        "id": "low-street",
+        "title": "Low Street"
       }
     ]
   },
@@ -2112,15 +2985,22 @@
     "id": "barter-crossing",
     "title": "Barter Crossing",
     "text": [
-      "The principal north-to-south artery of Lower Commerce. Its shops sell practical necessities beneath rented catpartments, while washing lines hang between aging tenements. At its intersection with Low Street, the signpost has long since disappeared, leaving residents to navigate by familiar cobblestones and landmarks.",
-      "Barter Crossing, the main artery of Lower Commerce, where cats rent cathouses above their shoppes."
+      "The main north–south artery of Lower Commerce: shops of practical necessities under rented catpartments, washing lines between old tenements. The signpost at Low Street vanished long ago."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 204 · DP p. 56"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-barter-crossing",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
     },
     "links": [
       {
@@ -2140,15 +3020,22 @@
     "id": "low-street",
     "title": "Low Street",
     "text": [
-      "A busy thoroughfare marking the transition into Faelspire's poorer southern quarters. Its surroundings are characterized by fishmongers, crowded stalls, aging buildings, and the unmistakable mingling of market odors. To many northern residents, Low Street represents the boundary of respectable exploration.",
-      "Anywhere south of Low Street was known as a place to avoid, where no cat of any pedigree would dare be seen."
+      "A busy street at the edge of the poorer south: fishmongers, crowded stalls, old buildings and a mingling of market smells. For many northerners it marks the limit of respectable exploration."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 50"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-low-street",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
     },
     "links": [
       {
@@ -2165,6 +3052,11 @@
         "kind": "ledger",
         "id": "barter-crossing",
         "title": "Barter Crossing"
+      },
+      {
+        "kind": "ledger",
+        "id": "north-of-high-street",
+        "title": "North-of-High-Street"
       }
     ]
   },
@@ -2173,15 +3065,19 @@
     "id": "felixia-street",
     "title": "Felixia Street",
     "text": [
-      "The principal artery of Felixiata, alive with hawkers, taverns, carts, rickshaws, and tuk-tuks. Commerce here is conducted with enthusiasm, considerable noise, and a flexible interpretation of the finer points of regulation.",
-      "Felixia Street is the main artery of Felixiata, home of the Tavern Mages, who pretend to levitate yarn to swindle tourists."
+      "The main artery of Felixiata: hawkers, taverns, carts, rickshaws and tuk-tuks, and an enthusiastic flexibility about the finer points of regulation.",
+      "Its Tavern Mages pretend to levitate yarn to swindle tourists. Doye jokes that if he fails, he will join them."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 18 · DP p. 14"
+      "knownBy": "Doye, Leba",
+      "pages": "The Faelspire atlas · FV p. 18"
+    },
+    "leaf": {
+      "id": "places-felixia-street",
+      "sealed": []
     },
     "links": [
       {
@@ -2196,8 +3092,8 @@
     "id": "centerline-street",
     "title": "Centerline Street",
     "text": [
-      "A major avenue through the heart of Faelspire. During the Diamond Bloom, the alignment of the three suns casts remarkable geometric shadows across its paving stones, transforming an ordinary thoroughfare into a spectacle of celestial light.",
-      "Cats stroll Centerline Street at Noontide trailing diamond-shaped shadows, the hallmark of Faelspire’s Diamond Bloom."
+      "A great avenue through the heart of the city. During the Diamond Bloom the aligned suns throw geometric shadows across its paving.",
+      "At Noontide cats stroll it trailing diamond-shaped shadows."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
@@ -2205,6 +3101,15 @@
       "earned": "Open to every reader",
       "knownBy": "every cat of Faelspire",
       "pages": "The Faelspire atlas · FV p. 28"
+    },
+    "leaf": {
+      "id": "places-centerline-street",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
     },
     "links": [
       {
@@ -2224,15 +3129,22 @@
     "id": "high-street",
     "title": "High Street",
     "text": [
-      "One of the principal thoroughfares of the prosperous northern city, lined with establishments serving Faelspire's comfortable households. Its shops and promenades reflect the tastes and purchasing power of the capital's privileged classes.",
-      "The junction of East High Street is the border between Sory’n’s manicured prowling grounds and the city-at-large."
+      "A main thoroughfare of the prosperous north, lined with shops and promenades for the city’s comfortable households."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "Sory'n",
-      "pages": "The Faelspire atlas · DP p. 10"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-high-street",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -2257,13 +3169,17 @@
     "id": "commerce-street",
     "title": "Commerce Street",
     "text": [
-      "An important commercial thoroughfare connecting the city's busy trading quarters. Its northern approaches serve established merchants, while streets farther south become narrower, noisier, and considerably less formal."
+      "A commercial street linking the trading quarters. Its northern end serves established merchants; further south it narrows, gets louder and much less formal."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-commerce-street",
+      "sealed": []
     },
     "links": [
       {
@@ -2278,15 +3194,22 @@
     "id": "tradewinds",
     "title": "Tradewinds",
     "text": [
-      "One of the paired Tradewinds thoroughfares crossing the city's commercial quarters. A familiar route for merchants, tradescats, and residents navigating the capital's central districts.",
-      "East Tradewinds Boulevard, a wide, cobbled avenue that rips through the city."
+      "The paired Tradewinds avenues that cross the commercial quarters, East and West: a familiar route for merchants, tradescats and residents."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · DP p. 10"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-tradewinds",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -2311,13 +3234,22 @@
     "id": "west-end-avenue",
     "title": "West End Avenue",
     "text": [
-      "A thoroughfare along the western side of the Commerce District, near the city's outer defenses. It serves the shops and residences of the western quarter."
+      "A street along the west side of the Commerce District, near the city’s outer defenses, serving the shops and homes of the western quarter."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-west-end-avenue",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
     },
     "links": [
       {
@@ -2328,7 +3260,7 @@
       {
         "kind": "ledger",
         "id": "city-wall",
-        "title": "City Wall"
+        "title": "The City Wall"
       }
     ]
   },
@@ -2337,13 +3269,19 @@
     "id": "sable-street",
     "title": "Sable Street",
     "text": [
-      "The northern approach to Ebon Heights, leading toward the grand residences of the city's wealthy families. Its position on the hill makes it a familiar route for Guild officials and members of Faelspire's privileged households."
+      "The northern approach to Ebon Heights and its grand houses, well worn by Guild officials and the privileged.",
+      "The clowder of four huddle at its sign, nuzzling noses, before they part."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "pages": "The Faelspire atlas"
+      "knownBy": "Sory'n, Leba, Doye, Chartru'el",
+      "pages": "The Faelspire atlas · FV p. 20"
+    },
+    "leaf": {
+      "id": "places-sable-street",
+      "sealed": []
     },
     "links": [
       {
@@ -2358,7 +3296,7 @@
     "id": "hammerstrike-street",
     "title": "Hammerstrike Street",
     "text": [
-      "An Eastclaw thoroughfare known for its tradescats and family businesses. Textile shops and upper-floor residences typify the district's practical character, where commercial and domestic life often share the same building."
+      "An Eastclaw street of tradescats and family businesses, where textile shops and homes share the same buildings."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
@@ -2366,11 +3304,25 @@
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
     },
+    "leaf": {
+      "id": "places-hammerstrike-street",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
         "id": "eastclaw",
         "title": "Eastclaw"
+      },
+      {
+        "kind": "ledger",
+        "id": "jitra",
+        "title": "Jit’ra"
       }
     ]
   },
@@ -2379,15 +3331,19 @@
     "id": "tail-tip-lane",
     "title": "Tail Tip Lane",
     "text": [
-      "A fashionable commercial lane associated with the Four Corner Tea House, a favored establishment among Faelspire's well-to-do. Its refined surroundings cater to cats for whom taking tea is an occasion rather than a necessity.",
-      "The esteemed Four Corner Tea House on Tail Tip Lane, a favorite haunt of Sory’n’s mother and her set."
+      "A fashionable lane known for the Four Corner Tea House, where taking tea is an occasion rather than a necessity.",
+      "The Four Corner Tea House is a favorite haunt of Sory’n’s mother and her set, serving blends tinted like Noontide light."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "knownBy": "P'halyn",
-      "pages": "The Faelspire atlas · FV p. 28 · DP p. 10"
+      "pages": "The Faelspire atlas · FV p. 28"
+    },
+    "leaf": {
+      "id": "places-tail-tip-lane",
+      "sealed": []
     },
     "links": [
       {
@@ -2407,15 +3363,26 @@
     "id": "southwest-gate",
     "title": "The Southwest Gate",
     "text": [
-      "A fortified passage through Faelspire's southwestern defenses, opening onto wooded routes toward the Forest Primeval. Travelers departing by this gate leave behind the regulated streets of the capital for older paths and less predictable company. Its pike-guards discourage anyone heading out without a destination, because the forest is deemed dangerous. As one of them warns, “Forest has a way of swallowing wanderers.”",
-      "Armored pike-guards hold the Southwest Gate. The gate shuts at sunsdown."
+      "A fortified passage through the southwestern defenses, onto the wooded roads to the Forest Primeval. Its pike-guards turn back anyone heading out with no destination. As one warns, the forest has a way of swallowing wanderers."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · FV p. 206"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-southwest-gate",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
     },
     "links": [
       {
@@ -2431,7 +3398,7 @@
       {
         "kind": "ledger",
         "id": "city-wall",
-        "title": "City Wall"
+        "title": "The City Wall"
       },
       {
         "kind": "ledger",
@@ -2443,15 +3410,19 @@
   {
     "cat": "Places",
     "id": "city-wall",
-    "title": "City Wall",
+    "title": "The City Wall",
     "text": [
-      "Part of the fortified perimeter protecting Faelspire from threats beyond the city. Its masonry works in concert with the capital's magical defenses, maintained under the authority of the Crown and the Guild. Leaving the city is discouraged: the forest beyond the walls is deemed dangerous, and pike-guards watch every gate.\n\nTechnical specifications of the protective enchantments remain ████████████."
+      "The fortified perimeter, its masonry working in concert with the city’s magical defenses under the Crown and the Guild. Leaving is discouraged: the forest is deemed dangerous and pike-guards watch every gate. Specifications of the protective enchantments remain ████████████."
     ],
     "tags": {
       "record": "ROYAL DEFENSES — RESTRICTED",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-city-wall",
+      "sealed": []
     },
     "links": [
       {
@@ -2481,13 +3452,17 @@
     "id": "city-gates",
     "title": "The City Gates",
     "text": [
-      "Fortified entrances regulating passage between Faelspire and the surrounding countryside. Merchants, travelers, and patrols pass beneath their towers, subject to the Crown's laws and the scrutiny of its guards."
+      "The fortified gates between Faelspire and the countryside, where merchants, travelers and patrols pass under the Crown’s law and its guards’ scrutiny."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-city-gates",
+      "sealed": []
     },
     "links": [
       {
@@ -2498,7 +3473,7 @@
       {
         "kind": "ledger",
         "id": "city-wall",
-        "title": "City Wall"
+        "title": "The City Wall"
       },
       {
         "kind": "ledger",
@@ -2512,13 +3487,22 @@
     "id": "ebonwood",
     "title": "Ebonwood",
     "text": [
-      "Woodland bordering the western approaches to Faelspire, traversed by established paths connecting the Forest Primeval with the Southwest Gate. The terrain is familiar to those who travel between the capital and the settlements beyond its walls. It takes its name from the towering Ebontrees, their trunks wider than market stalls, whose canopy knits so tightly that almost no light reaches the ground."
+      "The woods on the western approaches, crossed by old paths between the Forest Primeval and the Southwest Gate. It is named for the Ebontrees, trunks wider than market stalls, whose canopy lets almost no light reach the ground."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-ebonwood",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        }
+      ]
     },
     "links": [
       {
@@ -2530,6 +3514,11 @@
         "kind": "ledger",
         "id": "forest-primeval",
         "title": "The Forest Primeval"
+      },
+      {
+        "kind": "ledger",
+        "id": "ebontrees",
+        "title": "The Ebontrees"
       }
     ]
   },
@@ -2538,15 +3527,26 @@
     "id": "forest-primeval",
     "title": "The Forest Primeval",
     "text": [
-      "An ancient expanse of woodland stretching beyond Faelspire's southern and western defenses. Its depths shelter an abundance of wildlife and communities beyond the immediate reach of the Crown. Among its inhabitants are the Strays, a clowder whose customs ████████████.",
-      "Faelspire’s districts fall away in tiers toward the endless swell of the Forest Primeval."
+      "Ancient woodland beyond the southern and western walls, thick with wildlife and with communities out of the Crown’s easy reach. Among them are the Strays, a clowder whose customs ████████████."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
       "stream": "Both tellings",
       "earned": "Open to every reader",
-      "knownBy": "every cat of Faelspire",
-      "pages": "The Faelspire atlas · DP p. 8"
+      "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-forest-primeval",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the first bead",
+          "earned": "The Furbidden Voyd, bead 1"
+        },
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -2561,8 +3561,23 @@
       },
       {
         "kind": "ledger",
+        "id": "cazzanha",
+        "title": "Cazza’nha"
+      },
+      {
+        "kind": "ledger",
+        "id": "yond",
+        "title": "Y’ond"
+      },
+      {
+        "kind": "ledger",
         "id": "feareater",
         "title": "Fear-Eater"
+      },
+      {
+        "kind": "ledger",
+        "id": "lyra",
+        "title": "Lyra"
       },
       {
         "kind": "ledger",
@@ -2588,21 +3603,6 @@
         "kind": "ledger",
         "id": "tresor",
         "title": "T’resor"
-      },
-      {
-        "kind": "ledger",
-        "id": "lyra",
-        "title": "Lyra"
-      },
-      {
-        "kind": "ledger",
-        "id": "cazzanha",
-        "title": "Cazza’nha"
-      },
-      {
-        "kind": "ledger",
-        "id": "yond",
-        "title": "Y’ond"
       },
       {
         "kind": "ledger",
@@ -2638,6 +3638,11 @@
         "kind": "ledger",
         "id": "warped-ashai",
         "title": "The Warped Ashai"
+      },
+      {
+        "kind": "ledger",
+        "id": "eastern-forest",
+        "title": "The Eastern Forest"
       }
     ]
   },
@@ -2646,13 +3651,22 @@
     "id": "warped-ashai",
     "title": "The Warped Ashai",
     "text": [
-      "A singularly deformed Ashai tree standing atop a rocky outcropping deep in the Forest Primeval. Its unusual spiral growth has attracted the attention of scholars of ancient Nyandorian history. The surrounding area is believed to contain a wellspring, a natural concentration of magical energy within the Nyand.\n\nHistorical references to this site have been ████████████."
+      "A strangely twisted Ashai tree on a rock outcropping deep in the Forest Primeval. Its spiral growth interests scholars of ancient hisstory, and a wellspring of magic is believed to lie beneath it. Historical references to this site have been ████████████."
     ],
     "tags": {
       "record": "ARCHIVAL RECORD — RESTRICTED",
       "stream": "Both tellings",
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
+    },
+    "leaf": {
+      "id": "places-warped-ashai",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the first bead",
+          "earned": "The Divergent Path, bead 1"
+        }
+      ]
     },
     "links": [
       {
@@ -2672,7 +3686,7 @@
     "id": "ebontrees",
     "title": "The Ebontrees",
     "text": [
-      "Great trees associated with the magical protection of Faelspire. Their relationship to the city's defensive enchantments makes them objects of particular importance to the Guild. The precise mechanisms by which their energies are harnessed are not disclosed to the general public."
+      "Great trees bound up with the magical protection of Faelspire, of particular importance to the Guild. How their energies are harnessed is not disclosed to the public."
     ],
     "tags": {
       "record": "GUILD DEFENSES — RESTRICTED",
@@ -2680,11 +3694,30 @@
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
     },
+    "leaf": {
+      "id": "places-ebontrees",
+      "sealed": [
+        {
+          "heading": "The Divergent Path · the third bead",
+          "earned": "The Divergent Path, bead 3"
+        }
+      ]
+    },
     "links": [
       {
         "kind": "ledger",
+        "id": "cazzanha",
+        "title": "Cazza’nha"
+      },
+      {
+        "kind": "ledger",
         "id": "city-wall",
-        "title": "City Wall"
+        "title": "The City Wall"
+      },
+      {
+        "kind": "ledger",
+        "id": "ebonwood",
+        "title": "Ebonwood"
       }
     ]
   },
@@ -2693,7 +3726,7 @@
     "id": "eastern-forest",
     "title": "The Eastern Forest",
     "text": [
-      "The woodland beyond Faelspire's eastern approaches, forming part of the broader landscape surrounding the capital. Its paths connect the city to the countryside and settlements farther east."
+      "The woods beyond the eastern approaches, part of the country around the capital, with paths east to the farther settlements."
     ],
     "tags": {
       "record": "PUBLIC RECORD",
@@ -2701,7 +3734,16 @@
       "earned": "Open to every reader",
       "pages": "The Faelspire atlas"
     },
+    "leaf": {
+      "id": "places-eastern-forest",
+      "sealed": []
+    },
     "links": [
+      {
+        "kind": "ledger",
+        "id": "forest-primeval",
+        "title": "The Forest Primeval"
+      },
       {
         "kind": "ledger",
         "id": "city-gates",
@@ -2726,7 +3768,7 @@
       {
         "kind": "ledger",
         "id": "soryn",
-        "title": "Sory'n of Tol"
+        "title": "Sory’n of Tol"
       }
     ]
   },

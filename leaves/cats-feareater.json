@@ -1,0 +1,29 @@
+{
+  "id": "cats-feareater",
+  "title": "Fear-Eater",
+  "form": "record",
+  "place": "Forest cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Leader of the Ferals, the wild warriors of the forest. He loves camaraderie and killing in equal measure, prefers claws to magic, and would die for any of his comrades."
+        }
+      ],
+      "tags": {
+        "stream": "The Furbidden Voyd",
+        "earned": "Open to every reader",
+        "pages": "Dramatis Fursonae"
+      }
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "places-ebontrees",
+  "title": "The Ebontrees",
+  "form": "record",
+  "place": "GUILD DEFENSES — RESTRICTED",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Great trees bound up with the magical protection of Faelspire, of particular importance to the Guild. How their energies are harnessed is not disclosed to the public."
+        }
+      ],
+      "tags": {
+        "record": "GUILD DEFENSES — RESTRICTED",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

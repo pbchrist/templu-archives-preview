@@ -1,0 +1,43 @@
+{
+  "id": "places-proving-ground",
+  "title": "The Proving Ground",
+  "form": "record",
+  "place": "ASSESSMENT SITE",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A windswept shelf of stone on Mount Sylvest’s southern slope, where Initiates face the four-part Assessment that decides whether they join the Guild. Proceedings are confidential. Requests for ████████████ will not be entertained."
+        },
+        {
+          "kind": "fact",
+          "text": "Four megalithic amethyst lingams stand there, carved with circles of First Era script, beside a stone table for the Witnesses."
+        },
+        {
+          "kind": "fact",
+          "text": "It smells of ozone and fear: three and a half thousand years of Assessments."
+        },
+        {
+          "kind": "fact",
+          "text": "In The Furbidden Voyd, Sory’n fails here."
+        }
+      ],
+      "tags": {
+        "record": "ASSESSMENT SITE",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground, the three Witnesses",
+        "pages": "The Faelspire atlas · FV p. 32, 38"
+      }
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    }
+  ]
+}

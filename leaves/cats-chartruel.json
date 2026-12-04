@@ -1,0 +1,34 @@
+{
+  "id": "cats-chartruel",
+  "title": "Chartru’el Duskyfur",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A philosophical silver-gray tom with a white bib, of noble lineage and fond of a pretension. Part of Sory’n’s inner circle, and the cat who drew the map of Faelspire."
+        },
+        {
+          "kind": "fact",
+          "text": "He climbs the Golden Stairway to the Assessment alongside Sory’n, Leba and Doye."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "the Initiates on the Proving Ground",
+        "pages": "Dramatis Fursonae · FV p. 30"
+      }
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

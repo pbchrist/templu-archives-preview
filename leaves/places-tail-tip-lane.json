@@ -1,0 +1,31 @@
+{
+  "id": "places-tail-tip-lane",
+  "title": "Tail Tip Lane",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A fashionable lane known for the Four Corner Tea House, where taking tea is an occasion rather than a necessity."
+        },
+        {
+          "kind": "fact",
+          "text": "The Four Corner Tea House is a favorite haunt of Sory’n’s mother and her set, serving blends tinted like Noontide light."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "P'halyn",
+        "pages": "The Faelspire atlas · FV p. 28"
+      }
+    }
+  ]
+}

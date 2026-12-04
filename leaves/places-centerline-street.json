@@ -1,0 +1,35 @@
+{
+  "id": "places-centerline-street",
+  "title": "Centerline Street",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A great avenue through the heart of the city. During the Diamond Bloom the aligned suns throw geometric shadows across its paving."
+        },
+        {
+          "kind": "fact",
+          "text": "At Noontide cats stroll it trailing diamond-shaped shadows."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "every cat of Faelspire",
+        "pages": "The Faelspire atlas · FV p. 28"
+      }
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "places-southwest-gate",
+  "title": "The Southwest Gate",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "A fortified passage through the southwestern defenses, onto the wooded roads to the Forest Primeval. Its pike-guards turn back anyone heading out with no destination. As one warns, the forest has a way of swallowing wanderers."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    }
+  ]
+}

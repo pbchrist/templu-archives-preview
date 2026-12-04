@@ -1,0 +1,54 @@
+{
+  "id": "cats-orachys",
+  "title": "Esteemed Archmage Orachys of Tol",
+  "form": "record",
+  "place": "City cats",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "Who they are",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "Sory’n’s father: Archmage, head of the Magical Guild, Architect of Magical Defense for the Realm, and Lifetime High Council Chair. Cantankerous and cold, he wants a legacy and chases the mastery of spacetime itself."
+        },
+        {
+          "kind": "fact",
+          "text": "Night after night he logs his attempts in his laboratory. C.A.T. finds him at number 693,991."
+        },
+        {
+          "kind": "fact",
+          "text": "At his daughter’s Assessment the other Witnesses defer to him. He shakes his head once."
+        }
+      ],
+      "tags": {
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "knownBy": "C.A.T., the three Witnesses, the Initiates on the Proving Ground",
+        "pages": "Dramatis Fursonae · FV p. 10, 38"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    },
+    {
+      "id": "fv-3",
+      "sealed": true
+    },
+    {
+      "id": "dp-1",
+      "sealed": true
+    },
+    {
+      "id": "dp-2",
+      "sealed": true
+    },
+    {
+      "id": "dp-3",
+      "sealed": true
+    }
+  ]
+}

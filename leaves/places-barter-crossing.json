@@ -1,0 +1,30 @@
+{
+  "id": "places-barter-crossing",
+  "title": "Barter Crossing",
+  "form": "record",
+  "place": "PUBLIC RECORD",
+  "enter": "open",
+  "sections": [
+    {
+      "id": "open",
+      "sealed": false,
+      "heading": "The place",
+      "blocks": [
+        {
+          "kind": "fact",
+          "text": "The main north–south artery of Lower Commerce: shops of practical necessities under rented catpartments, washing lines between old tenements. The signpost at Low Street vanished long ago."
+        }
+      ],
+      "tags": {
+        "record": "PUBLIC RECORD",
+        "stream": "Both tellings",
+        "earned": "Open to every reader",
+        "pages": "The Faelspire atlas"
+      }
+    },
+    {
+      "id": "fv-2",
+      "sealed": true
+    }
+  ]
+}

@@ -144,7 +144,7 @@ function doorHtml(leaf) {
 
 function renderFloor() {
   const order = { open: 0, closed: 1, vault: 2 };
-  const leaves = [...state.leaves].sort((a, b) => (order[a.enter] - order[b.enter]) || a.title.localeCompare(b.title));
+  const leaves = state.leaves.filter((leaf) => leaf.form !== "record").sort((a, b) => (order[a.enter] - order[b.enter]) || a.title.localeCompare(b.title));
   const groups = { open: [], closed: [], vault: [] };
   for (const leaf of leaves) groups[leaf.enter].push(doorHtml(leaf));
   const vault = groups.vault.length
