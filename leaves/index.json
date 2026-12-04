@@ -4687,6 +4687,33 @@
     ]
   },
   {
+    "id": "things-ember",
+    "title": "Ember",
+    "form": "record",
+    "place": "The art",
+    "enter": "open",
+    "sections": [
+      {
+        "id": "open",
+        "sealed": false,
+        "heading": "What it is",
+        "blocks": []
+      },
+      {
+        "id": "fv-2",
+        "sealed": true
+      },
+      {
+        "id": "fv-3",
+        "sealed": true
+      },
+      {
+        "id": "dp-2",
+        "sealed": true
+      }
+    ]
+  },
+  {
     "id": "things-the-assessment",
     "title": "The Assessment",
     "form": "record",
@@ -5476,33 +5503,6 @@
       },
       {
         "id": "dp-3",
-        "sealed": true
-      }
-    ]
-  },
-  {
-    "id": "things-ember",
-    "title": "Ember",
-    "form": "record",
-    "place": "The art",
-    "enter": "open",
-    "sections": [
-      {
-        "id": "open",
-        "sealed": false,
-        "heading": "What it is",
-        "blocks": []
-      },
-      {
-        "id": "fv-2",
-        "sealed": true
-      },
-      {
-        "id": "fv-3",
-        "sealed": true
-      },
-      {
-        "id": "dp-2",
         "sealed": true
       }
     ]

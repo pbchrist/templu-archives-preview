@@ -325,6 +325,11 @@
       },
       {
         "kind": "ledger",
+        "id": "ember",
+        "title": "Ember"
+      },
+      {
+        "kind": "ledger",
         "id": "morands-fables",
         "title": "M’orand’s Fables"
       },
@@ -332,11 +337,6 @@
         "kind": "ledger",
         "id": "chorus-of-truths",
         "title": "The Chorus of Truths"
-      },
-      {
-        "kind": "ledger",
-        "id": "ember",
-        "title": "Ember"
       },
       {
         "kind": "ledger",
@@ -6280,13 +6280,13 @@
       },
       {
         "kind": "ledger",
-        "id": "obsidian-beast",
-        "title": "The Obsidian Beast"
+        "id": "ember",
+        "title": "Ember"
       },
       {
         "kind": "ledger",
-        "id": "ember",
-        "title": "Ember"
+        "id": "obsidian-beast",
+        "title": "The Obsidian Beast"
       },
       {
         "kind": "leaf",
@@ -6610,6 +6610,48 @@
         "kind": "ledger",
         "id": "guild",
         "title": "The Magical Guild of Voreath"
+      }
+    ]
+  },
+  {
+    "cat": "Things",
+    "id": "ember",
+    "title": "Ember",
+    "text": [],
+    "tags": null,
+    "group": "The art",
+    "leaf": {
+      "id": "things-ember",
+      "sealed": [
+        {
+          "heading": "The Furbidden Voyd · the second bead",
+          "earned": "The Furbidden Voyd, bead 2"
+        },
+        {
+          "heading": "The Furbidden Voyd · the third bead",
+          "earned": "The Furbidden Voyd, bead 3"
+        },
+        {
+          "heading": "The Divergent Path · the second bead",
+          "earned": "The Divergent Path, bead 2"
+        }
+      ]
+    },
+    "links": [
+      {
+        "kind": "ledger",
+        "id": "soryn",
+        "title": "Sory’n of Tol"
+      },
+      {
+        "kind": "ledger",
+        "id": "familiars",
+        "title": "Familiars"
+      },
+      {
+        "kind": "ledger",
+        "id": "morands-fables",
+        "title": "M’orand’s Fables"
       }
     ]
   },
@@ -7236,6 +7278,11 @@
       },
       {
         "kind": "ledger",
+        "id": "ember",
+        "title": "Ember"
+      },
+      {
+        "kind": "ledger",
         "id": "orachys",
         "title": "Esteemed Archmage Orachys of Tol"
       },
@@ -7243,11 +7290,6 @@
         "kind": "ledger",
         "id": "soryn",
         "title": "Sory’n of Tol"
-      },
-      {
-        "kind": "ledger",
-        "id": "ember",
-        "title": "Ember"
       },
       {
         "kind": "leaf",
@@ -7891,48 +7933,6 @@
         "kind": "leaf",
         "id": "chorus",
         "title": "The Chorus of Truths"
-      }
-    ]
-  },
-  {
-    "cat": "Things",
-    "id": "ember",
-    "title": "Ember",
-    "text": [],
-    "tags": null,
-    "group": "The art",
-    "leaf": {
-      "id": "things-ember",
-      "sealed": [
-        {
-          "heading": "The Furbidden Voyd · the second bead",
-          "earned": "The Furbidden Voyd, bead 2"
-        },
-        {
-          "heading": "The Furbidden Voyd · the third bead",
-          "earned": "The Furbidden Voyd, bead 3"
-        },
-        {
-          "heading": "The Divergent Path · the second bead",
-          "earned": "The Divergent Path, bead 2"
-        }
-      ]
-    },
-    "links": [
-      {
-        "kind": "ledger",
-        "id": "soryn",
-        "title": "Sory’n of Tol"
-      },
-      {
-        "kind": "ledger",
-        "id": "familiars",
-        "title": "Familiars"
-      },
-      {
-        "kind": "ledger",
-        "id": "morands-fables",
-        "title": "M’orand’s Fables"
       }
     ]
   },
